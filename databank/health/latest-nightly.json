@@ -1,38 +1,41 @@
 {
  "run": "nightly",
- "date": "2026-11-30",
- "started": "2026-11-30T19:12:38Z",
- "finished": "2026-11-30T19:25:14Z",
- "ok": 15,
- "failed": 0,
+ "date": "2026-12-02",
+ "started": "2026-12-02T02:28:58Z",
+ "finished": "2026-12-02T02:34:13Z",
+ "ok": 13,
+ "failed": 2,
  "skipped": 2,
  "sources": [
   {
    "source": "fred",
    "ok": true,
-   "added": 3,
+   "added": 26,
    "updated": 0,
-   "seconds": 22.5,
+   "seconds": 24.2,
    "skipped": false,
    "error": null,
    "notes": []
   },
   {
    "source": "treasury_yields",
-   "ok": true,
+   "ok": false,
    "added": 0,
    "updated": 0,
-   "seconds": 33.6,
+   "seconds": 0.3,
    "skipped": false,
-   "error": null,
-   "notes": []
+   "error": "FetchError: all 2 requests failed \u2014 yield_curve_nominal 2026: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_valu -> HTTP 404",
+   "notes": [
+    "yield_curve_nominal 2026: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_valu -> HTTP 404",
+    "yield_curve_real 2026: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_real_yield_curve&field_tdr_date -> HTTP 404"
+   ]
   },
   {
    "source": "treasury_debt",
    "ok": true,
-   "added": 0,
+   "added": 2,
    "updated": 0,
-   "seconds": 1.2,
+   "seconds": 1.1,
    "skipped": false,
    "error": null,
    "notes": []
@@ -42,7 +45,7 @@
    "ok": true,
    "added": 1,
    "updated": 0,
-   "seconds": 0.9,
+   "seconds": 0.8,
    "skipped": false,
    "error": null,
    "notes": []
@@ -62,9 +65,9 @@
   {
    "source": "sec_filings",
    "ok": true,
-   "added": 160,
+   "added": 524,
    "updated": 18,
-   "seconds": 9.1,
+   "seconds": 13.7,
    "skipped": false,
    "error": null,
    "notes": []
@@ -84,9 +87,9 @@
   {
    "source": "crypto_coinbase",
    "ok": true,
-   "added": 12,
-   "updated": 43,
-   "seconds": 3.6,
+   "added": 24,
+   "updated": 53,
+   "seconds": 4.4,
    "skipped": false,
    "error": null,
    "notes": []
@@ -104,9 +107,9 @@
   {
    "source": "bitcoin_chain",
    "ok": true,
-   "added": 144,
-   "updated": 21,
-   "seconds": 7.6,
+   "added": 166,
+   "updated": 0,
+   "seconds": 6.0,
    "skipped": false,
    "error": null,
    "notes": []
@@ -114,8 +117,8 @@
   {
    "source": "markets",
    "ok": true,
-   "added": 0,
-   "updated": 4,
+   "added": 23,
+   "updated": 7,
    "seconds": 15.8,
    "skipped": false,
    "error": null,
@@ -124,9 +127,9 @@
   {
    "source": "social",
    "ok": true,
-   "added": 18,
+   "added": 13,
    "updated": 0,
-   "seconds": 1.2,
+   "seconds": 7.7,
    "skipped": false,
    "error": null,
    "notes": [
@@ -139,7 +142,7 @@
    "ok": true,
    "added": 4,
    "updated": 0,
-   "seconds": 19.2,
+   "seconds": 9.7,
    "skipped": false,
    "error": null,
    "notes": []
@@ -147,53 +150,53 @@
   {
    "source": "air",
    "ok": true,
-   "added": 98,
+   "added": 95,
    "updated": 1,
-   "seconds": 2.0,
+   "seconds": 2.1,
    "skipped": false,
    "error": null,
    "notes": []
   },
   {
    "source": "ships",
-   "ok": true,
-   "added": 10,
+   "ok": false,
+   "added": 0,
    "updated": 0,
-   "seconds": 300.9,
+   "seconds": 30.0,
    "skipped": false,
-   "error": null,
+   "error": "TimeoutError: timed out during opening handshake",
    "notes": []
   },
   {
    "source": "gdelt_events",
    "ok": true,
-   "added": 207,
+   "added": 218,
    "updated": 0,
    "seconds": 1.1,
    "skipped": false,
    "error": null,
    "notes": [
-    "1 files, 56,566 events this run \u00b7 5081/5105 files done \u00b7 0 left \u00b7 24 missing at source"
+    "1 files, 96,259 events this run \u00b7 5082/5107 files done \u00b7 1 left \u00b7 24 missing at source"
    ]
   },
   {
    "source": "gdelt",
    "ok": true,
    "added": 2,
-   "updated": 4,
-   "seconds": 337.1,
+   "updated": 1,
+   "seconds": 197.8,
    "skipped": false,
    "error": null,
    "notes": [
     "GDELT refused this runner (HTTP 429) \u2014 stopped early so other feeds keep their time",
-    "crypto/timelinetone: https://api.gdeltproject.org/api/v2/doc/doc?query=cryptocurrency%20sourcelang%3Aeng&mode=timelinetone&format=json&timespan=3d -> HTTP 429",
-    "crypto/timelinevol: https://api.gdeltproject.org/api/v2/doc/doc?query=cryptocurrency%20sourcelang%3Aeng&mode=timelinevol&format=json&timespan=3d -> HTTP 429",
+    "markets/timelinetone: https://api.gdeltproject.org/api/v2/doc/doc?query=%22stock%20market%22%20sourcelang%3Aeng&mode=timelinetone&format=json&timespan=3d -> HTTP 429",
+    "banking/timelinetone: https://api.gdeltproject.org/api/v2/doc/doc?query=%22central%20bank%22%20sourcelang%3Aeng&mode=timelinetone&format=json&timespan=3d -> HTTP 429",
+    "banking/timelinevol: skipped \u2014 GDELT is throttling this runner",
+    "crypto/timelinetone: skipped \u2014 GDELT is throttling this runner",
+    "crypto/timelinevol: skipped \u2014 GDELT is throttling this runner",
     "regulation/timelinetone: skipped \u2014 GDELT is throttling this runner",
     "regulation/timelinevol: skipped \u2014 GDELT is throttling this runner",
-    "energy/timelinetone: skipped \u2014 GDELT is throttling this runner",
-    "energy/timelinevol: skipped \u2014 GDELT is throttling this runner",
-    "economy/timelinetone: skipped \u2014 GDELT is throttling this runner",
-    "economy/timelinevol: skipped \u2014 GDELT is throttling this runner"
+    "energy/timelinetone: skipped \u2014 GDELT is throttling this runner"
    ]
   }
  ]
