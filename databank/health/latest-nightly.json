@@ -1,8 +1,8 @@
 {
  "run": "nightly",
- "date": "2026-12-02",
- "started": "2026-12-02T02:28:58Z",
- "finished": "2026-12-02T02:34:13Z",
+ "date": "2026-12-03",
+ "started": "2026-12-03T07:20:30Z",
+ "finished": "2026-12-03T07:28:56Z",
  "ok": 13,
  "failed": 2,
  "skipped": 2,
@@ -10,9 +10,9 @@
   {
    "source": "fred",
    "ok": true,
-   "added": 26,
-   "updated": 0,
-   "seconds": 24.2,
+   "added": 34,
+   "updated": 30,
+   "seconds": 21.7,
    "skipped": false,
    "error": null,
    "notes": []
@@ -22,7 +22,7 @@
    "ok": false,
    "added": 0,
    "updated": 0,
-   "seconds": 0.3,
+   "seconds": 0.7,
    "skipped": false,
    "error": "FetchError: all 2 requests failed \u2014 yield_curve_nominal 2026: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_valu -> HTTP 404",
    "notes": [
@@ -33,9 +33,9 @@
   {
    "source": "treasury_debt",
    "ok": true,
-   "added": 2,
+   "added": 1,
    "updated": 0,
-   "seconds": 1.1,
+   "seconds": 1.0,
    "skipped": false,
    "error": null,
    "notes": []
@@ -45,7 +45,7 @@
    "ok": true,
    "added": 1,
    "updated": 0,
-   "seconds": 0.8,
+   "seconds": 0.9,
    "skipped": false,
    "error": null,
    "notes": []
@@ -65,9 +65,9 @@
   {
    "source": "sec_filings",
    "ok": true,
-   "added": 524,
+   "added": 626,
    "updated": 18,
-   "seconds": 13.7,
+   "seconds": 9.0,
    "skipped": false,
    "error": null,
    "notes": []
@@ -87,9 +87,9 @@
   {
    "source": "crypto_coinbase",
    "ok": true,
-   "added": 24,
-   "updated": 53,
-   "seconds": 4.4,
+   "added": 12,
+   "updated": 0,
+   "seconds": 4.9,
    "skipped": false,
    "error": null,
    "notes": []
@@ -109,7 +109,7 @@
    "ok": true,
    "added": 166,
    "updated": 0,
-   "seconds": 6.0,
+   "seconds": 6.3,
    "skipped": false,
    "error": null,
    "notes": []
@@ -117,9 +117,9 @@
   {
    "source": "markets",
    "ok": true,
-   "added": 23,
-   "updated": 7,
-   "seconds": 15.8,
+   "added": 19,
+   "updated": 10,
+   "seconds": 16.2,
    "skipped": false,
    "error": null,
    "notes": []
@@ -127,9 +127,9 @@
   {
    "source": "social",
    "ok": true,
-   "added": 13,
+   "added": 18,
    "updated": 0,
-   "seconds": 7.7,
+   "seconds": 1.2,
    "skipped": false,
    "error": null,
    "notes": [
@@ -142,7 +142,7 @@
    "ok": true,
    "added": 4,
    "updated": 0,
-   "seconds": 9.7,
+   "seconds": 11.4,
    "skipped": false,
    "error": null,
    "notes": []
@@ -150,7 +150,7 @@
   {
    "source": "air",
    "ok": true,
-   "added": 95,
+   "added": 101,
    "updated": 1,
    "seconds": 2.1,
    "skipped": false,
@@ -159,12 +159,12 @@
   },
   {
    "source": "ships",
-   "ok": false,
-   "added": 0,
+   "ok": true,
+   "added": 10,
    "updated": 0,
-   "seconds": 30.0,
+   "seconds": 310.2,
    "skipped": false,
-   "error": "TimeoutError: timed out during opening handshake",
+   "error": null,
    "notes": []
   },
   {
@@ -172,31 +172,31 @@
    "ok": true,
    "added": 218,
    "updated": 0,
-   "seconds": 1.1,
+   "seconds": 1.2,
    "skipped": false,
    "error": null,
    "notes": [
-    "1 files, 96,259 events this run \u00b7 5082/5107 files done \u00b7 1 left \u00b7 24 missing at source"
+    "1 files, 117,151 events this run \u00b7 5083/5108 files done \u00b7 1 left \u00b7 24 missing at source"
    ]
   },
   {
    "source": "gdelt",
-   "ok": true,
-   "added": 2,
-   "updated": 1,
-   "seconds": 197.8,
+   "ok": false,
+   "added": 0,
+   "updated": 0,
+   "seconds": 119.3,
    "skipped": false,
-   "error": null,
+   "error": "FetchError: all 24 requests failed \u2014 markets/timelinetone: https://api.gdeltproject.org/api/v2/doc/doc?query=%22stock%20market%22%20sourcelang%3Aeng&mode=timelinetone&format=json&timespan=3d -> HTTP 429",
    "notes": [
     "GDELT refused this runner (HTTP 429) \u2014 stopped early so other feeds keep their time",
     "markets/timelinetone: https://api.gdeltproject.org/api/v2/doc/doc?query=%22stock%20market%22%20sourcelang%3Aeng&mode=timelinetone&format=json&timespan=3d -> HTTP 429",
-    "banking/timelinetone: https://api.gdeltproject.org/api/v2/doc/doc?query=%22central%20bank%22%20sourcelang%3Aeng&mode=timelinetone&format=json&timespan=3d -> HTTP 429",
+    "markets/timelinevol: https://api.gdeltproject.org/api/v2/doc/doc?query=%22stock%20market%22%20sourcelang%3Aeng&mode=timelinevol&format=json&timespan=3d -> HTTP 429",
+    "banking/timelinetone: skipped \u2014 GDELT is throttling this runner",
     "banking/timelinevol: skipped \u2014 GDELT is throttling this runner",
     "crypto/timelinetone: skipped \u2014 GDELT is throttling this runner",
     "crypto/timelinevol: skipped \u2014 GDELT is throttling this runner",
     "regulation/timelinetone: skipped \u2014 GDELT is throttling this runner",
-    "regulation/timelinevol: skipped \u2014 GDELT is throttling this runner",
-    "energy/timelinetone: skipped \u2014 GDELT is throttling this runner"
+    "regulation/timelinevol: skipped \u2014 GDELT is throttling this runner"
    ]
   }
  ]
