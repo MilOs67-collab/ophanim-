@@ -203,12 +203,12 @@ ARB,2016,Arab World,10.8617161429412
 ARB,2017,Arab World,11.1152019032057
 ARB,2018,Arab World,10.6546406452031
 ARB,2019,Arab World,10.2137182910936
-ARB,2020,Arab World,11.2951503646669
-ARB,2021,Arab World,10.8627489086684
-ARB,2022,Arab World,9.74413095599936
-ARB,2023,Arab World,9.31338863204988
-ARB,2024,Arab World,9.26592419265216
-ARB,2025,Arab World,9.19017299614363
+ARB,2020,Arab World,11.292689010867
+ARB,2021,Arab World,10.8486712190005
+ARB,2022,Arab World,9.73023121609985
+ARB,2023,Arab World,9.29280143121631
+ARB,2024,Arab World,9.25150205559123
+ARB,2025,Arab World,9.19572545480007
 ARE,1991,United Arab Emirates,1.629
 ARE,1992,United Arab Emirates,1.715
 ARE,1993,United Arab Emirates,1.901
@@ -1114,11 +1114,11 @@ CEB,2017,Central Europe and the Baltics,5.2771900084377
 CEB,2018,Central Europe and the Baltics,4.29483445753775
 CEB,2019,Central Europe and the Baltics,3.76072643211224
 CEB,2020,Central Europe and the Baltics,4.3496421220328
-CEB,2021,Central Europe and the Baltics,4.44508031221282
-CEB,2022,Central Europe and the Baltics,3.96540582731722
-CEB,2023,Central Europe and the Baltics,4.01230416616797
-CEB,2024,Central Europe and the Baltics,4.00056350955849
-CEB,2025,Central Europe and the Baltics,4.14260588932297
+CEB,2021,Central Europe and the Baltics,4.44508363209464
+CEB,2022,Central Europe and the Baltics,3.96539398057148
+CEB,2023,Central Europe and the Baltics,4.01239077674864
+CEB,2024,Central Europe and the Baltics,4.00071268078492
+CEB,2025,Central Europe and the Baltics,4.14293919074003
 CHE,1991,Switzerland,1.818
 CHE,1992,Switzerland,2.344
 CHE,1993,Switzerland,3.551
@@ -1573,7 +1573,7 @@ CSS,2021,Caribbean small states,9.71327125079923
 CSS,2022,Caribbean small states,8.29867755889038
 CSS,2023,Caribbean small states,7.51281290895946
 CSS,2024,Caribbean small states,7.49180699898505
-CSS,2025,Caribbean small states,7.55485245853424
+CSS,2025,Caribbean small states,7.55485245853425
 CUB,1991,Cuba,8.306
 CUB,1992,Cuba,8.779
 CUB,1993,Cuba,9.27
@@ -1883,12 +1883,12 @@ EAP,2016,East Asia & Pacific (excluding high income),4.04312471702124
 EAP,2017,East Asia & Pacific (excluding high income),3.9216662036523
 EAP,2018,East Asia & Pacific (excluding high income),3.81235265554938
 EAP,2019,East Asia & Pacific (excluding high income),3.90432643103478
-EAP,2020,East Asia & Pacific (excluding high income),4.36943697408605
-EAP,2021,East Asia & Pacific (excluding high income),4.13328662810016
-EAP,2022,East Asia & Pacific (excluding high income),4.23491194246921
-EAP,2023,East Asia & Pacific (excluding high income),3.97712381690091
-EAP,2024,East Asia & Pacific (excluding high income),3.91370991631764
-EAP,2025,East Asia & Pacific (excluding high income),3.91810951483912
+EAP,2020,East Asia & Pacific (excluding high income),4.3694407790941
+EAP,2021,East Asia & Pacific (excluding high income),4.13329978704301
+EAP,2022,East Asia & Pacific (excluding high income),4.23491812973843
+EAP,2023,East Asia & Pacific (excluding high income),3.97712799352849
+EAP,2024,East Asia & Pacific (excluding high income),3.91371424633293
+EAP,2025,East Asia & Pacific (excluding high income),3.91811132264583
 EAR,1991,Early-demographic dividend,6.27795263088707
 EAR,1992,Early-demographic dividend,6.34783715467962
 EAR,1993,Early-demographic dividend,6.52253587521998
@@ -1922,8 +1922,8 @@ EAR,2020,Early-demographic dividend,7.36417086549936
 EAR,2021,Early-demographic dividend,6.74359581980053
 EAR,2022,Early-demographic dividend,5.64296814018676
 EAR,2023,Early-demographic dividend,5.11313521249178
-EAR,2024,Early-demographic dividend,5.14374777945389
-EAR,2025,Early-demographic dividend,5.15217207899997
+EAR,2024,Early-demographic dividend,5.14369529201558
+EAR,2025,Early-demographic dividend,5.15233394756106
 EAS,1991,East Asia & Pacific,2.45960141823165
 EAS,1992,East Asia & Pacific,2.45298512544046
 EAS,1993,East Asia & Pacific,2.70801641148741
@@ -1953,12 +1953,12 @@ EAS,2016,East Asia & Pacific,4.00393781457677
 EAS,2017,East Asia & Pacific,3.87456480348735
 EAS,2018,East Asia & Pacific,3.75442452697159
 EAS,2019,East Asia & Pacific,3.82442011949597
-EAS,2020,East Asia & Pacific,4.29658340250273
-EAS,2021,East Asia & Pacific,4.06219092494547
-EAS,2022,East Asia & Pacific,4.10032254258298
-EAS,2023,East Asia & Pacific,3.86187012642211
-EAS,2024,East Asia & Pacific,3.80594106189668
-EAS,2025,East Asia & Pacific,3.80602951002153
+EAS,2020,East Asia & Pacific,4.29658691976431
+EAS,2021,East Asia & Pacific,4.06220291322946
+EAS,2022,East Asia & Pacific,4.10032850193746
+EAS,2023,East Asia & Pacific,3.86187421420588
+EAS,2024,East Asia & Pacific,3.80594525942212
+EAS,2025,East Asia & Pacific,3.80603085049008
 ECA,1991,Europe & Central Asia (excluding high income),4.47175276094931
 ECA,1992,Europe & Central Asia (excluding high income),5.26992299704434
 ECA,1993,Europe & Central Asia (excluding high income),5.93307208181572
@@ -1988,12 +1988,12 @@ ECA,2016,Europe & Central Asia (excluding high income),9.03756351375215
 ECA,2017,Europe & Central Asia (excluding high income),8.94336027365094
 ECA,2018,Europe & Central Asia (excluding high income),8.61159005290134
 ECA,2019,Europe & Central Asia (excluding high income),9.11807057814077
-ECA,2020,Europe & Central Asia (excluding high income),9.26814225066228
-ECA,2021,Europe & Central Asia (excluding high income),8.95407922243149
-ECA,2022,Europe & Central Asia (excluding high income),7.71538545377934
-ECA,2023,Europe & Central Asia (excluding high income),7.17961712726961
-ECA,2024,Europe & Central Asia (excluding high income),6.90688667537961
-ECA,2025,Europe & Central Asia (excluding high income),6.84424613953164
+ECA,2020,Europe & Central Asia (excluding high income),9.26879836662545
+ECA,2021,Europe & Central Asia (excluding high income),8.95490773467015
+ECA,2022,Europe & Central Asia (excluding high income),7.71736963586509
+ECA,2023,Europe & Central Asia (excluding high income),7.18444096652567
+ECA,2024,Europe & Central Asia (excluding high income),6.90952289856232
+ECA,2025,Europe & Central Asia (excluding high income),6.84376055714075
 ECS,1991,Europe & Central Asia,6.89908680494163
 ECS,1992,Europe & Central Asia,7.50363987800311
 ECS,1993,Europe & Central Asia,8.65755617021955
@@ -2023,12 +2023,12 @@ ECS,2016,Europe & Central Asia,8.07810956714781
 ECS,2017,Europe & Central Asia,7.48554226672131
 ECS,2018,Europe & Central Asia,6.87656497801786
 ECS,2019,Europe & Central Asia,6.62369460842729
-ECS,2020,Europe & Central Asia,7.09507940679226
-ECS,2021,Europe & Central Asia,6.90011121093882
-ECS,2022,Europe & Central Asia,5.8460641099346
-ECS,2023,Europe & Central Asia,5.55238526456095
-ECS,2024,Europe & Central Asia,5.37221817940181
-ECS,2025,Europe & Central Asia,5.35931988514529
+ECS,2020,Europe & Central Asia,7.09435419341526
+ECS,2021,Europe & Central Asia,6.90004243098624
+ECS,2022,Europe & Central Asia,5.84677057993113
+ECS,2023,Europe & Central Asia,5.55442246748426
+ECS,2024,Europe & Central Asia,5.37428325152067
+ECS,2025,Europe & Central Asia,5.36028239363944
 ECU,1991,Ecuador,4.371
 ECU,1992,Ecuador,4.333
 ECU,1993,Ecuador,4.403
@@ -2128,12 +2128,12 @@ EMU,2016,Euro area,9.98608545604403
 EMU,2017,Euro area,9.01311660134066
 EMU,2018,Euro area,8.089323082041
 EMU,2019,Euro area,7.44468187207381
-EMU,2020,Euro area,7.78262585986041
-EMU,2021,Euro area,7.69446992680361
-EMU,2022,Euro area,6.72976967374639
-EMU,2023,Euro area,6.52267389015226
-EMU,2024,Euro area,6.34778064605911
-EMU,2025,Euro area,6.28355946264135
+EMU,2020,Euro area,7.78005150968121
+EMU,2021,Euro area,7.69328471862004
+EMU,2022,Euro area,6.72923714379277
+EMU,2023,Euro area,6.52281420567474
+EMU,2024,Euro area,6.3487568255697
+EMU,2025,Euro area,6.28387535643148
 ERI,1991,Eritrea,5.129
 ERI,1992,Eritrea,5.297
 ERI,1993,Eritrea,5.387
@@ -2303,12 +2303,12 @@ EUU,2016,European Union,9.1056944627421
 EUU,2017,European Union,8.13208945121752
 EUU,2018,European Union,7.24247265095853
 EUU,2019,European Union,6.67705052747452
-EUU,2020,European Union,7.05471356704802
-EUU,2021,European Union,7.02659354012655
-EUU,2022,European Union,6.16137258045926
-EUU,2023,European Union,6.02643653344515
-EUU,2024,European Union,5.92300803762815
-EUU,2025,European Union,5.9260453820781
+EUU,2020,European Union,7.05264519457552
+EUU,2021,European Union,7.02573959922619
+EUU,2022,European Union,6.16123856152317
+EUU,2023,European Union,6.0272790289497
+EUU,2024,European Union,5.92456040697976
+EUU,2025,European Union,5.92694208079429
 FCV,1991,"Fragility, Conflict, and Violence (FCV) situations",4.82903726054024
 FCV,1992,"Fragility, Conflict, and Violence (FCV) situations",4.811343943855
 FCV,1993,"Fragility, Conflict, and Violence (FCV) situations",4.85768709150291
@@ -2342,8 +2342,8 @@ FCV,2020,"Fragility, Conflict, and Violence (FCV) situations",6.91360373748921
 FCV,2021,"Fragility, Conflict, and Violence (FCV) situations",7.00993136573565
 FCV,2022,"Fragility, Conflict, and Violence (FCV) situations",5.92739795746175
 FCV,2023,"Fragility, Conflict, and Violence (FCV) situations",5.46520269927549
-FCV,2024,"Fragility, Conflict, and Violence (FCV) situations",5.31204149013724
-FCV,2025,"Fragility, Conflict, and Violence (FCV) situations",5.34083759878954
+FCV,2024,"Fragility, Conflict, and Violence (FCV) situations",5.31183655118542
+FCV,2025,"Fragility, Conflict, and Violence (FCV) situations",5.34147904392096
 FIN,1991,Finland,6.503
 FIN,1992,Finland,11.595
 FIN,1993,Finland,16.201
@@ -3108,12 +3108,12 @@ IBD,2016,IBRD only,6.41617806380602
 IBD,2017,IBRD only,6.39131744182123
 IBD,2018,IBRD only,6.28190637378299
 IBD,2019,IBRD only,6.06655916125813
-IBD,2020,IBRD only,6.95128407575739
-IBD,2021,IBRD only,6.31312953704222
-IBD,2022,IBRD only,5.56994264084484
-IBD,2023,IBRD only,5.11483631019168
-IBD,2024,IBRD only,5.02160062447022
-IBD,2025,IBRD only,4.97728646218035
+IBD,2020,IBRD only,6.95134386627303
+IBD,2021,IBRD only,6.31320739008809
+IBD,2022,IBRD only,5.57006274346703
+IBD,2023,IBRD only,5.11507755290359
+IBD,2024,IBRD only,5.02174495424784
+IBD,2025,IBRD only,4.97728670526006
 IBT,1991,IDA & IBRD total,4.80295800663217
 IBT,1992,IDA & IBRD total,4.86120657901686
 IBT,1993,IDA & IBRD total,5.06310746460889
@@ -3143,12 +3143,12 @@ IBT,2016,IDA & IBRD total,5.9532852798488
 IBT,2017,IDA & IBRD total,5.97437329582885
 IBT,2018,IDA & IBRD total,5.91052378397874
 IBT,2019,IDA & IBRD total,5.76754375212113
-IBT,2020,IDA & IBRD total,6.61408029513375
-IBT,2021,IDA & IBRD total,6.14426628538333
-IBT,2022,IDA & IBRD total,5.38688118322023
-IBT,2023,IDA & IBRD total,4.95229978677743
-IBT,2024,IDA & IBRD total,4.87492589830662
-IBT,2025,IDA & IBRD total,4.84350017425836
+IBT,2020,IDA & IBRD total,6.61412948950833
+IBT,2021,IDA & IBRD total,6.14432777800791
+IBT,2022,IDA & IBRD total,5.38697539292748
+IBT,2023,IDA & IBRD total,4.952486736233
+IBT,2024,IDA & IBRD total,4.87501228873391
+IBT,2025,IDA & IBRD total,4.84358331352376
 IDA,1991,IDA total,4.10695219284381
 IDA,1992,IDA total,4.1634419391715
 IDA,1993,IDA total,4.25598155506278
@@ -3179,11 +3179,11 @@ IDA,2017,IDA total,4.52920643847786
 IDA,2018,IDA total,4.64268643897519
 IDA,2019,IDA total,4.76341458315545
 IDA,2020,IDA total,5.52030439819486
-IDA,2021,IDA total,5.59743166548829
+IDA,2021,IDA total,5.59743166548828
 IDA,2022,IDA total,4.80930057278539
 IDA,2023,IDA total,4.4365457830767
-IDA,2024,IDA total,4.41260437296088
-IDA,2025,IDA total,4.42940600465558
+IDA,2024,IDA total,4.41249104554099
+IDA,2025,IDA total,4.42976088154804
 IDB,1991,IDA blend,3.23945543564595
 IDB,1992,IDA blend,3.31106342065644
 IDB,1993,IDA blend,3.53024916447056
@@ -3215,7 +3215,7 @@ IDB,2018,IDA blend,4.76275439835545
 IDB,2019,IDA blend,5.0804070213856
 IDB,2020,IDA blend,5.79415278844651
 IDB,2021,IDA blend,5.813781237265
-IDB,2022,IDA blend,4.74456534673109
+IDB,2022,IDA blend,4.7445653467311
 IDB,2023,IDA blend,4.36958257524396
 IDB,2024,IDA blend,4.43949809013088
 IDB,2025,IDA blend,4.42715825954522
@@ -3285,10 +3285,10 @@ IDX,2018,IDA only,4.57603095021492
 IDX,2019,IDA only,4.58715903592676
 IDX,2020,IDA only,5.36883540058505
 IDX,2021,IDA only,5.4758211874645
-IDX,2022,IDA only,4.84575036237372
+IDX,2022,IDA only,4.84575036237373
 IDX,2023,IDA only,4.47548995238531
-IDX,2024,IDA only,4.3967369419449
-IDX,2025,IDA only,4.43073240687791
+IDX,2024,IDA only,4.39655642982797
+IDX,2025,IDA only,4.43129660304004
 IND,1991,India,7.641
 IND,1992,India,7.649
 IND,1993,India,7.662
@@ -3882,7 +3882,7 @@ LAC,2020,Latin America & Caribbean (excluding high income),10.1125058323335
 LAC,2021,Latin America & Caribbean (excluding high income),9.08714668261223
 LAC,2022,Latin America & Caribbean (excluding high income),6.83824311969363
 LAC,2023,Latin America & Caribbean (excluding high income),6.06496995571875
-LAC,2024,Latin America & Caribbean (excluding high income),5.7278348014991
+LAC,2024,Latin America & Caribbean (excluding high income),5.72783480149909
 LAC,2025,Latin America & Caribbean (excluding high income),5.28646121885159
 LAO,1991,Lao PDR,2.497
 LAO,1992,Lao PDR,2.71
@@ -4191,12 +4191,12 @@ LMY,2016,Low & middle income,5.93516153167366
 LMY,2017,Low & middle income,5.97968341182999
 LMY,2018,Low & middle income,5.93231543498439
 LMY,2019,Low & middle income,5.79766416170734
-LMY,2020,Low & middle income,6.61993043653694
-LMY,2021,Low & middle income,6.16482463440876
-LMY,2022,Low & middle income,5.41429545248603
-LMY,2023,Low & middle income,4.97693562706687
-LMY,2024,Low & middle income,4.91415352193048
-LMY,2025,Low & middle income,4.88528914450382
+LMY,2020,Low & middle income,6.61998130492818
+LMY,2021,Low & middle income,6.16488802668859
+LMY,2022,Low & middle income,5.41439239229524
+LMY,2023,Low & middle income,4.97712838496516
+LMY,2024,Low & middle income,4.91424195160122
+LMY,2025,Low & middle income,4.88536384239015
 LSO,1991,Lesotho,15.495
 LSO,1992,Lesotho,15.448
 LSO,1993,Lesotho,15.568
@@ -4261,12 +4261,12 @@ LTE,2016,Late-demographic dividend,5.2806539060794
 LTE,2017,Late-demographic dividend,5.27038544833334
 LTE,2018,Late-demographic dividend,5.05006029808032
 LTE,2019,Late-demographic dividend,5.19591640696366
-LTE,2020,Late-demographic dividend,5.93153762506637
-LTE,2021,Late-demographic dividend,5.50538471355182
-LTE,2022,Late-demographic dividend,5.19342173354142
-LTE,2023,Late-demographic dividend,4.795456897897
-LTE,2024,Late-demographic dividend,4.59750117083053
-LTE,2025,Late-demographic dividend,4.49833547120506
+LTE,2020,Late-demographic dividend,5.93153160030194
+LTE,2021,Late-demographic dividend,5.50478001407035
+LTE,2022,Late-demographic dividend,5.19282261426803
+LTE,2023,Late-demographic dividend,4.79478734434503
+LTE,2024,Late-demographic dividend,4.59703060196047
+LTE,2025,Late-demographic dividend,4.4985960393889
 LTU,1991,Lithuania,1.1
 LTU,1992,Lithuania,1.2
 LTU,1993,Lithuania,13.8
@@ -4576,12 +4576,12 @@ MEA,2016,"Middle East, North Africa, Afghanistan & Pakistan",8.0751146709309
 MEA,2017,"Middle East, North Africa, Afghanistan & Pakistan",8.5198428948238
 MEA,2018,"Middle East, North Africa, Afghanistan & Pakistan",8.53535637968999
 MEA,2019,"Middle East, North Africa, Afghanistan & Pakistan",8.33082967841649
-MEA,2020,"Middle East, North Africa, Afghanistan & Pakistan",9.14819309323363
-MEA,2021,"Middle East, North Africa, Afghanistan & Pakistan",9.00366611562493
-MEA,2022,"Middle East, North Africa, Afghanistan & Pakistan",8.23898776216766
-MEA,2023,"Middle East, North Africa, Afghanistan & Pakistan",7.79272191834479
-MEA,2024,"Middle East, North Africa, Afghanistan & Pakistan",7.84018773728947
-MEA,2025,"Middle East, North Africa, Afghanistan & Pakistan",7.78205479742957
+MEA,2020,"Middle East, North Africa, Afghanistan & Pakistan",9.14706944676942
+MEA,2021,"Middle East, North Africa, Afghanistan & Pakistan",8.99711602121514
+MEA,2022,"Middle East, North Africa, Afghanistan & Pakistan",8.23228573201762
+MEA,2023,"Middle East, North Africa, Afghanistan & Pakistan",7.78361994654464
+MEA,2024,"Middle East, North Africa, Afghanistan & Pakistan",7.83367618585871
+MEA,2025,"Middle East, North Africa, Afghanistan & Pakistan",7.78475806058945
 MEX,1991,Mexico,3.145
 MEX,1992,Mexico,3.235
 MEX,1993,Mexico,3.365
@@ -4646,12 +4646,12 @@ MIC,2016,Middle income,6.01421235038408
 MIC,2017,Middle income,6.05518297615024
 MIC,2018,Middle income,6.00981501156322
 MIC,2019,Middle income,5.86054208956752
-MIC,2020,Middle income,6.69849633442844
-MIC,2021,Middle income,6.19670261206738
-MIC,2022,Middle income,5.42949094564464
-MIC,2023,Middle income,4.96756774789441
-MIC,2024,Middle income,4.91644475196583
-MIC,2025,Middle income,4.88480834136692
+MIC,2020,Middle income,6.69855117786377
+MIC,2021,Middle income,6.19677166593224
+MIC,2022,Middle income,5.42959716196421
+MIC,2023,Middle income,4.96777919547136
+MIC,2024,Middle income,4.91657078731193
+MIC,2025,Middle income,4.8847969649227
 MKD,1991,North Macedonia,24.5
 MKD,1992,North Macedonia,26.3
 MKD,1993,North Macedonia,27.7
@@ -4825,8 +4825,8 @@ MNA,2020,"Middle East, North Africa, Afghanistan & Pakistan (excluding high inco
 MNA,2021,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",9.6948074926195
 MNA,2022,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",8.9382675467404
 MNA,2023,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",8.59209919735259
-MNA,2024,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",8.70657329890235
-MNA,2025,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",8.69378066221379
+MNA,2024,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",8.70637528099901
+MNA,2025,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",8.69442026309517
 MNE,1991,Montenegro,30.118
 MNE,1992,Montenegro,30.181
 MNE,1993,Montenegro,30.238
@@ -5451,12 +5451,12 @@ OED,2016,OECD members,6.43777999780825
 OED,2017,OECD members,5.9177915757262
 OED,2018,OECD members,5.47444010714932
 OED,2019,OECD members,5.38695191058807
-OED,2020,OECD members,7.15007422562512
-OED,2021,OECD members,6.19605024177905
-OED,2022,OECD members,4.99493064713263
-OED,2023,OECD members,4.82631374195204
-OED,2024,OECD members,4.90917859417164
-OED,2025,OECD members,4.92729125540891
+OED,2020,OECD members,7.14941254683012
+OED,2021,OECD members,6.1958113206754
+OED,2022,OECD members,4.99526444509657
+OED,2023,OECD members,4.82713965596189
+OED,2024,OECD members,4.91025344445408
+OED,2025,OECD members,4.9281776238276
 OMN,1991,Oman,4.056
 OMN,1992,Oman,4.16
 OMN,1993,Oman,4.009
@@ -5525,8 +5525,8 @@ OSS,2020,Other small states,9.99575648409841
 OSS,2021,Other small states,9.49668399234599
 OSS,2022,Other small states,9.01147513544492
 OSS,2023,Other small states,8.44487902544127
-OSS,2024,Other small states,8.48668976701629
-OSS,2025,Other small states,8.59085524676197
+OSS,2024,Other small states,8.48668976701628
+OSS,2025,Other small states,8.59030937987336
 PAK,1991,Pakistan,0.596
 PAK,1992,Pakistan,0.587
 PAK,1993,Pakistan,0.596
@@ -6008,12 +6008,12 @@ PST,2016,Post-demographic dividend,6.41054588620563
 PST,2017,Post-demographic dividend,5.85021474599449
 PST,2018,Post-demographic dividend,5.29340998979908
 PST,2019,Post-demographic dividend,4.93863793927205
-PST,2020,Post-demographic dividend,6.72548575920498
-PST,2021,Post-demographic dividend,5.80602995350964
-PST,2022,Post-demographic dividend,4.52602226819937
-PST,2023,Post-demographic dividend,4.46960383607434
-PST,2024,Post-demographic dividend,4.61212708203082
-PST,2025,Post-demographic dividend,4.69905638249338
+PST,2020,Post-demographic dividend,6.72469165449107
+PST,2021,Post-demographic dividend,5.805761799649
+PST,2022,Post-demographic dividend,4.52661855455324
+PST,2023,Post-demographic dividend,4.47083973644571
+PST,2024,Post-demographic dividend,4.61368280993022
+PST,2025,Post-demographic dividend,4.70031153830937
 PYF,1991,French Polynesia,11.591
 PYF,1992,French Polynesia,11.724
 PYF,1993,French Polynesia,11.778
@@ -6567,7 +6567,7 @@ SSA,2018,Sub-Saharan Africa (excluding high income),6.03233771776817
 SSA,2019,Sub-Saharan Africa (excluding high income),6.18089551293782
 SSA,2020,Sub-Saharan Africa (excluding high income),6.65249326111529
 SSA,2021,Sub-Saharan Africa (excluding high income),6.84750929089377
-SSA,2022,Sub-Saharan Africa (excluding high income),6.08211610820711
+SSA,2022,Sub-Saharan Africa (excluding high income),6.08211610820712
 SSA,2023,Sub-Saharan Africa (excluding high income),5.76152900751665
 SSA,2024,Sub-Saharan Africa (excluding high income),5.6711358365663
 SSA,2025,Sub-Saharan Africa (excluding high income),5.66118665705316
@@ -6673,7 +6673,7 @@ SST,2021,Small states,8.82676059647368
 SST,2022,Small states,8.21647080688741
 SST,2023,Small states,7.66141080204045
 SST,2024,Small states,7.68067610421584
-SST,2025,Small states,7.75850083202263
+SST,2025,Small states,7.75813417873824
 STP,1991,Sao Tome and Principe,14.493
 STP,1992,Sao Tome and Principe,14.65
 STP,1993,Sao Tome and Principe,14.46
@@ -6983,12 +6983,12 @@ TEA,2016,East Asia & Pacific (IDA & IBRD countries),4.0503221911626
 TEA,2017,East Asia & Pacific (IDA & IBRD countries),3.92821339454137
 TEA,2018,East Asia & Pacific (IDA & IBRD countries),3.81860609641702
 TEA,2019,East Asia & Pacific (IDA & IBRD countries),3.91155753249547
-TEA,2020,East Asia & Pacific (IDA & IBRD countries),4.38103635885362
-TEA,2021,East Asia & Pacific (IDA & IBRD countries),4.14006542894987
-TEA,2022,East Asia & Pacific (IDA & IBRD countries),4.24711639501186
-TEA,2023,East Asia & Pacific (IDA & IBRD countries),3.98514803684521
-TEA,2024,East Asia & Pacific (IDA & IBRD countries),3.91959262359653
-TEA,2025,East Asia & Pacific (IDA & IBRD countries),3.92396383247478
+TEA,2020,East Asia & Pacific (IDA & IBRD countries),4.38104020113593
+TEA,2021,East Asia & Pacific (IDA & IBRD countries),4.14007876580044
+TEA,2022,East Asia & Pacific (IDA & IBRD countries),4.24712263473625
+TEA,2023,East Asia & Pacific (IDA & IBRD countries),3.98515225031586
+TEA,2024,East Asia & Pacific (IDA & IBRD countries),3.9195970007974
+TEA,2025,East Asia & Pacific (IDA & IBRD countries),3.92396566047182
 TEC,1991,Europe & Central Asia (IDA & IBRD countries),5.90955131197024
 TEC,1992,Europe & Central Asia (IDA & IBRD countries),6.36813427704303
 TEC,1993,Europe & Central Asia (IDA & IBRD countries),7.03466450658659
@@ -7018,12 +7018,12 @@ TEC,2016,Europe & Central Asia (IDA & IBRD countries),7.43861188713932
 TEC,2017,Europe & Central Asia (IDA & IBRD countries),7.0901495889551
 TEC,2018,Europe & Central Asia (IDA & IBRD countries),6.64992815855912
 TEC,2019,Europe & Central Asia (IDA & IBRD countries),6.70220366105967
-TEC,2020,Europe & Central Asia (IDA & IBRD countries),7.20291679357834
-TEC,2021,Europe & Central Asia (IDA & IBRD countries),6.78803635122713
-TEC,2022,Europe & Central Asia (IDA & IBRD countries),5.62584537984402
-TEC,2023,Europe & Central Asia (IDA & IBRD countries),5.0769631792025
-TEC,2024,Europe & Central Asia (IDA & IBRD countries),4.71563232155562
-TEC,2025,Europe & Central Asia (IDA & IBRD countries),4.62126731959311
+TEC,2020,Europe & Central Asia (IDA & IBRD countries),7.20351690695425
+TEC,2021,Europe & Central Asia (IDA & IBRD countries),6.78876800263027
+TEC,2022,Europe & Central Asia (IDA & IBRD countries),5.62723245899945
+TEC,2023,Europe & Central Asia (IDA & IBRD countries),5.07983676683825
+TEC,2024,Europe & Central Asia (IDA & IBRD countries),4.71743113200913
+TEC,2025,Europe & Central Asia (IDA & IBRD countries),4.62127472020519
 TGO,1991,Togo,4.057
 TGO,1992,Togo,4.209
 TGO,1993,Togo,4.507
@@ -7267,8 +7267,8 @@ TMN,2020,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",9.6795
 TMN,2021,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",9.58930430798614
 TMN,2022,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",8.83598059809406
 TMN,2023,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",8.59209919735259
-TMN,2024,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",8.70657329890235
-TMN,2025,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",8.69378066221379
+TMN,2024,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",8.70637528099901
+TMN,2025,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",8.69442026309517
 TON,1991,Tonga,1.348
 TON,1992,Tonga,1.349
 TON,1993,Tonga,1.3
@@ -7889,12 +7889,12 @@ WLD,2016,World,5.97088327776689
 WLD,2017,World,5.89802388961045
 WLD,2018,World,5.7595415280045
 WLD,2019,World,5.58847960382446
-WLD,2020,World,6.58768935720693
-WLD,2021,World,6.04556088000376
-WLD,2022,World,5.23462796913747
-WLD,2023,World,4.84991713588619
-WLD,2024,World,4.80627976615483
-WLD,2025,World,4.7913330740211
+WLD,2020,World,6.58754697455279
+WLD,2021,World,6.04527375465429
+WLD,2022,World,5.23446792913104
+WLD,2023,World,4.84983997036236
+WLD,2024,World,4.80630170632427
+WLD,2025,World,4.79167094555329
 WSM,1991,Samoa,2.1
 WSM,1992,Samoa,2.439
 WSM,1993,Samoa,2.689
@@ -7959,12 +7959,12 @@ XD,2016,High income,6.11023166310052
 XD,2017,High income,5.57808653810898
 XD,2018,High income,5.0794494069113
 XD,2019,High income,4.76095962548232
-XD,2020,High income,6.46030036409899
-XD,2021,High income,5.56341269080663
-XD,2022,High income,4.50967974234969
-XD,2023,High income,4.33657934041449
-XD,2024,High income,4.36900295139978
-XD,2025,High income,4.40673460951033
+XD,2020,High income,6.45939633871225
+XD,2021,High income,5.56184278847544
+XD,2022,High income,4.50890372906544
+XD,2023,High income,4.33584557157261
+XD,2024,High income,4.36912092579736
+XD,2025,High income,4.40833933747398
 XM,1991,Low income,4.81357204866185
 XM,1992,Low income,4.88546517773896
 XM,1993,Low income,4.87614750873397
@@ -7998,8 +7998,8 @@ XM,2020,Low income,5.80412040229029
 XM,2021,Low income,5.83298884904326
 XM,2022,Low income,5.26019458558182
 XM,2023,Low income,5.07474818178355
-XM,2024,Low income,4.89022892217814
-XM,2025,Low income,4.89021265057929
+XM,2024,Low income,4.88992330890776
+XM,2025,Low income,4.89116814210201
 XN,1991,Lower middle income,6.27763808108201
 XN,1992,Lower middle income,6.27342538151348
 XN,1993,Lower middle income,6.39480966561725
@@ -8064,12 +8064,12 @@ XT,2016,Upper middle income,5.7624084064723
 XT,2017,Upper middle income,5.77337201527055
 XT,2018,Upper middle income,5.67121545409166
 XT,2019,Upper middle income,5.80585688987594
-XT,2020,Upper middle income,6.47637385311808
-XT,2021,Upper middle income,6.15372931005527
-XT,2022,Upper middle income,5.75041485644261
-XT,2023,Upper middle income,5.36297560426889
-XT,2024,Upper middle income,5.26143156011161
-XT,2025,Upper middle income,5.18391394822957
+XT,2020,Upper middle income,6.47647223912991
+XT,2021,Upper middle income,6.15384889979045
+XT,2022,Upper middle income,5.75058972064339
+XT,2023,Upper middle income,5.36333046655738
+XT,2024,Upper middle income,5.26164287544292
+XT,2025,Upper middle income,5.18389207138389
 YEM,1991,"Yemen, Rep.",8.428
 YEM,1992,"Yemen, Rep.",8.351
 YEM,1993,"Yemen, Rep.",8.343

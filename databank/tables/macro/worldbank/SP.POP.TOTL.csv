@@ -63,8 +63,8 @@ ABW,2020,Aruba,108587
 ABW,2021,Aruba,107700
 ABW,2022,Aruba,107310
 ABW,2023,Aruba,107359
-ABW,2024,Aruba,107995
-ABW,2025,Aruba,108785
+ABW,2024,Aruba,108016
+ABW,2025,Aruba,109545
 AFE,1960,Africa Eastern and Southern,130075728
 AFE,1961,Africa Eastern and Southern,133534923
 AFE,1962,Africa Eastern and Southern,137171659
@@ -394,7 +394,7 @@ ALB,2021,Albania,2489762
 ALB,2022,Albania,2451636
 ALB,2023,Albania,2411658
 ALB,2024,Albania,2377128
-ALB,2025,Albania,2349580
+ALB,2025,Albania,2349622
 AND,1960,Andorra,9510
 AND,1961,Andorra,10283
 AND,1962,Andorra,11086
@@ -521,12 +521,12 @@ ARB,2016,Arab World,419808341
 ARB,2017,Arab World,428315886
 ARB,2018,Arab World,435998060
 ARB,2019,Arab World,444281315
-ARB,2020,Arab World,453723239
-ARB,2021,Arab World,460646603
-ARB,2022,Arab World,471352066
-ARB,2023,Arab World,482105978
-ARB,2024,Arab World,492612632
-ARB,2025,Arab World,503356133
+ARB,2020,Arab World,453762770
+ARB,2021,Arab World,460889855
+ARB,2022,Arab World,471626974
+ARB,2023,Arab World,482512951
+ARB,2024,Arab World,492862604
+ARB,2025,Arab World,503371622
 ARE,1960,United Arab Emirates,131334
 ARE,1961,United Arab Emirates,137989
 ARE,1962,United Arab Emirates,144946
@@ -723,8 +723,8 @@ ARM,2020,Armenia,2961500
 ARM,2021,Armenia,2962300
 ARM,2022,Armenia,2969200
 ARM,2023,Armenia,2964300
-ARM,2024,Armenia,3033500
-ARM,2025,Armenia,3086700
+ARM,2024,Armenia,3033700
+ARM,2025,Armenia,3086600
 ASM,1960,American Samoa,20133
 ASM,1961,American Samoa,20666
 ASM,1962,American Samoa,21298
@@ -922,7 +922,7 @@ AUS,2021,Australia,25685412
 AUS,2022,Australia,26018721
 AUS,2023,Australia,26659922
 AUS,2024,Australia,27194286
-AUS,2025,Australia,27614411
+AUS,2025,Australia,27611026
 AUT,1960,Austria,7047539
 AUT,1961,Austria,7086299
 AUT,1962,Austria,7129864
@@ -988,7 +988,7 @@ AUT,2021,Austria,8955797
 AUT,2022,Austria,9041851
 AUT,2023,Austria,9131761
 AUT,2024,Austria,9177982
-AUT,2025,Austria,9208163
+AUT,2025,Austria,9206585
 AZE,1960,Azerbaijan,3894500
 AZE,1961,Azerbaijan,4045750
 AZE,1962,Azerbaijan,4168150
@@ -1054,7 +1054,7 @@ AZE,2021,Azerbaijan,10137750
 AZE,2022,Azerbaijan,10141756
 AZE,2023,Azerbaijan,10153958
 AZE,2024,Azerbaijan,10202830
-AZE,2025,Azerbaijan,10246996
+AZE,2025,Azerbaijan,10243620
 BDI,1960,Burundi,2764258
 BDI,1961,Burundi,2835119
 BDI,1962,Burundi,2907943
@@ -1185,8 +1185,8 @@ BEL,2020,Belgium,11538604
 BEL,2021,Belgium,11586195
 BEL,2022,Belgium,11680210
 BEL,2023,Belgium,11779946
-BEL,2024,Belgium,11858610
-BEL,2025,Belgium,11941781
+BEL,2024,Belgium,11850296
+BEL,2025,Belgium,11919402
 BEN,1960,Benin,2517286
 BEN,1961,Benin,2559223
 BEN,1962,Benin,2604659
@@ -1450,7 +1450,7 @@ BGR,2021,Bulgaria,6507301
 BGR,2022,Bulgaria,6465097
 BGR,2023,Bulgaria,6446596
 BGR,2024,Bulgaria,6441421
-BGR,2025,Bulgaria,6433302
+BGR,2025,Bulgaria,6430284
 BHR,1960,Bahrain,165477
 BHR,1961,Bahrain,172346
 BHR,1962,Bahrain,179349
@@ -1516,7 +1516,7 @@ BHR,2021,Bahrain,1504365
 BHR,2022,Bahrain,1524693
 BHR,2023,Bahrain,1577059
 BHR,2024,Bahrain,1588670
-BHR,2025,Bahrain,1600366
+BHR,2025,Bahrain,1603260
 BHS,1960,"Bahamas, The",116317
 BHS,1961,"Bahamas, The",122197
 BHS,1962,"Bahamas, The",128493
@@ -1714,7 +1714,7 @@ BLR,2021,Belarus,9302585
 BLR,2022,Belarus,9228071
 BLR,2023,Belarus,9178298
 BLR,2024,Belarus,9132629
-BLR,2025,Belarus,9085991
+BLR,2025,Belarus,9082690
 BLZ,1960,Belize,91318
 BLZ,1961,Belize,93632
 BLZ,1962,Belize,96042
@@ -2436,11 +2436,11 @@ CEB,2017,Central Europe and the Baltics,102337501
 CEB,2018,Central Europe and the Baltics,102074201
 CEB,2019,Central Europe and the Baltics,101864274
 CEB,2020,Central Europe and the Baltics,101215763
-CEB,2021,Central Europe and the Baltics,100205732
-CEB,2022,Central Europe and the Baltics,100071871
-CEB,2023,Central Europe and the Baltics,100183707
-CEB,2024,Central Europe and the Baltics,100061963
-CEB,2025,Central Europe and the Baltics,99814596
+CEB,2021,Central Europe and the Baltics,100206053
+CEB,2022,Central Europe and the Baltics,100116442
+CEB,2023,Central Europe and the Baltics,100187244
+CEB,2024,Central Europe and the Baltics,100069002
+CEB,2025,Central Europe and the Baltics,99844016
 CHE,1960,Switzerland,5327827
 CHE,1961,Switzerland,5434294
 CHE,1962,Switzerland,5573815
@@ -2505,8 +2505,8 @@ CHE,2020,Switzerland,8638167
 CHE,2021,Switzerland,8704546
 CHE,2022,Switzerland,8777088
 CHE,2023,Switzerland,8888822
-CHE,2024,Switzerland,9005582
-CHE,2025,Switzerland,9092436
+CHE,2024,Switzerland,9006644
+CHE,2025,Switzerland,9087659
 CHI,1960,Channel Islands,110808
 CHI,1961,Channel Islands,111782
 CHI,1962,Channel Islands,112953
@@ -3430,7 +3430,7 @@ CUW,2021,Curacao,153948
 CUW,2022,Curacao,153321
 CUW,2023,Curacao,154654
 CUW,2024,Curacao,155967
-CUW,2025,Curacao,156263
+CUW,2025,Curacao,157060
 CYM,1960,Cayman Islands,8428
 CYM,1961,Cayman Islands,8601
 CYM,1962,Cayman Islands,8781
@@ -3628,7 +3628,7 @@ CZE,2021,Czechia,10505772
 CZE,2022,Czechia,10672118
 CZE,2023,Czechia,10864042
 CZE,2024,Czechia,10905028
-CZE,2025,Czechia,10886878
+CZE,2025,Czechia,10912670
 DEU,1960,Germany,72814900
 DEU,1961,Germany,73377632
 DEU,1962,Germany,74025784
@@ -3694,7 +3694,7 @@ DEU,2021,Germany,83196078
 DEU,2022,Germany,83177813
 DEU,2023,Germany,83287273
 DEU,2024,Germany,83516593
-DEU,2025,Germany,83491249
+DEU,2025,Germany,83522129
 DJI,1960,Djibouti,86024
 DJI,1961,Djibouti,89390
 DJI,1962,Djibouti,93283
@@ -4085,12 +4085,12 @@ EAP,2016,East Asia & Pacific (excluding high income),2071486140
 EAP,2017,East Asia & Pacific (excluding high income),2087238522
 EAP,2018,East Asia & Pacific (excluding high income),2100698838
 EAP,2019,East Asia & Pacific (excluding high income),2112289891
-EAP,2020,East Asia & Pacific (excluding high income),2121866294
-EAP,2021,East Asia & Pacific (excluding high income),2128553744
-EAP,2022,East Asia & Pacific (excluding high income),2133560408
-EAP,2023,East Asia & Pacific (excluding high income),2137527754
-EAP,2024,East Asia & Pacific (excluding high income),2141122258
-EAP,2025,East Asia & Pacific (excluding high income),2143908411
+EAP,2020,East Asia & Pacific (excluding high income),2121871152
+EAP,2021,East Asia & Pacific (excluding high income),2128563458
+EAP,2022,East Asia & Pacific (excluding high income),2133570118
+EAP,2023,East Asia & Pacific (excluding high income),2137537468
+EAP,2024,East Asia & Pacific (excluding high income),2141131973
+EAP,2025,East Asia & Pacific (excluding high income),2143912268
 EAR,1960,Early-demographic dividend,968909356
 EAR,1961,Early-demographic dividend,994176841
 EAR,1962,Early-demographic dividend,1020130725
@@ -4155,8 +4155,8 @@ EAR,2020,Early-demographic dividend,3396051187
 EAR,2021,Early-demographic dividend,3432026092
 EAR,2022,Early-demographic dividend,3470644834
 EAR,2023,Early-demographic dividend,3511607650
-EAR,2024,Early-demographic dividend,3552306404
-EAR,2025,Early-demographic dividend,3592750579
+EAR,2024,Early-demographic dividend,3552270707
+EAR,2025,Early-demographic dividend,3592864882
 EAS,1960,East Asia & Pacific,1042818620
 EAS,1961,East Asia & Pacific,1044749888
 EAS,1962,East Asia & Pacific,1059216594
@@ -4217,12 +4217,12 @@ EAS,2016,East Asia & Pacific,2317076058
 EAS,2017,East Asia & Pacific,2333475520
 EAS,2018,East Asia & Pacific,2347576325
 EAS,2019,East Asia & Pacific,2359762190
-EAS,2020,East Asia & Pacific,2369420882
-EAS,2021,East Asia & Pacific,2375117716
-EAS,2022,East Asia & Pacific,2379617118
-EAS,2023,East Asia & Pacific,2384441485
-EAS,2024,East Asia & Pacific,2388319468
-EAS,2025,East Asia & Pacific,2390873921
+EAS,2020,East Asia & Pacific,2369425740
+EAS,2021,East Asia & Pacific,2375127430
+EAS,2022,East Asia & Pacific,2379626828
+EAS,2023,East Asia & Pacific,2384451199
+EAS,2024,East Asia & Pacific,2388329183
+EAS,2025,East Asia & Pacific,2390874393
 ECA,1960,Europe & Central Asia (excluding high income),128810451
 ECA,1961,Europe & Central Asia (excluding high income),131617926
 ECA,1962,Europe & Central Asia (excluding high income),134400419
@@ -4283,12 +4283,12 @@ ECA,2016,Europe & Central Asia (excluding high income),242224182
 ECA,2017,Europe & Central Asia (excluding high income),244308649
 ECA,2018,Europe & Central Asia (excluding high income),246400484
 ECA,2019,Europe & Central Asia (excluding high income),248576676
-ECA,2020,Europe & Central Asia (excluding high income),250351240
-ECA,2021,Europe & Central Asia (excluding high income),251867727
-ECA,2022,Europe & Central Asia (excluding high income),250514347
-ECA,2023,Europe & Central Asia (excluding high income),248718948
-ECA,2024,Europe & Central Asia (excluding high income),250394482
-ECA,2025,Europe & Central Asia (excluding high income),253280471
+ECA,2020,Europe & Central Asia (excluding high income),250406445
+ECA,2021,Europe & Central Asia (excluding high income),251932077
+ECA,2022,Europe & Central Asia (excluding high income),250603407
+ECA,2023,Europe & Central Asia (excluding high income),248843813
+ECA,2024,Europe & Central Asia (excluding high income),250494590
+ECA,2025,Europe & Central Asia (excluding high income),253297741
 ECS,1960,Europe & Central Asia,667887356
 ECS,1961,Europe & Central Asia,675548634
 ECS,1962,Europe & Central Asia,683341199
@@ -4349,12 +4349,12 @@ ECS,2016,Europe & Central Asia,911578015
 ECS,2017,Europe & Central Asia,915063823
 ECS,2018,Europe & Central Asia,918415818
 ECS,2019,Europe & Central Asia,921929161
-ECS,2020,Europe & Central Asia,923660463
-ECS,2021,Europe & Central Asia,924375980
-ECS,2022,Europe & Central Asia,924267385
-ECS,2023,Europe & Central Asia,924805070
-ECS,2024,Europe & Central Asia,928566925
-ECS,2025,Europe & Central Asia,932525035
+ECS,2020,Europe & Central Asia,923677463
+ECS,2021,Europe & Central Asia,924492206
+ECS,2022,Europe & Central Asia,924804431
+ECS,2023,Europe & Central Asia,925584145
+ECS,2024,Europe & Central Asia,929491105
+ECS,2025,Europe & Central Asia,933441290
 ECU,1960,Ecuador,4590891
 ECU,1961,Ecuador,4722331
 ECU,1962,Ecuador,4859269
@@ -4547,12 +4547,12 @@ EMU,2016,Euro area,351027116
 EMU,2017,Euro area,351613647
 EMU,2018,Euro area,352303991
 EMU,2019,Euro area,353113327
-EMU,2020,Euro area,353536838
-EMU,2021,Euro area,353715415
-EMU,2022,Euro area,354666175
-EMU,2023,Euro area,356209318
-EMU,2024,Euro area,357603357
-EMU,2025,Euro area,358664361
+EMU,2020,Euro area,353498634
+EMU,2021,Euro area,353766972
+EMU,2022,Euro area,355074140
+EMU,2023,Euro area,356863199
+EMU,2024,Euro area,358422830
+EMU,2025,Euro area,359528455
 ERI,1960,Eritrea,972547
 ERI,1961,Eritrea,995573
 ERI,1962,Eritrea,1019788
@@ -4683,8 +4683,8 @@ ESP,2020,Spain,47359424
 ESP,2021,Spain,47443821
 ESP,2022,Spain,47786102
 ESP,2023,Spain,48352528
-ESP,2024,Spain,48848840
-ESP,2025,Spain,49355143
+ESP,2024,Spain,48873996
+ESP,2025,Spain,49359198
 EST,1960,Estonia,1211537
 EST,1961,Estonia,1225077
 EST,1962,Estonia,1241623
@@ -4750,7 +4750,7 @@ EST,2021,Estonia,1330932
 EST,2022,Estonia,1348840
 EST,2023,Estonia,1370286
 EST,2024,Estonia,1372341
-EST,2025,Estonia,1366475
+EST,2025,Estonia,1365370
 ETH,1960,Ethiopia,21376693
 ETH,1961,Ethiopia,21906102
 ETH,1962,Ethiopia,22465126
@@ -4877,12 +4877,12 @@ EUU,2016,European Union,444676652
 EUU,2017,European Union,445321060
 EUU,2018,European Union,446058453
 EUU,2019,European Union,446910453
-EUU,2020,European Union,446870959
-EUU,2021,European Union,446228281
-EUU,2022,European Union,447203596
-EUU,2023,European Union,448897545
-EUU,2024,European Union,450228188
-EUU,2025,European Union,451127411
+EUU,2020,European Union,446832755
+EUU,2021,European Union,446280159
+EUU,2022,European Union,447651585
+EUU,2023,European Union,449551766
+EUU,2024,European Union,451051221
+EUU,2025,European Union,452018246
 FCV,1960,"Fragility, Conflict, and Violence (FCV) situations",244557541
 FCV,1961,"Fragility, Conflict, and Violence (FCV) situations",249865310
 FCV,1962,"Fragility, Conflict, and Violence (FCV) situations",255396951
@@ -4947,8 +4947,8 @@ FCV,2020,"Fragility, Conflict, and Violence (FCV) situations",994374267
 FCV,2021,"Fragility, Conflict, and Violence (FCV) situations",1015788062
 FCV,2022,"Fragility, Conflict, and Violence (FCV) situations",1034802200
 FCV,2023,"Fragility, Conflict, and Violence (FCV) situations",1054625719
-FCV,2024,"Fragility, Conflict, and Violence (FCV) situations",1078261697
-FCV,2025,"Fragility, Conflict, and Violence (FCV) situations",1103451863
+FCV,2024,"Fragility, Conflict, and Violence (FCV) situations",1078226000
+FCV,2025,"Fragility, Conflict, and Violence (FCV) situations",1103563272
 FIN,1960,Finland,4429634
 FIN,1961,Finland,4461005
 FIN,1962,Finland,4491443
@@ -5014,7 +5014,7 @@ FIN,2021,Finland,5541017
 FIN,2022,Finland,5556106
 FIN,2023,Finland,5583911
 FIN,2024,Finland,5619911
-FIN,2025,Finland,5646436
+FIN,2025,Finland,5644426
 FJI,1960,Fiji,404887
 FJI,1961,Fiji,417406
 FJI,1962,Fiji,430536
@@ -5142,11 +5142,11 @@ FRA,2017,France,66918020
 FRA,2018,France,67158348
 FRA,2019,France,67382061
 FRA,2020,France,67601110
-FRA,2021,France,67842811
-FRA,2022,France,68184457
-FRA,2023,France,68372286
-FRA,2024,France,68551653
-FRA,2025,France,68720337
+FRA,2021,France,67910136
+FRA,2022,France,68263853
+FRA,2023,France,68552653
+FRA,2024,France,68775952
+FRA,2025,France,68997455
 FRO,1960,Faroe Islands,34127
 FRO,1961,Faroe Islands,34557
 FRO,1962,Faroe Islands,34963
@@ -5207,12 +5207,12 @@ FRO,2016,Faroe Islands,49463
 FRO,2017,Faroe Islands,50179
 FRO,2018,Faroe Islands,50997
 FRO,2019,Faroe Islands,51790
-FRO,2020,Faroe Islands,52561
-FRO,2021,Faroe Islands,53291
-FRO,2022,Faroe Islands,53903
-FRO,2023,Faroe Islands,54398
-FRO,2024,Faroe Islands,54640
-FRO,2025,Faroe Islands,54900
+FRO,2020,Faroe Islands,52560
+FRO,2021,Faroe Islands,53289
+FRO,2022,Faroe Islands,53900
+FRO,2023,Faroe Islands,54394
+FRO,2024,Faroe Islands,54623
+FRO,2025,Faroe Islands,54862
 FSM,1960,"Micronesia, Fed. Sts.",43061
 FSM,1961,"Micronesia, Fed. Sts.",44610
 FSM,1962,"Micronesia, Fed. Sts.",46218
@@ -5410,7 +5410,7 @@ GBR,2021,United Kingdom,66978000
 GBR,2022,United Kingdom,67636000
 GBR,2023,United Kingdom,68526000
 GBR,2024,United Kingdom,69281000
-GBR,2025,United Kingdom,69487000
+GBR,2025,United Kingdom,69502000
 GEO,1960,Georgia,3645600
 GEO,1961,Georgia,3703600
 GEO,1962,Georgia,3760300
@@ -5471,11 +5471,11 @@ GEO,2016,Georgia,3727505
 GEO,2017,Georgia,3728004
 GEO,2018,Georgia,3726549
 GEO,2019,Georgia,3720161
-GEO,2020,Georgia,3722716
-GEO,2021,Georgia,3708610
-GEO,2022,Georgia,3712502
-GEO,2023,Georgia,3715483
-GEO,2024,Georgia,3812518
+GEO,2020,Georgia,3777921
+GEO,2021,Georgia,3772960
+GEO,2022,Georgia,3801562
+GEO,2023,Georgia,3868779
+GEO,2024,Georgia,3912672
 GEO,2025,Georgia,3935766
 GHA,1960,Ghana,6961215
 GHA,1961,Ghana,7162667
@@ -5933,12 +5933,12 @@ GRC,2016,Greece,10775971
 GRC,2017,Greece,10754679
 GRC,2018,Greece,10732882
 GRC,2019,Greece,10721582
-GRC,2020,Greece,10698599
-GRC,2021,Greece,10570130
-GRC,2022,Greece,10437805
-GRC,2023,Greece,10407351
-GRC,2024,Greece,10405134
-GRC,2025,Greece,10413962
+GRC,2020,Greece,10583968
+GRC,2021,Greece,10508486
+GRC,2022,Greece,10431748
+GRC,2023,Greece,10388816
+GRC,2024,Greece,10374050
+GRC,2025,Greece,10369461
 GRD,1960,Grenada,94058
 GRD,1961,Grenada,95335
 GRD,1962,Grenada,96375
@@ -6531,8 +6531,8 @@ HRV,2020,Croatia,3914206
 HRV,2021,Croatia,3878981
 HRV,2022,Croatia,3855641
 HRV,2023,Croatia,3859686
-HRV,2024,Croatia,3866200
-HRV,2025,Croatia,3876200
+HRV,2024,Croatia,3866233
+HRV,2025,Croatia,3874993
 HTI,1960,Haiti,3858443
 HTI,1961,Haiti,3929030
 HTI,1962,Haiti,4001575
@@ -6661,10 +6661,10 @@ HUN,2018,Hungary,9706964
 HUN,2019,Hungary,9694824
 HUN,2020,Hungary,9670419
 HUN,2021,Hungary,9630932
-HUN,2022,Hungary,9605074
+HUN,2022,Hungary,9644437
 HUN,2023,Hungary,9592186
 HUN,2024,Hungary,9562065
-HUN,2025,Hungary,9514251
+HUN,2025,Hungary,9513965
 IBD,1960,IBRD only,1893704624
 IBD,1961,IBRD only,1915613080
 IBD,1962,IBRD only,1950274734
@@ -6725,12 +6725,12 @@ IBD,2016,IBRD only,4721566970
 IBD,2017,IBRD only,4765773411
 IBD,2018,IBRD only,4806981820
 IBD,2019,IBRD only,4845075024
-IBD,2020,IBRD only,4878296727
-IBD,2021,IBRD only,4905212516
-IBD,2022,IBRD only,4928196300
-IBD,2023,IBRD only,4952209753
-IBD,2024,IBRD only,4979670326
-IBD,2025,IBRD only,5006926951
+IBD,2020,IBRD only,4878356790
+IBD,2021,IBRD only,4905286901
+IBD,2022,IBRD only,4928295731
+IBD,2023,IBRD only,4952344672
+IBD,2024,IBRD only,4979783742
+IBD,2025,IBRD only,5006938008
 IBT,1960,IDA & IBRD total,2289192009
 IBT,1961,IDA & IBRD total,2321079191
 IBT,1962,IDA & IBRD total,2366117598
@@ -6791,12 +6791,12 @@ IBT,2016,IDA & IBRD total,6359496256
 IBT,2017,IDA & IBRD total,6439279067
 IBT,2018,IDA & IBRD total,6517257782
 IBT,2019,IDA & IBRD total,6593373309
-IBT,2020,IDA & IBRD total,6665588686
-IBT,2021,IDA & IBRD total,6731708832
-IBT,2022,IDA & IBRD total,6793703268
-IBT,2023,IDA & IBRD total,6857438587
-IBT,2024,IDA & IBRD total,6925362193
-IBT,2025,IDA & IBRD total,6993790788
+IBT,2020,IDA & IBRD total,6665648749
+IBT,2021,IDA & IBRD total,6731783217
+IBT,2022,IDA & IBRD total,6793802699
+IBT,2023,IDA & IBRD total,6857573506
+IBT,2024,IDA & IBRD total,6925439912
+IBT,2025,IDA & IBRD total,6993920334
 IDA,1960,IDA total,395487385
 IDA,1961,IDA total,405466111
 IDA,1962,IDA total,415842864
@@ -6861,8 +6861,8 @@ IDA,2020,IDA total,1787291959
 IDA,2021,IDA total,1826496316
 IDA,2022,IDA total,1865506968
 IDA,2023,IDA total,1905228834
-IDA,2024,IDA total,1945691867
-IDA,2025,IDA total,1986863837
+IDA,2024,IDA total,1945656170
+IDA,2025,IDA total,1986982326
 IDB,1960,IDA blend,124475467
 IDB,1961,IDA blend,127688784
 IDB,1962,IDA blend,131049320
@@ -7059,8 +7059,8 @@ IDX,2020,IDA only,1160851651
 IDX,2021,IDA only,1187299997
 IDX,2022,IDA only,1213611049
 IDX,2023,IDA only,1240832942
-IDX,2024,IDA only,1268734216
-IDX,2025,IDA only,1297080455
+IDX,2024,IDA only,1268698519
+IDX,2025,IDA only,1297198944
 IMN,1960,Isle of Man,48868
 IMN,1961,Isle of Man,48451
 IMN,1962,Isle of Man,48688
@@ -7257,8 +7257,8 @@ IRL,2020,Ireland,5039747
 IRL,2021,Ireland,5110585
 IRL,2022,Ireland,5212836
 IRL,2023,Ireland,5311538
-IRL,2024,Ireland,5395790
-IRL,2025,Ireland,5484367
+IRL,2024,Ireland,5395980
+IRL,2025,Ireland,5475422
 IRN,1960,"Iran, Islamic Rep.",21470434
 IRN,1961,"Iran, Islamic Rep.",22125726
 IRN,1962,"Iran, Islamic Rep.",22807907
@@ -7456,7 +7456,7 @@ ISL,2021,Iceland,372520
 ISL,2022,Iceland,382003
 ISL,2023,Iceland,385663
 ISL,2024,Iceland,386506
-ISL,2025,Iceland,392404
+ISL,2025,Iceland,391884
 ISR,1960,Israel,2114020
 ISR,1961,Israel,2185000
 ISR,1962,Israel,2293000
@@ -7587,8 +7587,8 @@ ITA,2020,Italy,59438851
 ITA,2021,Italy,59133173
 ITA,2022,Italy,59013667
 ITA,2023,Italy,58984216
-ITA,2024,Italy,58952704
-ITA,2025,Italy,58915656
+ITA,2024,Italy,58957347
+ITA,2025,Italy,58943146
 JAM,1960,Jamaica,1650005
 JAM,1961,Jamaica,1673261
 JAM,1962,Jamaica,1696932
@@ -8775,8 +8775,8 @@ LCN,2020,Latin America & Caribbean,645498187
 LCN,2021,Latin America & Caribbean,649236092
 LCN,2022,Latin America & Caribbean,653108131
 LCN,2023,Latin America & Caribbean,657616519
-LCN,2024,Latin America & Caribbean,662185614
-LCN,2025,Latin America & Caribbean,666592570
+LCN,2024,Latin America & Caribbean,662185635
+LCN,2025,Latin America & Caribbean,666594127
 LDC,1960,Least developed countries: UN classification,245048596
 LDC,1961,Least developed countries: UN classification,250984924
 LDC,1962,Least developed countries: UN classification,257173413
@@ -8907,8 +8907,8 @@ LIE,2020,Liechtenstein,38901
 LIE,2021,Liechtenstein,39182
 LIE,2022,Liechtenstein,39493
 LIE,2023,Liechtenstein,39846
-LIE,2024,Liechtenstein,40450
-LIE,2025,Liechtenstein,41024
+LIE,2024,Liechtenstein,40451
+LIE,2025,Liechtenstein,41057
 LKA,1960,Sri Lanka,9661389
 LKA,1961,Sri Lanka,9899372
 LKA,1962,Sri Lanka,10143754
@@ -9035,12 +9035,12 @@ LMY,2016,Low & middle income,6153938165
 LMY,2017,Low & middle income,6233470764
 LMY,2018,Low & middle income,6311329885
 LMY,2019,Low & middle income,6387395177
-LMY,2020,Low & middle income,6460393883
-LMY,2021,Low & middle income,6527758150
-LMY,2022,Low & middle income,6590522389
-LMY,2023,Low & middle income,6654784822
-LMY,2024,Low & middle income,6722971301
-LMY,2025,Low & middle income,6791684991
+LMY,2020,Low & middle income,6460453946
+LMY,2021,Low & middle income,6527832214
+LMY,2022,Low & middle income,6590621159
+LMY,2023,Low & middle income,6654919401
+LMY,2024,Low & middle income,6723045427
+LMY,2025,Low & middle income,6791817527
 LSO,1960,Lesotho,736500
 LSO,1961,Lesotho,758824
 LSO,1962,Lesotho,781814
@@ -9167,12 +9167,12 @@ LTE,2016,Late-demographic dividend,2270841806
 LTE,2017,Late-demographic dividend,2285870134
 LTE,2018,Late-demographic dividend,2298394042
 LTE,2019,Late-demographic dividend,2308878047
-LTE,2020,Late-demographic dividend,2316152452
-LTE,2021,Late-demographic dividend,2320127658
-LTE,2022,Late-demographic dividend,2323799602
-LTE,2023,Late-demographic dividend,2326294294
-LTE,2024,Late-demographic dividend,2328876323
-LTE,2025,Late-demographic dividend,2330425681
+LTE,2020,Late-demographic dividend,2316252046
+LTE,2021,Late-demographic dividend,2320445295
+LTE,2022,Late-demographic dividend,2324178488
+LTE,2023,Late-demographic dividend,2326839383
+LTE,2024,Late-demographic dividend,2329279032
+LTE,2025,Late-demographic dividend,2330341302
 LTU,1960,Lithuania,2778550
 LTU,1961,Lithuania,2823550
 LTU,1962,Lithuania,2863350
@@ -9238,7 +9238,7 @@ LTU,2021,Lithuania,2808380
 LTU,2022,Lithuania,2831639
 LTU,2023,Lithuania,2871585
 LTU,2024,Lithuania,2888278
-LTU,2025,Lithuania,2888774
+LTU,2025,Lithuania,2889128
 LUX,1960,Luxembourg,313970
 LUX,1961,Luxembourg,316845
 LUX,1962,Luxembourg,320750
@@ -9304,7 +9304,7 @@ LUX,2021,Luxembourg,640064
 LUX,2022,Luxembourg,653103
 LUX,2023,Luxembourg,666430
 LUX,2024,Luxembourg,677012
-LUX,2025,Luxembourg,686970
+LUX,2025,Luxembourg,686466
 LVA,1960,Latvia,2120979
 LVA,1961,Latvia,2152681
 LVA,1962,Latvia,2181586
@@ -9367,10 +9367,10 @@ LVA,2018,Latvia,1927174
 LVA,2019,Latvia,1913822
 LVA,2020,Latvia,1900449
 LVA,2021,Latvia,1884490
-LVA,2022,Latvia,1879383
-LVA,2023,Latvia,1883710
-LVA,2024,Latvia,1866124
-LVA,2025,Latvia,1847785
+LVA,2022,Latvia,1883930
+LVA,2023,Latvia,1886907
+LVA,2024,Latvia,1869570
+LVA,2025,Latvia,1852831
 MAC,1960,"Macao SAR, China",173315
 MAC,1961,"Macao SAR, China",173323
 MAC,1962,"Macao SAR, China",177810
@@ -9698,9 +9698,9 @@ MDA,2019,Moldova,2664224
 MDA,2020,Moldova,2635130
 MDA,2021,Moldova,2595809
 MDA,2022,Moldova,2528654
-MDA,2023,Moldova,2457783
-MDA,2024,Moldova,2402306
-MDA,2025,Moldova,2360527
+MDA,2023,Moldova,2429352
+MDA,2024,Moldova,2402060
+MDA,2025,Moldova,2377108
 MDG,1960,Madagascar,5111029
 MDG,1961,Madagascar,5246158
 MDG,1962,Madagascar,5384150
@@ -9893,12 +9893,12 @@ MEA,2016,"Middle East, North Africa, Afghanistan & Pakistan",707023525
 MEA,2017,"Middle East, North Africa, Afghanistan & Pakistan",718887744
 MEA,2018,"Middle East, North Africa, Afghanistan & Pakistan",730362334
 MEA,2019,"Middle East, North Africa, Afghanistan & Pakistan",742714463
-MEA,2020,"Middle East, North Africa, Afghanistan & Pakistan",756405281
-MEA,2021,"Middle East, North Africa, Afghanistan & Pakistan",767578451
-MEA,2022,"Middle East, North Africa, Afghanistan & Pakistan",782349366
-MEA,2023,"Middle East, North Africa, Afghanistan & Pakistan",797801454
-MEA,2024,"Middle East, North Africa, Afghanistan & Pakistan",813173936
-MEA,2025,"Middle East, North Africa, Afghanistan & Pakistan",828025185
+MEA,2020,"Middle East, North Africa, Afghanistan & Pakistan",756444812
+MEA,2021,"Middle East, North Africa, Afghanistan & Pakistan",767821703
+MEA,2022,"Middle East, North Africa, Afghanistan & Pakistan",782624274
+MEA,2023,"Middle East, North Africa, Afghanistan & Pakistan",798208427
+MEA,2024,"Middle East, North Africa, Afghanistan & Pakistan",813423908
+MEA,2025,"Middle East, North Africa, Afghanistan & Pakistan",828042222
 MEX,1960,Mexico,36724615
 MEX,1961,Mexico,37890118
 MEX,1962,Mexico,39129200
@@ -10091,12 +10091,12 @@ MIC,2016,Middle income,5553928978
 MIC,2017,Middle income,5616970904
 MIC,2018,Middle income,5677402468
 MIC,2019,Middle income,5735139879
-MIC,2020,Middle income,5789502859
-MIC,2021,Middle income,5838421323
-MIC,2022,Middle income,5882746344
-MIC,2023,Middle income,5927622764
-MIC,2024,Middle income,5975818672
-MIC,2025,Middle income,6024194822
+MIC,2020,Middle income,5789562922
+MIC,2021,Middle income,5838495387
+MIC,2022,Middle income,5882845114
+MIC,2023,Middle income,5927757343
+MIC,2024,Middle income,5975928495
+MIC,2025,Middle income,6024215949
 MKD,1960,North Macedonia,1435059
 MKD,1961,North Macedonia,1455171
 MKD,1962,North Macedonia,1471745
@@ -10162,7 +10162,7 @@ MKD,2021,North Macedonia,1837114
 MKD,2022,North Macedonia,1831712
 MKD,2023,North Macedonia,1827816
 MKD,2024,North Macedonia,1824359
-MKD,2025,North Macedonia,1820909
+MKD,2025,North Macedonia,1820509
 MLI,1960,Mali,5402550
 MLI,1961,Mali,5482283
 MLI,1962,Mali,5563917
@@ -10294,7 +10294,7 @@ MLT,2021,Malta,518150
 MLT,2022,Malta,531113
 MLT,2023,Malta,552747
 MLT,2024,Malta,568847
-MLT,2025,Malta,579704
+MLT,2025,Malta,581252
 MMR,1960,Myanmar,21730250
 MMR,1961,Myanmar,22210581
 MMR,1962,Myanmar,22704719
@@ -10425,8 +10425,8 @@ MNA,2020,"Middle East, North Africa, Afghanistan & Pakistan (excluding high inco
 MNA,2021,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",704458802
 MNA,2022,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",716508657
 MNA,2023,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",729077445
-MNA,2024,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",741690916
-MNA,2025,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",753903407
+MNA,2024,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",741655219
+MNA,2025,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",754014816
 MNE,1960,Montenegro,480579
 MNE,1961,Montenegro,491140
 MNE,1962,Montenegro,502558
@@ -10492,7 +10492,7 @@ MNE,2021,Montenegro,625053
 MNE,2022,Montenegro,623591
 MNE,2023,Montenegro,623529
 MNE,2024,Montenegro,623525
-MNE,2025,Montenegro,623129
+MNE,2025,Montenegro,623115
 MNG,1960,Mongolia,977595
 MNG,1961,Mongolia,1009284
 MNG,1962,Mongolia,1041444
@@ -10553,12 +10553,12 @@ MNG,2016,Mongolia,3088856
 MNG,2017,Mongolia,3148917
 MNG,2018,Mongolia,3208189
 MNG,2019,Mongolia,3267673
-MNG,2020,Mongolia,3327204
-MNG,2021,Mongolia,3383741
-MNG,2022,Mongolia,3433748
-MNG,2023,Mongolia,3481145
-MNG,2024,Mongolia,3524788
-MNG,2025,Mongolia,3568978
+MNG,2020,Mongolia,3332062
+MNG,2021,Mongolia,3393455
+MNG,2022,Mongolia,3443458
+MNG,2023,Mongolia,3490859
+MNG,2024,Mongolia,3534503
+MNG,2025,Mongolia,3572835
 MNP,1960,Northern Mariana Islands,8736
 MNP,1961,Northern Mariana Islands,8995
 MNP,1962,Northern Mariana Islands,9280
@@ -11416,7 +11416,7 @@ NLD,2021,Netherlands,17533044
 NLD,2022,Netherlands,17700982
 NLD,2023,Netherlands,17877117
 NLD,2024,Netherlands,17993485
-NLD,2025,Netherlands,18087633
+NLD,2025,Netherlands,18087118
 NOR,1960,Norway,3581239
 NOR,1961,Norway,3609800
 NOR,1962,Norway,3638918
@@ -11480,8 +11480,8 @@ NOR,2019,Norway,5347896
 NOR,2020,Norway,5379475
 NOR,2021,Norway,5408320
 NOR,2022,Norway,5457127
-NOR,2023,Norway,5519601
-NOR,2024,Norway,5572279
+NOR,2023,Norway,5519594
+NOR,2024,Norway,5572272
 NOR,2025,Norway,5610870
 NPL,1960,Nepal,10123658
 NPL,1961,Nepal,10318396
@@ -11741,12 +11741,12 @@ OED,2016,OECD members,1340141055
 OED,2017,OECD members,1348125258
 OED,2018,OECD members,1356197538
 OED,2019,OECD members,1364143219
-OED,2020,OECD members,1369306579
-OED,2021,OECD members,1371780402
-OED,2022,OECD members,1378591781
-OED,2023,OECD members,1387846131
-OED,2024,OECD members,1396826761
-OED,2025,OECD members,1402243571
+OED,2020,OECD members,1369268375
+OED,2021,OECD members,1371831959
+OED,2022,OECD members,1379039109
+OED,2023,OECD members,1388500005
+OED,2024,OECD members,1397647256
+OED,2025,OECD members,1403121435
 OMN,1960,Oman,530485
 OMN,1961,Oman,539854
 OMN,1962,Oman,549941
@@ -11878,7 +11878,7 @@ OSS,2021,Other small states,12541889
 OSS,2022,Other small states,12699005
 OSS,2023,Other small states,12822134
 OSS,2024,Other small states,12931878
-OSS,2025,Other small states,13034928
+OSS,2025,Other small states,13034837
 PAK,1960,Pakistan,45709310
 PAK,1961,Pakistan,46921277
 PAK,1962,Pakistan,48156128
@@ -12340,7 +12340,7 @@ POL,2021,Poland,36981559
 POL,2022,Poland,36821749
 POL,2023,Poland,36687353
 POL,2024,Poland,36559233
-POL,2025,Poland,36435861
+POL,2025,Poland,36415130
 PRE,1960,Pre-demographic dividend,188920253
 PRE,1961,Pre-demographic dividend,193342737
 PRE,1962,Pre-demographic dividend,198004977
@@ -12599,12 +12599,12 @@ PRT,2016,Portugal,10325452
 PRT,2017,Portugal,10300300
 PRT,2018,Portugal,10283822
 PRT,2019,Portugal,10286263
-PRT,2020,Portugal,10297081
-PRT,2021,Portugal,10361831
-PRT,2022,Portugal,10434332
-PRT,2023,Portugal,10578174
-PRT,2024,Portugal,10694681
-PRT,2025,Portugal,10804871
+PRT,2020,Portugal,10373508
+PRT,2021,Portugal,10407707
+PRT,2022,Portugal,10764411
+PRT,2023,Portugal,11067026
+PRT,2024,Portugal,11295785
+PRT,2025,Portugal,11405627
 PRY,1960,Paraguay,1883514
 PRY,1961,Paraguay,1927394
 PRY,1962,Paraguay,1973130
@@ -12833,12 +12833,12 @@ PST,2016,Post-demographic dividend,1102965925
 PST,2017,Post-demographic dividend,1107159559
 PST,2018,Post-demographic dividend,1111104033
 PST,2019,Post-demographic dividend,1114895817
-PST,2020,Post-demographic dividend,1117003860
-PST,2021,Post-demographic dividend,1116578102
-PST,2022,Post-demographic dividend,1117420833
-PST,2023,Post-demographic dividend,1121263972
-PST,2024,Post-demographic dividend,1128299339
-PST,2025,Post-demographic dividend,1132621782
+PST,2020,Post-demographic dividend,1116965656
+PST,2021,Post-demographic dividend,1116629659
+PST,2022,Post-demographic dividend,1117863614
+PST,2023,Post-demographic dividend,1121914649
+PST,2024,Post-demographic dividend,1129116231
+PST,2025,Post-demographic dividend,1133519307
 PYF,1960,French Polynesia,83671
 PYF,1961,French Polynesia,85434
 PYF,1962,French Polynesia,87261
@@ -12965,12 +12965,12 @@ QAT,2016,Qatar,2477113
 QAT,2017,Qatar,2545820
 QAT,2018,Qatar,2580734
 QAT,2019,Qatar,2638657
-QAT,2020,Qatar,2794148
-QAT,2021,Qatar,2504910
-QAT,2022,Qatar,2657333
-QAT,2023,Qatar,2656032
-QAT,2024,Qatar,2857822
-QAT,2025,Qatar,2972215
+QAT,2020,Qatar,2833679
+QAT,2021,Qatar,2748162
+QAT,2022,Qatar,2932241
+QAT,2023,Qatar,3063005
+QAT,2024,Qatar,3143491
+QAT,2025,Qatar,2873401
 ROU,1960,Romania,18406905
 ROU,1961,Romania,18555250
 ROU,1962,Romania,18676550
@@ -13032,11 +13032,11 @@ ROU,2017,Romania,19588715
 ROU,2018,Romania,19473970
 ROU,2019,Romania,19371648
 ROU,2020,Romania,19265250
-ROU,2021,Romania,19122059
-ROU,2022,Romania,19048502
-ROU,2023,Romania,19061062
-ROU,2024,Romania,19051804
-ROU,2025,Romania,19020271
+ROU,2021,Romania,19122380
+ROU,2022,Romania,19049163
+ROU,2023,Romania,19061402
+ROU,2024,Romania,19055364
+ROU,2025,Romania,19042237
 RUS,1960,Russian Federation,119897000
 RUS,1961,Russian Federation,121236000
 RUS,1962,Russian Federation,122591000
@@ -13894,7 +13894,7 @@ SRB,2021,Serbia,6834326
 SRB,2022,Serbia,6664449
 SRB,2023,Serbia,6623183
 SRB,2024,Serbia,6586476
-SRB,2025,Serbia,6549143
+SRB,2025,Serbia,6549901
 SSA,1960,Sub-Saharan Africa (excluding high income),227664953
 SSA,1961,Sub-Saharan Africa (excluding high income),233198708
 SSA,1962,Sub-Saharan Africa (excluding high income),238982373
@@ -14158,7 +14158,7 @@ SST,2021,Small states,19646549
 SST,2022,Small states,19852364
 SST,2023,Small states,20031262
 SST,2024,Small states,20193405
-SST,2025,Small states,20347135
+SST,2025,Small states,20347044
 STP,1960,Sao Tome and Principe,68012
 STP,1961,Sao Tome and Principe,68707
 STP,1962,Sao Tome and Principe,69403
@@ -14356,7 +14356,7 @@ SVK,2021,Slovak Republic,5447247
 SVK,2022,Slovak Republic,5431752
 SVK,2023,Slovak Republic,5426740
 SVK,2024,Slovak Republic,5422069
-SVK,2025,Slovak Republic,5413813
+SVK,2025,Slovak Republic,5414429
 SVN,1960,Slovenia,1584720
 SVN,1961,Slovenia,1594131
 SVN,1962,Slovenia,1603649
@@ -14422,7 +14422,7 @@ SVN,2021,Slovenia,2108079
 SVN,2022,Slovenia,2112076
 SVN,2023,Slovenia,2120461
 SVN,2024,Slovenia,2127400
-SVN,2025,Slovenia,2130986
+SVN,2025,Slovenia,2132979
 SWE,1960,Sweden,7484656
 SWE,1961,Sweden,7519998
 SWE,1962,Sweden,7561588
@@ -14751,8 +14751,8 @@ SYR,2020,Syrian Arab Republic,21049429
 SYR,2021,Syrian Arab Republic,21628839
 SYR,2022,Syrian Arab Republic,22462173
 SYR,2023,Syrian Arab Republic,23594623
-SYR,2024,Syrian Arab Republic,24672760
-SYR,2025,Syrian Arab Republic,25620427
+SYR,2024,Syrian Arab Republic,24637063
+SYR,2025,Syrian Arab Republic,25731836
 TCA,1960,Turks and Caicos Islands,5599
 TCA,1961,Turks and Caicos Islands,5622
 TCA,1962,Turks and Caicos Islands,5636
@@ -14945,12 +14945,12 @@ TEA,2016,East Asia & Pacific (IDA & IBRD countries),2045816761
 TEA,2017,East Asia & Pacific (IDA & IBRD countries),2061449949
 TEA,2018,East Asia & Pacific (IDA & IBRD countries),2074796982
 TEA,2019,East Asia & Pacific (IDA & IBRD countries),2086281644
-TEA,2020,East Asia & Pacific (IDA & IBRD countries),2095759417
-TEA,2021,East Asia & Pacific (IDA & IBRD countries),2102350702
-TEA,2022,East Asia & Pacific (IDA & IBRD countries),2107261123
-TEA,2023,East Asia & Pacific (IDA & IBRD countries),2111139152
-TEA,2024,East Asia & Pacific (IDA & IBRD countries),2114653077
-TEA,2025,East Asia & Pacific (IDA & IBRD countries),2117367063
+TEA,2020,East Asia & Pacific (IDA & IBRD countries),2095764275
+TEA,2021,East Asia & Pacific (IDA & IBRD countries),2102360416
+TEA,2022,East Asia & Pacific (IDA & IBRD countries),2107270833
+TEA,2023,East Asia & Pacific (IDA & IBRD countries),2111148866
+TEA,2024,East Asia & Pacific (IDA & IBRD countries),2114662792
+TEA,2025,East Asia & Pacific (IDA & IBRD countries),2117370920
 TEC,1960,Europe & Central Asia (IDA & IBRD countries),308759361
 TEC,1961,Europe & Central Asia (IDA & IBRD countries),313483586
 TEC,1962,Europe & Central Asia (IDA & IBRD countries),318186127
@@ -15011,12 +15011,12 @@ TEC,2016,Europe & Central Asia (IDA & IBRD countries),455913002
 TEC,2017,Europe & Central Asia (IDA & IBRD countries),458010325
 TEC,2018,Europe & Central Asia (IDA & IBRD countries),459946883
 TEC,2019,Europe & Central Asia (IDA & IBRD countries),461933206
-TEC,2020,Europe & Central Asia (IDA & IBRD countries),462842288
-TEC,2021,Europe & Central Asia (IDA & IBRD countries),463104389
-TEC,2022,Europe & Central Asia (IDA & IBRD countries),460942269
-TEC,2023,Europe & Central Asia (IDA & IBRD countries),458599775
-TEC,2024,Europe & Central Asia (IDA & IBRD countries),459982788
-TEC,2025,Europe & Central Asia (IDA & IBRD countries),462559433
+TEC,2020,Europe & Central Asia (IDA & IBRD countries),462897493
+TEC,2021,Europe & Central Asia (IDA & IBRD countries),463169060
+TEC,2022,Europe & Central Asia (IDA & IBRD countries),461031990
+TEC,2023,Europe & Central Asia (IDA & IBRD countries),458724980
+TEC,2024,Europe & Central Asia (IDA & IBRD countries),460086489
+TEC,2025,Europe & Central Asia (IDA & IBRD countries),462573713
 TGO,1960,Togo,1673110
 TGO,1961,Togo,1702717
 TGO,1962,Togo,1732959
@@ -15477,8 +15477,8 @@ TMN,2020,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",687728
 TMN,2021,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",699536053
 TMN,2022,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",711465045
 TMN,2023,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",723911670
-TMN,2024,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",736401764
-TMN,2025,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",748489811
+TMN,2024,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",736366067
+TMN,2025,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",748601220
 TON,1960,Tonga,66170
 TON,1961,Tonga,68037
 TON,1962,Tonga,69940
@@ -16793,12 +16793,12 @@ WLD,2016,World,7528221579
 WLD,2017,World,7613788655
 WLD,2018,World,7696159728
 WLD,2019,World,7777162476
-WLD,2020,World,7853863139
-WLD,2021,World,7919567995
-WLD,2022,World,7988550201
-WLD,2023,World,8062923417
-WLD,2024,World,8140897523
-WLD,2025,World,8215424893
+WLD,2020,World,7853924528
+WLD,2021,World,7919937187
+WLD,2022,World,7989371865
+WLD,2023,World,8064119179
+WLD,2024,World,8142081411
+WLD,2025,World,8216360214
 WSM,1960,Samoa,112490
 WSM,1961,Samoa,115496
 WSM,1962,Samoa,118597
@@ -16925,12 +16925,12 @@ XD,2016,High income,1374283414
 XD,2017,High income,1380317891
 XD,2018,High income,1384829843
 XD,2019,High income,1389767299
-XD,2020,High income,1393469256
-XD,2021,High income,1391809845
-XD,2022,High income,1398027812
-XD,2023,High income,1408138595
-XD,2024,High income,1417926222
-XD,2025,High income,1423739902
+XD,2020,High income,1393470582
+XD,2021,High income,1392104973
+XD,2022,High income,1398750706
+XD,2023,High income,1409199778
+XD,2024,High income,1419035984
+XD,2025,High income,1424542687
 XKX,1960,Kosovo,984846
 XKX,1961,Kosovo,1011421
 XKX,1962,Kosovo,1036950
@@ -16996,7 +16996,7 @@ XKX,2021,Kosovo,1786079
 XKX,2022,Kosovo,1768096
 XKX,2023,Kosovo,1682668
 XKX,2024,Kosovo,1594353
-XKX,2025,Kosovo,1576876
+XKX,2025,Kosovo,1583956
 XM,1960,Low income,134452621
 XM,1961,Low income,137652607
 XM,1962,Low income,140979674
@@ -17061,8 +17061,8 @@ XM,2020,Low income,670891024
 XM,2021,Low income,689336827
 XM,2022,Low income,707776045
 XM,2023,Low income,727162058
-XM,2024,Low income,747152629
-XM,2025,Low income,767490169
+XM,2024,Low income,747116932
+XM,2025,Low income,767601578
 XN,1960,Lower middle income,758167554
 XN,1961,Lower middle income,777036946
 XN,1962,Lower middle income,796362764
@@ -17189,12 +17189,12 @@ XT,2016,Upper middle income,2941432440
 XT,2017,Upper middle income,2966243458
 XT,2018,Upper middle income,2989519673
 XT,2019,Upper middle income,3010528196
-XT,2020,Upper middle income,3027927471
-XT,2021,Upper middle income,3041374322
-XT,2022,Upper middle income,3050300704
-XT,2023,Upper middle income,3057927413
-XT,2024,Upper middle income,3068439051
-XT,2025,Upper middle income,3078912188
+XT,2020,Upper middle income,3027987534
+XT,2021,Upper middle income,3041448386
+XT,2022,Upper middle income,3050399474
+XT,2023,Upper middle income,3058061992
+XT,2024,Upper middle income,3068548874
+XT,2025,Upper middle income,3078933315
 YEM,1960,"Yemen, Rep.",5532301
 YEM,1961,"Yemen, Rep.",5655232
 YEM,1962,"Yemen, Rep.",5782221

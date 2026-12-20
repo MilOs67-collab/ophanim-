@@ -1,8 +1,8 @@
 {
  "run": "nightly",
- "date": "2026-12-19",
- "started": "2026-12-19T12:06:37Z",
- "finished": "2026-12-19T12:21:36Z",
+ "date": "2026-12-20",
+ "started": "2026-12-20T12:16:32Z",
+ "finished": "2026-12-20T12:30:52Z",
  "ok": 15,
  "failed": 1,
  "skipped": 1,
@@ -12,24 +12,24 @@
    "ok": false,
    "added": 0,
    "updated": 0,
-   "seconds": 305.0,
+   "seconds": 301.9,
    "skipped": false,
-   "error": "FetchError: all 34 requests failed \u2014 DFF: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2026-08-21 -> HTTP 403",
+   "error": "FetchError: all 34 requests failed \u2014 DFF: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2026-08-22 -> HTTP 403",
    "notes": [
-    "DFF: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2026-08-21 -> HTTP 403",
-    "DGS3MO: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO&cosd=2026-08-21 -> HTTP 403",
-    "DGS2: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2026-08-21 -> HTTP 403",
-    "DGS10: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-08-21 -> HTTP 403",
-    "DGS30: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS30&cosd=2026-08-21 -> HTTP 403",
-    "T10Y2Y: https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y&cosd=2026-08-21 -> HTTP 403",
-    "T10Y3M: https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M&cosd=2026-08-21 -> HTTP 403",
-    "MORTGAGE30US: https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US&cosd=2026-08-21 -> HTTP 403"
+    "DFF: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF&cosd=2026-08-22 -> HTTP 403",
+    "DGS3MO: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS3MO&cosd=2026-08-22 -> HTTP 403",
+    "DGS2: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2026-08-22 -> HTTP 403",
+    "DGS10: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2026-08-22 -> HTTP 403",
+    "DGS30: https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS30&cosd=2026-08-22 -> HTTP 403",
+    "T10Y2Y: https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y2Y&cosd=2026-08-22 -> HTTP 403",
+    "T10Y3M: https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10Y3M&cosd=2026-08-22 -> HTTP 403",
+    "MORTGAGE30US: https://fred.stlouisfed.org/graph/fredgraph.csv?id=MORTGAGE30US&cosd=2026-08-22 -> HTTP 403"
    ]
   },
   {
    "source": "treasury_yields",
    "ok": true,
-   "added": 2,
+   "added": 0,
    "updated": 0,
    "seconds": 1.5,
    "skipped": false,
@@ -39,9 +39,9 @@
   {
    "source": "treasury_debt",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "updated": 0,
-   "seconds": 1.3,
+   "seconds": 1.2,
    "skipped": false,
    "error": null,
    "notes": []
@@ -49,9 +49,9 @@
   {
    "source": "fx_ecb",
    "ok": true,
-   "added": 1,
+   "added": 0,
    "updated": 0,
-   "seconds": 0.5,
+   "seconds": 0.4,
    "skipped": false,
    "error": null,
    "notes": []
@@ -59,21 +59,19 @@
   {
    "source": "worldbank",
    "ok": true,
-   "added": 0,
-   "updated": 0,
-   "seconds": 0.0,
-   "skipped": true,
+   "added": 143,
+   "updated": 5802,
+   "seconds": 12.4,
+   "skipped": false,
    "error": null,
-   "notes": [
-    "weekly (Sundays) \u2014 skipped"
-   ]
+   "notes": []
   },
   {
    "source": "sec_filings",
    "ok": true,
-   "added": 149,
-   "updated": 28,
-   "seconds": 10.5,
+   "added": 0,
+   "updated": 18,
+   "seconds": 8.1,
    "skipped": false,
    "error": null,
    "notes": []
@@ -83,17 +81,19 @@
    "ok": true,
    "added": 0,
    "updated": 0,
-   "seconds": 14.1,
-   "skipped": false,
+   "seconds": 0.0,
+   "skipped": true,
    "error": null,
-   "notes": []
+   "notes": [
+    "weekly (Saturdays) \u2014 skipped"
+   ]
   },
   {
    "source": "crypto_coinbase",
    "ok": true,
    "added": 12,
    "updated": 0,
-   "seconds": 3.7,
+   "seconds": 4.1,
    "skipped": false,
    "error": null,
    "notes": []
@@ -103,7 +103,7 @@
    "ok": true,
    "added": 101,
    "updated": 0,
-   "seconds": 0.2,
+   "seconds": 0.3,
    "skipped": false,
    "error": null,
    "notes": []
@@ -111,9 +111,9 @@
   {
    "source": "bitcoin_chain",
    "ok": true,
-   "added": 123,
-   "updated": 30,
-   "seconds": 8.3,
+   "added": 132,
+   "updated": 31,
+   "seconds": 7.6,
    "skipped": false,
    "error": null,
    "notes": []
@@ -121,9 +121,9 @@
   {
    "source": "markets",
    "ok": true,
-   "added": 14,
+   "added": 0,
    "updated": 4,
-   "seconds": 16.5,
+   "seconds": 15.3,
    "skipped": false,
    "error": null,
    "notes": []
@@ -131,9 +131,9 @@
   {
    "source": "social",
    "ok": true,
-   "added": 13,
+   "added": 8,
    "updated": 0,
-   "seconds": 1.8,
+   "seconds": 1.3,
    "skipped": false,
    "error": null,
    "notes": [
@@ -146,7 +146,7 @@
    "ok": true,
    "added": 4,
    "updated": 0,
-   "seconds": 9.9,
+   "seconds": 13.2,
    "skipped": false,
    "error": null,
    "notes": []
@@ -154,9 +154,9 @@
   {
    "source": "air",
    "ok": true,
-   "added": 112,
+   "added": 108,
    "updated": 1,
-   "seconds": 1.7,
+   "seconds": 2.0,
    "skipped": false,
    "error": null,
    "notes": []
@@ -166,7 +166,7 @@
    "ok": true,
    "added": 10,
    "updated": 0,
-   "seconds": 310.6,
+   "seconds": 300.8,
    "skipped": false,
    "error": null,
    "notes": []
@@ -174,33 +174,33 @@
   {
    "source": "gdelt_events",
    "ok": true,
-   "added": 220,
+   "added": 214,
    "updated": 0,
-   "seconds": 1.2,
+   "seconds": 0.8,
    "skipped": false,
    "error": null,
    "notes": [
-    "1 files, 110,194 events this run \u00b7 5100/5124 files done \u00b7 0 left \u00b7 24 missing at source"
+    "1 files, 67,292 events this run \u00b7 5101/5125 files done \u00b7 0 left \u00b7 24 missing at source"
    ]
   },
   {
    "source": "gdelt",
    "ok": true,
    "added": 1,
-   "updated": 1,
-   "seconds": 212.9,
+   "updated": 0,
+   "seconds": 189.0,
    "skipped": false,
    "error": null,
    "notes": [
     "GDELT refused this runner (HTTP 429) \u2014 stopped early so other feeds keep their time",
+    "markets/timelinetone: https://api.gdeltproject.org/api/v2/doc/doc?query=%22stock%20market%22%20sourcelang%3Aeng&mode=timelinetone&format=json&timespan=3d -> HTTP 429",
     "banking/timelinetone: https://api.gdeltproject.org/api/v2/doc/doc?query=%22central%20bank%22%20sourcelang%3Aeng&mode=timelinetone&format=json&timespan=3d -> HTTP 429",
-    "banking/timelinevol: https://api.gdeltproject.org/api/v2/doc/doc?query=%22central%20bank%22%20sourcelang%3Aeng&mode=timelinevol&format=json&timespan=3d -> HTTP 429",
+    "banking/timelinevol: skipped \u2014 GDELT is throttling this runner",
     "crypto/timelinetone: skipped \u2014 GDELT is throttling this runner",
     "crypto/timelinevol: skipped \u2014 GDELT is throttling this runner",
     "regulation/timelinetone: skipped \u2014 GDELT is throttling this runner",
     "regulation/timelinevol: skipped \u2014 GDELT is throttling this runner",
-    "energy/timelinetone: skipped \u2014 GDELT is throttling this runner",
-    "energy/timelinevol: skipped \u2014 GDELT is throttling this runner"
+    "energy/timelinetone: skipped \u2014 GDELT is throttling this runner"
    ]
   }
  ]
