@@ -1,8 +1,8 @@
 {
  "run": "nightly",
- "date": "2026-12-24",
- "started": "2026-12-24T13:52:51Z",
- "finished": "2026-12-24T14:03:04Z",
+ "date": "2026-12-25",
+ "started": "2026-12-25T13:47:08Z",
+ "finished": "2026-12-25T13:56:51Z",
  "ok": 15,
  "failed": 0,
  "skipped": 2,
@@ -10,9 +10,9 @@
   {
    "source": "fred",
    "ok": true,
-   "added": 30,
-   "updated": 11,
-   "seconds": 23.9,
+   "added": 8,
+   "updated": 0,
+   "seconds": 19.9,
    "skipped": false,
    "error": null,
    "notes": []
@@ -22,7 +22,7 @@
    "ok": true,
    "added": 2,
    "updated": 0,
-   "seconds": 1.6,
+   "seconds": 1.5,
    "skipped": false,
    "error": null,
    "notes": []
@@ -32,7 +32,7 @@
    "ok": true,
    "added": 1,
    "updated": 0,
-   "seconds": 1.4,
+   "seconds": 1.1,
    "skipped": false,
    "error": null,
    "notes": []
@@ -62,9 +62,9 @@
   {
    "source": "sec_filings",
    "ok": true,
-   "added": 268,
+   "added": 0,
    "updated": 18,
-   "seconds": 9.1,
+   "seconds": 8.4,
    "skipped": false,
    "error": null,
    "notes": []
@@ -86,7 +86,7 @@
    "ok": true,
    "added": 12,
    "updated": 0,
-   "seconds": 4.8,
+   "seconds": 4.4,
    "skipped": false,
    "error": null,
    "notes": []
@@ -104,9 +104,9 @@
   {
    "source": "bitcoin_chain",
    "ok": true,
-   "added": 129,
-   "updated": 32,
-   "seconds": 7.7,
+   "added": 118,
+   "updated": 31,
+   "seconds": 23.8,
    "skipped": false,
    "error": null,
    "notes": []
@@ -114,9 +114,9 @@
   {
    "source": "markets",
    "ok": true,
-   "added": 24,
+   "added": 13,
    "updated": 4,
-   "seconds": 17.9,
+   "seconds": 15.6,
    "skipped": false,
    "error": null,
    "notes": []
@@ -124,9 +124,9 @@
   {
    "source": "social",
    "ok": true,
-   "added": 14,
+   "added": 16,
    "updated": 0,
-   "seconds": 1.5,
+   "seconds": 1.1,
    "skipped": false,
    "error": null,
    "notes": [
@@ -139,7 +139,7 @@
    "ok": true,
    "added": 4,
    "updated": 0,
-   "seconds": 14.0,
+   "seconds": 12.0,
    "skipped": false,
    "error": null,
    "notes": []
@@ -147,9 +147,9 @@
   {
    "source": "air",
    "ok": true,
-   "added": 108,
+   "added": 100,
    "updated": 1,
-   "seconds": 1.7,
+   "seconds": 2.1,
    "skipped": false,
    "error": null,
    "notes": []
@@ -167,26 +167,26 @@
   {
    "source": "gdelt_events",
    "ok": true,
-   "added": 223,
+   "added": 219,
    "updated": 0,
-   "seconds": 1.0,
+   "seconds": 0.7,
    "skipped": false,
    "error": null,
    "notes": [
-    "1 files, 99,945 events this run \u00b7 5105/5129 files done \u00b7 0 left \u00b7 24 missing at source"
+    "1 files, 80,500 events this run \u00b7 5106/5130 files done \u00b7 0 left \u00b7 24 missing at source"
    ]
   },
   {
    "source": "gdelt",
    "ok": true,
-   "added": 2,
-   "updated": 1,
-   "seconds": 227.0,
+   "added": 1,
+   "updated": 2,
+   "seconds": 190.9,
    "skipped": false,
    "error": null,
    "notes": [
     "GDELT refused this runner (HTTP 429) \u2014 stopped early so other feeds keep their time",
-    "markets/timelinetone: https://api.gdeltproject.org/api/v2/doc/doc?query=%22stock%20market%22%20sourcelang%3Aeng&mode=timelinetone&format=json&timespan=3d -> HTTP 429",
+    "markets/timelinevol: https://api.gdeltproject.org/api/v2/doc/doc?query=%22stock%20market%22%20sourcelang%3Aeng&mode=timelinevol&format=json&timespan=3d -> HTTP 429",
     "banking/timelinetone: https://api.gdeltproject.org/api/v2/doc/doc?query=%22central%20bank%22%20sourcelang%3Aeng&mode=timelinetone&format=json&timespan=3d -> HTTP 429",
     "banking/timelinevol: skipped \u2014 GDELT is throttling this runner",
     "crypto/timelinetone: skipped \u2014 GDELT is throttling this runner",
