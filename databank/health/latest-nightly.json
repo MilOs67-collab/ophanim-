@@ -1,10 +1,10 @@
 {
  "run": "nightly",
- "date": "2026-12-26",
- "started": "2026-12-26T13:02:30Z",
- "finished": "2026-12-26T13:11:26Z",
- "ok": 13,
- "failed": 3,
+ "date": "2026-12-27",
+ "started": "2026-12-27T13:16:26Z",
+ "finished": "2026-12-27T13:25:46Z",
+ "ok": 16,
+ "failed": 0,
  "skipped": 1,
  "sources": [
   {
@@ -12,7 +12,7 @@
    "ok": true,
    "added": 0,
    "updated": 0,
-   "seconds": 30.4,
+   "seconds": 20.0,
    "skipped": false,
    "error": null,
    "notes": []
@@ -22,7 +22,7 @@
    "ok": true,
    "added": 0,
    "updated": 0,
-   "seconds": 1.5,
+   "seconds": 1.2,
    "skipped": false,
    "error": null,
    "notes": []
@@ -32,7 +32,7 @@
    "ok": true,
    "added": 0,
    "updated": 0,
-   "seconds": 1.1,
+   "seconds": 1.2,
    "skipped": false,
    "error": null,
    "notes": []
@@ -42,7 +42,7 @@
    "ok": true,
    "added": 0,
    "updated": 0,
-   "seconds": 0.6,
+   "seconds": 0.4,
    "skipped": false,
    "error": null,
    "notes": []
@@ -52,19 +52,17 @@
    "ok": true,
    "added": 0,
    "updated": 0,
-   "seconds": 0.0,
-   "skipped": true,
+   "seconds": 35.6,
+   "skipped": false,
    "error": null,
-   "notes": [
-    "weekly (Sundays) \u2014 skipped"
-   ]
+   "notes": []
   },
   {
    "source": "sec_filings",
    "ok": true,
    "added": 0,
    "updated": 18,
-   "seconds": 8.0,
+   "seconds": 7.1,
    "skipped": false,
    "error": null,
    "notes": []
@@ -74,17 +72,19 @@
    "ok": true,
    "added": 0,
    "updated": 0,
-   "seconds": 9.8,
-   "skipped": false,
+   "seconds": 0.0,
+   "skipped": true,
    "error": null,
-   "notes": []
+   "notes": [
+    "weekly (Saturdays) \u2014 skipped"
+   ]
   },
   {
    "source": "crypto_coinbase",
    "ok": true,
    "added": 12,
    "updated": 0,
-   "seconds": 4.3,
+   "seconds": 3.2,
    "skipped": false,
    "error": null,
    "notes": []
@@ -94,7 +94,7 @@
    "ok": true,
    "added": 101,
    "updated": 0,
-   "seconds": 1.3,
+   "seconds": 0.1,
    "skipped": false,
    "error": null,
    "notes": []
@@ -102,9 +102,9 @@
   {
    "source": "bitcoin_chain",
    "ok": true,
-   "added": 132,
-   "updated": 32,
-   "seconds": 13.1,
+   "added": 153,
+   "updated": 13,
+   "seconds": 14.0,
    "skipped": false,
    "error": null,
    "notes": []
@@ -112,9 +112,9 @@
   {
    "source": "markets",
    "ok": true,
-   "added": 1,
-   "updated": 0,
-   "seconds": 15.2,
+   "added": 0,
+   "updated": 4,
+   "seconds": 15.4,
    "skipped": false,
    "error": null,
    "notes": []
@@ -122,9 +122,9 @@
   {
    "source": "social",
    "ok": true,
-   "added": 12,
+   "added": 8,
    "updated": 0,
-   "seconds": 12.1,
+   "seconds": 1.1,
    "skipped": false,
    "error": null,
    "notes": [
@@ -134,69 +134,64 @@
   },
   {
    "source": "space",
-   "ok": false,
-   "added": 1,
+   "ok": true,
+   "added": 4,
    "updated": 0,
-   "seconds": 9.6,
+   "seconds": 14.9,
    "skipped": false,
-   "error": "FetchError: all 4 requests failed \u2014 https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=tle -> HTTP 403",
-   "notes": [
-    "https://celestrak.org/NORAD/elements/gp.php?GROUP=active&FORMAT=tle -> HTTP 403",
-    "https://celestrak.org/NORAD/elements/gp.php?GROUP=stations&FORMAT=tle -> HTTP 403",
-    "https://celestrak.org/NORAD/elements/gp.php?GROUP=gps-ops&FORMAT=tle -> HTTP 403",
-    "https://celestrak.org/NORAD/elements/gp.php?GROUP=starlink&FORMAT=tle -> HTTP 403"
-   ]
+   "error": null,
+   "notes": []
   },
   {
    "source": "air",
    "ok": true,
-   "added": 107,
+   "added": 114,
    "updated": 1,
-   "seconds": 2.4,
+   "seconds": 1.5,
    "skipped": false,
    "error": null,
    "notes": []
   },
   {
    "source": "ships",
-   "ok": false,
-   "added": 0,
+   "ok": true,
+   "added": 10,
    "updated": 0,
-   "seconds": 300.7,
+   "seconds": 300.8,
    "skipped": false,
-   "error": "FetchError: aisstream returned no position reports",
+   "error": null,
    "notes": []
   },
   {
    "source": "gdelt_events",
    "ok": true,
-   "added": 208,
+   "added": 203,
    "updated": 0,
-   "seconds": 0.7,
+   "seconds": 0.6,
    "skipped": false,
    "error": null,
    "notes": [
-    "1 files, 55,633 events this run \u00b7 5107/5131 files done \u00b7 0 left \u00b7 24 missing at source"
+    "1 files, 50,684 events this run \u00b7 5108/5132 files done \u00b7 0 left \u00b7 24 missing at source"
    ]
   },
   {
    "source": "gdelt",
-   "ok": false,
-   "added": 0,
-   "updated": 0,
-   "seconds": 125.4,
+   "ok": true,
+   "added": 2,
+   "updated": 1,
+   "seconds": 143.3,
    "skipped": false,
-   "error": "FetchError: all 24 requests failed \u2014 markets/timelinetone: https://api.gdeltproject.org/api/v2/doc/doc?query=%22stock%20market%22%20sourcelang%3Aeng&mode=timelinetone&format=json&timespan=3d -> HTTP 429",
+   "error": null,
    "notes": [
     "GDELT refused this runner (HTTP 429) \u2014 stopped early so other feeds keep their time",
-    "markets/timelinetone: https://api.gdeltproject.org/api/v2/doc/doc?query=%22stock%20market%22%20sourcelang%3Aeng&mode=timelinetone&format=json&timespan=3d -> HTTP 429",
     "markets/timelinevol: https://api.gdeltproject.org/api/v2/doc/doc?query=%22stock%20market%22%20sourcelang%3Aeng&mode=timelinevol&format=json&timespan=3d -> HTTP 429",
-    "banking/timelinetone: skipped \u2014 GDELT is throttling this runner",
+    "banking/timelinetone: https://api.gdeltproject.org/api/v2/doc/doc?query=%22central%20bank%22%20sourcelang%3Aeng&mode=timelinetone&format=json&timespan=3d -> HTTP 429",
     "banking/timelinevol: skipped \u2014 GDELT is throttling this runner",
     "crypto/timelinetone: skipped \u2014 GDELT is throttling this runner",
     "crypto/timelinevol: skipped \u2014 GDELT is throttling this runner",
     "regulation/timelinetone: skipped \u2014 GDELT is throttling this runner",
-    "regulation/timelinevol: skipped \u2014 GDELT is throttling this runner"
+    "regulation/timelinevol: skipped \u2014 GDELT is throttling this runner",
+    "energy/timelinetone: skipped \u2014 GDELT is throttling this runner"
    ]
   }
  ]
