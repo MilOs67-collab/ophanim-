@@ -1,0 +1,941 @@
+date,org,articles,tone
+2026-12-26,a center,274,-0.757
+2026-12-26,a channel,92,-2.006
+2026-12-26,a court,260,-3.228
+2026-12-26,a department for environment,159,-5.329
+2026-12-26,a institution,139,-1.23
+2026-12-26,a ministry,85,-1.908
+2026-12-26,a office,140,-0.851
+2026-12-26,a police,199,-4.951
+2026-12-26,a school,115,0.491
+2026-12-26,aam aadmi party,177,1.273
+2026-12-26,african palliative care association,148,-0.068
+2026-12-26,african union,285,-1.113
+2026-12-26,airbus,87,-0.771
+2026-12-26,airport international,82,-1.962
+2026-12-26,al center,107,-0.736
+2026-12-26,al jazeera,272,-5.589
+2026-12-26,alex athletics club,148,-0.068
+2026-12-26,american express,10,1.702
+2026-12-26,anthony,143,-0.633
+2026-12-26,army israeli,97,-4.734
+2026-12-26,associated press,1054,-2.879
+2026-12-26,atiwa east district assembly,96,-4.067
+2026-12-26,australian associated,569,-4.179
+2026-12-26,aviation administration,106,-2.875
+2026-12-26,awami league,330,-4.23
+2026-12-26,bangladesh awami league,142,-4.28
+2026-12-26,bangladesh nationalist party,82,-4.637
+2026-12-26,barclays,205,-0.273
+2026-12-26,belfast police,144,-1.668
+2026-12-26,berkshire hathaway,32,0.256
+2026-12-26,bharatiya janata party,180,0.396
+2026-12-26,blackrock,19,-0.095
+2026-12-26,bloomberg,197,-1.411
+2026-12-26,bmw,250,-1.14
+2026-12-26,boat club,156,-0.592
+2026-12-26,bonds,105,-1.494
+2026-12-26,boston celtics,89,0.12
+2026-12-26,brooklyn children museum,86,3.683
+2026-12-26,bureau of meteorology,122,-4.812
+2026-12-26,c ministry,135,-2.164
+2026-12-26,c office,123,-2.645
+2026-12-26,cabinet office in atlantic square,137,-0.769
+2026-12-26,catholic university of america,108,-2.468
+2026-12-26,center it,178,-1.512
+2026-12-26,center point,155,0.432
+2026-12-26,central bank,277,-0.916
+2026-12-26,central committee,269,2.055
+2026-12-26,ceredigion welsh parliament,137,-0.769
+2026-12-26,champions league,147,1.263
+2026-12-26,charles schwab,6,0.043
+2026-12-26,check the national weather service,174,-2.537
+2026-12-26,chicago bears,411,-2.526
+2026-12-26,china progressive party,121,0.286
+2026-12-26,china unicom,83,2.875
+2026-12-26,christmas party,131,0.339
+2026-12-26,church catholic,105,-0.989
+2026-12-26,citigroup,15,0.518
+2026-12-26,city corporation,83,0.218
+2026-12-26,city council,146,-0.413
+2026-12-26,cnn,694,-3.722
+2026-12-26,co antrim balmoral agricultural show,144,-1.668
+2026-12-26,co down,192,-0.927
+2026-12-26,coach search committee,82,4.69
+2026-12-26,commerce department,89,-3.984
+2026-12-26,commission e cost more for they,89,1.44
+2026-12-26,commission european,159,-1.844
+2026-12-26,commodity futures trading commission,11,-1.726
+2026-12-26,constitutional court,168,-2.09
+2026-12-26,corum,114,-0.157
+2026-12-26,counterterrorism service,148,-7.64
+2026-12-26,countryside alliance,98,-4.99
+2026-12-26,countryside alliance tim bonner,112,-5.361
+2026-12-26,court constitutional,106,-1.42
+2026-12-26,dallas cowboys,108,-0.363
+2026-12-26,defense ministry,244,-6.358
+2026-12-26,democratic party,176,0.303
+2026-12-26,department of commerce,92,0.672
+2026-12-26,department of defense,97,-1.834
+2026-12-26,department of homeland security,145,-6.976
+2026-12-26,disney,234,1.103
+2026-12-26,district court,88,-5.069
+2026-12-26,district security council,96,-4.067
+2026-12-26,ditsong national museum of natural history,148,-0.068
+2026-12-26,division genesis,107,2.984
+2026-12-26,doctor service,148,-0.068
+2026-12-26,domestic debt exchange programme,104,-2.261
+2026-12-26,domestic gold purchase programme,94,-2.408
+2026-12-26,drumcree church,146,-1.68
+2026-12-26,economy programme,98,-2.292
+2026-12-26,eikon exhibition centre in lisburn,144,-1.668
+2026-12-26,electricity company of ghana,88,-2.483
+2026-12-26,end of force retirement,98,-5.319
+2026-12-26,environment agency,190,-1.227
+2026-12-26,espn,694,-0.958
+2026-12-26,europe union,186,-1.651
+2026-12-26,european central bank,57,-1.789
+2026-12-26,european commission,337,-1.012
+2026-12-26,european parliament,99,-0.448
+2026-12-26,european union,856,-2.018
+2026-12-26,exchange commission,106,-3.528
+2026-12-26,express,843,-1.248
+2026-12-26,facebook,1420,-0.746
+2026-12-26,federal reserve,146,-1.397
+2026-12-26,fedex,107,0.786
+2026-12-26,first division,83,1.103
+2026-12-26,foreign affairs,272,-1.814
+2026-12-26,foreign ministry,296,-3.96
+2026-12-26,free articleexplore premium services,201,0.235
+2026-12-26,freedom movement,95,3.757
+2026-12-26,french agency,148,-5.058
+2026-12-26,gaza health ministry,212,-7.226
+2026-12-26,george mason university,103,-0.334
+2026-12-26,ghana air,95,-6.222
+2026-12-26,ghana domestic gold purchase programme,95,-6.222
+2026-12-26,ghana education service,98,-5.943
+2026-12-26,ghana football association,145,2.318
+2026-12-26,ghana high commission,95,-6.222
+2026-12-26,ghana statistical service,103,-2.996
+2026-12-26,goldman sachs,102,-0.356
+2026-12-26,good shepherd school,148,-0.068
+2026-12-26,google,2419,0.184
+2026-12-26,great green wall initiative,132,-0.086
+2026-12-26,guinness,87,0.962
+2026-12-26,health insurance,95,0.948
+2026-12-26,health ministry,207,-6.533
+2026-12-26,her office,134,-1.82
+2026-12-26,high court,263,-3.373
+2026-12-26,high school,401,0.861
+2026-12-26,home affairs,89,-3.976
+2026-12-26,home office,169,-3.694
+2026-12-26,honda,111,-0.484
+2026-12-26,house committee on oversight,112,-4.696
+2026-12-26,huawei,156,1.149
+2026-12-26,instagram,2082,2.054
+2026-12-26,institute national,100,-0.49
+2026-12-26,institute national of meteorology,89,-1.141
+2026-12-26,intercontinental exchange,7,-1.912
+2026-12-26,international energy agency,88,-1.335
+2026-12-26,international law,174,-3.15
+2026-12-26,international monetary fund,347,-3.192
+2026-12-26,iraq interior ministry,150,-7.578
+2026-12-26,it europe union,83,-2.321
+2026-12-26,it office,101,-1.838
+2026-12-26,it police,83,-5.948
+2026-12-26,junior,621,0.719
+2026-12-26,justice department,316,-4.405
+2026-12-26,labour party,94,-1.193
+2026-12-26,league against cruel sports,177,-5.423
+2026-12-26,league english,106,0.125
+2026-12-26,lenovo,85,-1.506
+2026-12-26,lesotho flying doctor service,132,-0.086
+2026-12-26,lincolnshire police,164,-2.124
+2026-12-26,linkedin,136,-1.142
+2026-12-26,london metropolitan university,142,-3.804
+2026-12-26,los angeles lakers,334,0.076
+2026-12-26,lotus,90,0.832
+2026-12-26,mastercard,19,-1.005
+2026-12-26,mcdonald,118,-0.549
+2026-12-26,media library,92,1.257
+2026-12-26,mediterranean seismological centre,102,-0.247
+2026-12-26,mercedes,108,-1.07
+2026-12-26,michelin,94,2.006
+2026-12-26,microsoft,314,-0.889
+2026-12-26,ministry defense,92,-2.822
+2026-12-26,ministry health,98,-0.681
+2026-12-26,ministry of agriculture,93,-0.039
+2026-12-26,ministry of defence,156,-2.328
+2026-12-26,ministry of education,175,3.344
+2026-12-26,ministry of foreign affairs,165,-3.792
+2026-12-26,ministry of health,280,-0.51
+2026-12-26,ministry of sports,113,3.273
+2026-12-26,ministry public,203,-4.698
+2026-12-26,mongbwalu health zone,132,-0.086
+2026-12-26,mongbwalu health zone in mongbwalu,132,-0.086
+2026-12-26,morgan,100,0.006
+2026-12-26,morgan stanley,31,0.876
+2026-12-26,morris,84,-0.095
+2026-12-26,munich administrative court,83,-4.398
+2026-12-26,nasdaq,160,-1.109
+2026-12-26,national assembly,396,-0.403
+2026-12-26,national bank,109,-0.327
+2026-12-26,national coalition party,110,-1.301
+2026-12-26,national defense,84,-1.143
+2026-12-26,national democratic congress,452,1.445
+2026-12-26,national education,136,1.292
+2026-12-26,national ethics,94,-2.408
+2026-12-26,national fuel,144,-1.668
+2026-12-26,national guard,143,-2.63
+2026-12-26,national league,110,0.814
+2026-12-26,national lottery authority,131,4.352
+2026-12-26,national news,98,-3.127
+2026-12-26,national peace council,94,-1.275
+2026-12-26,national security,117,-1.157
+2026-12-26,national weather service,505,-3.535
+2026-12-26,national weather service in caribou,111,-5.395
+2026-12-26,netflix,580,0.725
+2026-12-26,network ian rapoport,150,-4.122
+2026-12-26,new york knicks,111,0.235
+2026-12-26,new york post,190,-3.44
+2026-12-26,new york stock exchange,8,-0.589
+2026-12-26,new york times,470,-2.188
+2026-12-26,newry crown court,146,-1.732
+2026-12-26,news agency,246,-2.784
+2026-12-26,news center,178,-0.547
+2026-12-26,news network,104,-2.118
+2026-12-26,nvidia,479,-1.681
+2026-12-26,obuasi senior high technical school,95,-6.222
+2026-12-26,office of the district,96,-4.067
+2026-12-26,office or,86,0.232
+2026-12-26,olympics,246,1.889
+2026-12-26,orthodox christmas party,95,-5.213
+2026-12-26,parades commission,155,-1.649
+2026-12-26,parliament on,84,-8.019
+2026-12-26,party folk,88,-0.431
+2026-12-26,patriotic party,249,-0.48
+2026-12-26,paul international airport,97,-5.43
+2026-12-26,philippe,92,0.435
+2026-12-26,police municipal,89,-3.662
+2026-12-26,police national,290,-4.074
+2026-12-26,police scientific,159,-2.115
+2026-12-26,police spokesman,107,-4.016
+2026-12-26,pratt whitney,85,3.152
+2026-12-26,progressives congress,83,-1.082
+2026-12-26,prosecutor office,172,-5.939
+2026-12-26,public service,226,0.536
+2026-12-26,red sky foundation,157,-0.721
+2026-12-26,renault,86,-1.722
+2026-12-26,research center,166,0.536
+2026-12-26,research hospital,123,-5.578
+2026-12-26,reuters,1937,-3.28
+2026-12-26,rokit special forces unmanned systems unit,145,-3.193
+2026-12-26,royal maundy service at st asaph cathedral,137,-0.769
+2026-12-26,royal maundy service royal maundy service,137,-0.769
+2026-12-26,royal navy,191,-0.608
+2026-12-26,rural affairs,170,-5.183
+2026-12-26,russia defense ministry,259,-7.017
+2026-12-26,russia ministry of defense,111,-6.253
+2026-12-26,russia russian academy science,129,-1.669
+2026-12-26,russian academy science,139,-1.451
+2026-12-26,russian armed,282,-7.316
+2026-12-26,russian army,139,-5.272
+2026-12-26,russian defense ministry,86,-6.254
+2026-12-26,russian federation,164,-1.203
+2026-12-26,s police,422,-5.86
+2026-12-26,samajwadi party,151,-1.176
+2026-12-26,samsung,223,1.454
+2026-12-26,saudi aramco,3,1.272
+2026-12-26,service center,152,1.34
+2026-12-26,shell,108,-0.982
+2026-12-26,snow world company,104,4.495
+2026-12-26,sony,158,0.973
+2026-12-26,spacex,164,-0.654
+2026-12-26,sports illustrated,160,-3.774
+2026-12-26,sports ministry,106,4.206
+2026-12-26,st asaph cathedral royal maundy service william,137,-0.769
+2026-12-26,staff of the armed,302,-8.968
+2026-12-26,standing committee,87,2.083
+2026-12-26,super league,97,2.499
+2026-12-26,supreme court,784,-1.4
+2026-12-26,technology genesis,106,4.016
+2026-12-26,technology innovation,230,3.703
+2026-12-26,telemundo,172,-1.223
+2026-12-26,terms of service,123,0.174
+2026-12-26,tesco,130,1.02
+2026-12-26,their police,98,-3.178
+2026-12-26,toyota,163,-0.327
+2026-12-26,tsinghua university,91,2.265
+2026-12-26,twitter,217,-0.088
+2026-12-26,u s congress,127,-0.042
+2026-12-26,u s embassy,193,-6.395
+2026-12-26,u s navy,200,-4.857
+2026-12-26,u s postal service,90,3.5
+2026-12-26,ukrainian air,85,-6.48
+2026-12-26,ukrainian armed,94,-5.411
+2026-12-26,ulster university professor paul bartholomew,144,-1.668
+2026-12-26,union congress,117,-4.342
+2026-12-26,union europe,83,-1.45
+2026-12-26,union european,638,-1.248
+2026-12-26,union home,142,0.822
+2026-12-26,united nations,635,-2.978
+2026-12-26,united nations development programme,91,-2.221
+2026-12-26,united states,6969,-1.746
+2026-12-26,university hospital,108,-2.318
+2026-12-26,university of delaware john l weinberg center,107,-2.515
+2026-12-26,university of georgia,113,-2.453
+2026-12-26,university of ghana,135,2.478
+2026-12-26,university of south africa,211,-3.429
+2026-12-26,us army,93,-3.178
+2026-12-26,us congress,103,-2.508
+2026-12-26,us embassy,261,-5.352
+2026-12-26,us navy,157,-2.672
+2026-12-26,vanderbilt-ingram cancer center,612,-2.583
+2026-12-26,vehicle licensing authority,199,-0.307
+2026-12-26,visa,122,-0.184
+2026-12-26,volkswagen,88,-1.056
+2026-12-26,wales royal maundy service,137,-0.769
+2026-12-26,walmart,109,1.038
+2026-12-26,walt disney company china,104,4.495
+2026-12-26,warner bros,160,-1.48
+2026-12-26,washington post,116,-2.234
+2026-12-26,weather bureau national,147,-2.488
+2026-12-26,wells fargo,19,-0.022
+2026-12-26,wentworth golf club mcintyre,144,2.056
+2026-12-26,wentworth golf club michael mcintyre,111,1.759
+2026-12-26,white house,653,-2.298
+2026-12-26,white party,131,2.126
+2026-12-26,world bank,250,-2.918
+2026-12-26,world health organisation,153,-3.702
+2026-12-26,world health organization,377,-2.686
+2026-12-26,xinhua,660,-0.611
+2026-12-26,xinhua news agency,444,0.607
+2026-12-26,young,1987,-1.213
+2026-12-26,youtube,1309,1.446
+2026-12-27,a army,83,-4.06
+2026-12-27,a army israeli,90,-4.997
+2026-12-27,a bank,84,0.211
+2026-12-27,a center,294,-0.868
+2026-12-27,a channel,84,-2.007
+2026-12-27,a church,82,0.984
+2026-12-27,a council,108,-1.285
+2026-12-27,a court,233,-3.027
+2026-12-27,a institution,165,-1.243
+2026-12-27,a ministry,94,-1.741
+2026-12-27,a office,167,-1.465
+2026-12-27,a police,208,-4.98
+2026-12-27,a research,84,-0.755
+2026-12-27,a school,120,0.406
+2026-12-27,a u s navy,80,-2.84
+2026-12-27,a video embassy,82,-9.922
+2026-12-27,a world bank,85,-6.947
+2026-12-27,aam aadmi party,89,0.059
+2026-12-27,african union,166,2.787
+2026-12-27,airbus,123,-1.426
+2026-12-27,al center,161,-1.444
+2026-12-27,al jazeera,125,-5.437
+2026-12-27,american express,11,1.737
+2026-12-27,amnesty international nigeria,105,-6.783
+2026-12-27,anthony,166,-0.473
+2026-12-27,army israel,94,-5.268
+2026-12-27,army israeli,255,-4.451
+2026-12-27,associated press,1345,-4.712
+2026-12-27,australian associated,838,-3.131
+2026-12-27,awami league,584,-4.18
+2026-12-27,bangladesh awami league,129,-2.345
+2026-12-27,bangladesh international crimes tribunal,89,-4.906
+2026-12-27,bangladesh nationalist party,145,-4.246
+2026-12-27,bank holiday,179,-0.575
+2026-12-27,berkshire hathaway,19,0.853
+2026-12-27,bharatiya janata party,171,-0.585
+2026-12-27,blackrock,16,0.133
+2026-12-27,bloomberg,197,-2.109
+2026-12-27,bmw,160,-1.98
+2026-12-27,boeing,93,-0.703
+2026-12-27,border security force,103,-2.295
+2026-12-27,british museum,163,1.232
+2026-12-27,bureau of meteorology,136,-5.05
+2026-12-27,c office,102,-2.437
+2026-12-27,center it,190,-1.22
+2026-12-27,center national,81,-1.405
+2026-12-27,center point,208,0.308
+2026-12-27,centers for disease,147,-6.485
+2026-12-27,central bank,301,-1.067
+2026-12-27,central committee,170,1.113
+2026-12-27,champions league,136,2.07
+2026-12-27,charles schwab,6,0.332
+2026-12-27,check the national weather service,176,-2.264
+2026-12-27,chicago bears,85,-1.915
+2026-12-27,china progressive party,138,0.139
+2026-12-27,christmas party,118,1.655
+2026-12-27,citic,117,1.049
+2026-12-27,citigroup,6,0.736
+2026-12-27,city boy movement,94,-6.902
+2026-12-27,city council,191,-1.252
+2026-12-27,cleveland police,172,-2.784
+2026-12-27,cnn,563,-2.346
+2026-12-27,coalition canary,99,-0.087
+2026-12-27,commission e cost more for they,96,1.454
+2026-12-27,commission european,126,-1.089
+2026-12-27,commodity futures trading commission,5,0.922
+2026-12-27,congo health ministry,157,-4.969
+2026-12-27,connections health solutions,115,-2.603
+2026-12-27,constitutional court,262,-2.104
+2026-12-27,copyright alliance,113,-3.396
+2026-12-27,copyright office,113,-3.396
+2026-12-27,council house of representatives,83,-0.758
+2026-12-27,council security,99,-4.013
+2026-12-27,dallas cowboys,215,-0.802
+2026-12-27,dallas mavericks,88,-0.759
+2026-12-27,defence ministry,188,-4.35
+2026-12-27,defense ministry,189,-4.892
+2026-12-27,democratic party,227,-0.573
+2026-12-27,department for work,101,-1.891
+2026-12-27,department of artificial intelligence,111,-4.045
+2026-12-27,department of commerce,114,1.839
+2026-12-27,department of defense,80,-2.416
+2026-12-27,detroit lions,272,-1.002
+2026-12-27,disney,217,0.831
+2026-12-27,district court,116,-4.818
+2026-12-27,domestic debt exchange programme,95,-2.408
+2026-12-27,domestic gold purchase programme,95,-2.408
+2026-12-27,dominican republic ministry of industry,98,-3.256
+2026-12-27,drug administration,102,-1.841
+2026-12-27,economic development,100,-0.941
+2026-12-27,economy programme,96,-2.347
+2026-12-27,election campaign,98,-1.1
+2026-12-27,election commission,87,-1.746
+2026-12-27,electrolux,116,-3.558
+2026-12-27,elementary school,95,-0.203
+2026-12-27,emergency medical services,122,-6.421
+2026-12-27,emirates,86,-0.844
+2026-12-27,environment agency,198,-1.364
+2026-12-27,espn,395,-0.124
+2026-12-27,europe union,119,-1.231
+2026-12-27,european central bank,50,-2.471
+2026-12-27,european commission,277,-0.893
+2026-12-27,european parliament,162,-0.387
+2026-12-27,european union,1384,-2.144
+2026-12-27,express,897,-0.496
+2026-12-27,facebook,1439,-1.458
+2026-12-27,federal reserve,102,-0.23
+2026-12-27,ferrari,82,0.585
+2026-12-27,finnish defense,137,-4.496
+2026-12-27,first division,95,0.971
+2026-12-27,focus features,106,-1.345
+2026-12-27,foreign affairs,639,-0.691
+2026-12-27,foreign ministry,355,-3.47
+2026-12-27,free articleexplore premium services,183,0.382
+2026-12-27,german weather service,86,-0.948
+2026-12-27,ghana air,96,-6.222
+2026-12-27,ghana association,100,0.397
+2026-12-27,ghana domestic gold purchase programme,96,-6.222
+2026-12-27,ghana education service,100,-5.949
+2026-12-27,ghana embassy,110,-3.939
+2026-12-27,ghana foundation,94,3.708
+2026-12-27,ghana health service,111,3.289
+2026-12-27,ghana high commission,96,-6.222
+2026-12-27,ghana parliament,130,2.988
+2026-12-27,ghana parliamentary friendship league,96,6.405
+2026-12-27,ghana parliamentary friendship league to ghana,96,6.405
+2026-12-27,ghana students union,100,0.397
+2026-12-27,goldman sachs,109,-0.937
+2026-12-27,google,2318,0.057
+2026-12-27,government shared island initiative,159,2.01
+2026-12-27,guinness,97,2.079
+2026-12-27,hasina awami league,108,-4.445
+2026-12-27,health insurance,104,-0.721
+2026-12-27,health ministry,103,-4.638
+2026-12-27,health services,82,0.617
+2026-12-27,her office,150,-1.546
+2026-12-27,her party,92,-0.751
+2026-12-27,high court,305,-3.333
+2026-12-27,high school,390,0.859
+2026-12-27,home office,91,-3.773
+2026-12-27,honda,113,-1.175
+2026-12-27,huawei,164,2.293
+2026-12-27,human services,171,-2.329
+2026-12-27,hyundai,93,-0.406
+2026-12-27,instagram,1671,0.789
+2026-12-27,intercontinental exchange,2,-2.446
+2026-12-27,international law,122,-3.96
+2026-12-27,international monetary fund,298,-3.718
+2026-12-27,island initiative,161,2.009
+2026-12-27,israel army,139,-6.348
+2026-12-27,israel defense forces,80,-4.889
+2026-12-27,israel police,87,-7.605
+2026-12-27,israeli army,156,-7.164
+2026-12-27,it office,113,-1.947
+2026-12-27,it parliament,133,-2.839
+2026-12-27,japan exporters association,100,0.397
+2026-12-27,japan official development assistance,96,6.405
+2026-12-27,junior,543,0.483
+2026-12-27,justice department,122,-3.264
+2026-12-27,korea university of foreign studies national assembly,97,-1.886
+2026-12-27,laboratory professional worker union,97,1.925
+2026-12-27,labour party,89,-0.882
+2026-12-27,latvia ministry of the,131,-5.004
+2026-12-27,league english,142,0.839
+2026-12-27,lebanese health ministry,102,-7.55
+2026-12-27,left party,94,-3.021
+2026-12-27,librarian of congress,113,-3.396
+2026-12-27,library of congress,135,-2.894
+2026-12-27,linkedin,172,-1.119
+2026-12-27,london metropolitan university,130,-3.535
+2026-12-27,los angeles lakers,128,-1.336
+2026-12-27,mastercard,15,-3.109
+2026-12-27,mattel,155,1.209
+2026-12-27,mcdonald,132,-1.013
+2026-12-27,mediterranean seismological centre,129,-0.018
+2026-12-27,member of parliament,156,0.83
+2026-12-27,mercedes,95,-1.899
+2026-12-27,michelin,90,1.778
+2026-12-27,microsoft,253,-0.844
+2026-12-27,ministry defense,92,-3.127
+2026-12-27,ministry defense national,80,-2.68
+2026-12-27,ministry of education,104,0.152
+2026-12-27,ministry of foreign affairs,376,-2.751
+2026-12-27,ministry of health,264,-1.511
+2026-12-27,ministry public,232,-4.759
+2026-12-27,ministry to health,102,-1.365
+2026-12-27,montana department of public health,115,-2.603
+2026-12-27,montana psychiatric association,115,-2.603
+2026-12-27,moody,102,-0.438
+2026-12-27,morgan,101,-0.038
+2026-12-27,morgan stanley,52,-0.478
+2026-12-27,mr vucic serbian progressive party,141,-1.987
+2026-12-27,nasdaq,194,-1.587
+2026-12-27,national assembly,475,-1.264
+2026-12-27,national council for mental,115,-2.603
+2026-12-27,national democratic congress,628,1.457
+2026-12-27,national education,140,0.802
+2026-12-27,national ethics,95,-2.408
+2026-12-27,national guard,118,-3.131
+2026-12-27,national news,150,-3.149
+2026-12-27,national news agency,233,-7.066
+2026-12-27,national peace council,95,-6.884
+2026-12-27,national security,108,-4.186
+2026-12-27,national security council,396,-7.391
+2026-12-27,national weather service,749,-4.25
+2026-12-27,national youth delegates conference,96,4.937
+2026-12-27,national youth organiser,96,4.937
+2026-12-27,netflix,763,-0.1
+2026-12-27,network alliance,83,3.174
+2026-12-27,new york knicks,135,-0.817
+2026-12-27,new york post,147,-0.889
+2026-12-27,new york stock exchange,9,-0.493
+2026-12-27,new york times,547,-3.257
+2026-12-27,news agency,209,-3.457
+2026-12-27,news center,100,-1.105
+2026-12-27,news network,128,-2.857
+2026-12-27,nvidia,392,-0.7
+2026-12-27,obuasi senior high technical school,96,-6.222
+2026-12-27,office it,80,-1.423
+2026-12-27,office or,97,0.159
+2026-12-27,olympics,224,1.692
+2026-12-27,parliament european,81,-0.267
+2026-12-27,parliament of japan,96,6.405
+2026-12-27,party folk,89,-0.399
+2026-12-27,party progressive serbian,95,-1.123
+2026-12-27,patriotic party,408,0.106
+2026-12-27,pepsico,80,0.508
+2026-12-27,petersburg assistant police,98,-6.439
+2026-12-27,phoenix suns,94,-0.852
+2026-12-27,pike market senior center food bank,115,-2.603
+2026-12-27,police municipal,85,-3.343
+2026-12-27,police national,285,-3.884
+2026-12-27,police scientific,108,-3.545
+2026-12-27,police spokesman,138,-5.536
+2026-12-27,pratt whitney,95,2.201
+2026-12-27,prosecutor office,142,-5.628
+2026-12-27,public service,149,1.397
+2026-12-27,remarkable,86,-0.405
+2026-12-27,rentrak,99,-1.456
+2026-12-27,republican party,85,-2.548
+2026-12-27,research center,154,0.347
+2026-12-27,reuters,1767,-3.171
+2026-12-27,royal college of ophthalmologists,154,1.244
+2026-12-27,russia russian academy science,114,-1.401
+2026-12-27,russian academy science,121,-1.531
+2026-12-27,russian army,137,-5.568
+2026-12-27,russian federation,123,-0.94
+2026-12-27,ryanair,107,-2.337
+2026-12-27,s police,323,-5.844
+2026-12-27,samajwadi party,133,-0.63
+2026-12-27,samsung,356,0.747
+2026-12-27,san antonio spurs,102,-1.486
+2026-12-27,saudi aramco,3,-8.481
+2026-12-27,seoul national university,153,-1.926
+2026-12-27,serbian academy of sciences,350,-3.587
+2026-12-27,serbian progressive party,139,-1.389
+2026-12-27,service center,150,1.626
+2026-12-27,service customers,125,-0.298
+2026-12-27,shell,95,-0.615
+2026-12-27,sky health,115,-2.603
+2026-12-27,sony,167,-0.159
+2026-12-27,soundcloud,83,0.123
+2026-12-27,spacex,200,-0.648
+2026-12-27,standing committee,98,1.46
+2026-12-27,student movement,89,-0.599
+2026-12-27,student union,122,-1.648
+2026-12-27,super league,143,1.677
+2026-12-27,supreme court,802,-2.033
+2026-12-27,technology innovation,187,3.468
+2026-12-27,teesside magistrate court on monday,155,-2.758
+2026-12-27,telemundo,85,-3.288
+2026-12-27,terms of service,127,-0.479
+2026-12-27,territorial administration paul atanga nji,125,-3.977
+2026-12-27,terrorism service,104,-3.952
+2026-12-27,their police,130,-3.538
+2026-12-27,tommy,83,-0.18
+2026-12-27,toyota,136,0.385
+2026-12-27,traffic police,85,-5.494
+2026-12-27,treaties bureau,154,-4.779
+2026-12-27,twitter,221,-0.027
+2026-12-27,u s copyright office,113,-3.396
+2026-12-27,u s embassy,124,-4.517
+2026-12-27,u s navy,211,-3.868
+2026-12-27,union congress,81,-2.731
+2026-12-27,union european,612,-0.873
+2026-12-27,united nations,781,-3.135
+2026-12-27,united states,8100,-2.263
+2026-12-27,university of belgrade,125,-1.653
+2026-12-27,university of south africa,130,-3.521
+2026-12-27,university student union,113,-1.946
+2026-12-27,us air,154,-3.895
+2026-12-27,us army,100,-3.838
+2026-12-27,us congress,253,-2.83
+2026-12-27,us navy,245,-3.371
+2026-12-27,utah jazz,81,-0.986
+2026-12-27,veterans administration,98,3.879
+2026-12-27,visa,126,-0.11
+2026-12-27,vodafone,336,-3.105
+2026-12-27,vucic serbian progressive party,228,-4.789
+2026-12-27,waitrose,169,1.232
+2026-12-27,warner bros,176,-0.847
+2026-12-27,washington post,123,-1.5
+2026-12-27,weather bureau national,89,-1.474
+2026-12-27,wells fargo,20,-0.758
+2026-12-27,westinghouse,88,-3.691
+2026-12-27,white house,1053,-3.211
+2026-12-27,world bank,240,-2.132
+2026-12-27,world health organization,270,-4.053
+2026-12-27,xinhua,461,-0.898
+2026-12-27,xinhua news agency,374,1.039
+2026-12-27,yonsei university,155,-2.344
+2026-12-27,young,2250,-1.229
+2026-12-27,youtube,542,0.122
+2026-12-28,a bank,165,-0.391
+2026-12-28,a center,413,-0.457
+2026-12-28,a congress,134,-3.413
+2026-12-28,a council,186,-0.363
+2026-12-28,a court,432,-3.01
+2026-12-28,a institution,249,-1.695
+2026-12-28,a ministry,196,-2.16
+2026-12-28,a office,248,-0.571
+2026-12-28,a police,213,-3.946
+2026-12-28,a school,197,0.234
+2026-12-28,african union,218,-3.5
+2026-12-28,agency brazil,140,-1.274
+2026-12-28,airbus,151,-1.056
+2026-12-28,al jazeera,206,-4.766
+2026-12-28,american airlines,605,-5.181
+2026-12-28,american express,28,-0.783
+2026-12-28,american international group,1,-1.296
+2026-12-28,anthony,184,-0.148
+2026-12-28,aperia cloud services ii pte,147,-7.534
+2026-12-28,aperia international,241,-7.073
+2026-12-28,army american,152,-5.191
+2026-12-28,army cuban,309,-4.736
+2026-12-28,army to her country,217,-5.146
+2026-12-28,army to states,267,-5.261
+2026-12-28,assembly national,132,-1.416
+2026-12-28,associated press,2772,-4.051
+2026-12-28,australian associated,999,-4.405
+2026-12-28,authorization for use of military,163,-5.939
+2026-12-28,aviation administration,966,-5.564
+2026-12-28,awami league,988,-4.515
+2026-12-28,bangladesh awami league,139,-3.801
+2026-12-28,bangladesh international crimes tribunal,269,-4.282
+2026-12-28,bangladesh nationalist party,595,-4.536
+2026-12-28,bank inter,207,-1.226
+2026-12-28,bank inter market,169,-1.375
+2026-12-28,bank or,140,-0.432
+2026-12-28,bank russia,205,-0.03
+2026-12-28,berkshire hathaway,29,0.001
+2026-12-28,bikas das ap india border security,139,-4.521
+2026-12-28,blackrock,23,0.133
+2026-12-28,blackwell,223,-2.04
+2026-12-28,bloomberg,584,-3.579
+2026-12-28,bmw,385,-1.761
+2026-12-28,board of directors,297,-0.008
+2026-12-28,boeing,151,1.099
+2026-12-28,british film institute,151,-0.399
+2026-12-28,broadcom,147,-0.781
+2026-12-28,bureau of meteorology,146,-5.789
+2026-12-28,c office,179,-3.226
+2026-12-28,caribbean community,276,-4.575
+2026-12-28,center it,263,-1.495
+2026-12-28,center point,246,0.936
+2026-12-28,central bank,693,-0.822
+2026-12-28,central committee,335,2.05
+2026-12-28,champions league,144,2.867
+2026-12-28,charles schwab,11,-0.381
+2026-12-28,check the national weather service,258,-3.772
+2026-12-28,china foreign ministry,189,-3.69
+2026-12-28,china progressive party,182,0.321
+2026-12-28,chungbuk national university,140,-0.324
+2026-12-28,chungnam national university,143,-0.281
+2026-12-28,citic,305,0.878
+2026-12-28,citigroup,21,-1.144
+2026-12-28,city council,298,-0.869
+2026-12-28,cnn,806,-3.676
+2026-12-28,coalition canary,133,0.355
+2026-12-28,columbia university,133,-2.319
+2026-12-28,commission european,343,-0.767
+2026-12-28,commodity futures trading commission,8,-1.597
+2026-12-28,congress on,138,-4.839
+2026-12-28,constitutional court,338,-2.098
+2026-12-28,council house of representatives,160,-0.554
+2026-12-28,council of security,156,-4.057
+2026-12-28,council security,161,-3.973
+2026-12-28,council to defense national,185,-5.184
+2026-12-28,council to security,258,-3.806
+2026-12-28,court constitutional,134,-2.063
+2026-12-28,cox media group,155,-1.76
+2026-12-28,cuba ministry of communications,145,-5.736
+2026-12-28,cuban embassy,132,-5.489
+2026-12-28,cuban national,164,-5.522
+2026-12-28,daegu gyeongbuk institute of science,140,-0.307
+2026-12-28,dallas cowboys,381,-0.7
+2026-12-28,defence council,154,-5.262
+2026-12-28,delta air lines,150,-2.983
+2026-12-28,democratic party,437,-1.246
+2026-12-28,department of commerce,168,0.699
+2026-12-28,department of defense,158,-1.875
+2026-12-28,department of foreign affairs,186,-5.558
+2026-12-28,department of homeland security,179,-5.164
+2026-12-28,department of justice,236,-4.85
+2026-12-28,department to,144,-3.634
+2026-12-28,disclosure the fund,165,-1.556
+2026-12-28,disney,347,1.354
+2026-12-28,district court,188,-5.56
+2026-12-28,division genesis,203,2.627
+2026-12-28,domestic debt exchange programme,141,-3.451
+2026-12-28,dow jones,132,-2.109
+2026-12-28,drug administration,168,-1.016
+2026-12-28,economic development,155,-0.162
+2026-12-28,embassy to states,161,-4.053
+2026-12-28,emergency medical services,145,-5.602
+2026-12-28,espn,1053,1.432
+2026-12-28,europe union,287,-1.062
+2026-12-28,european central bank,76,-1.964
+2026-12-28,european commission,732,-1.236
+2026-12-28,european union,1892,-2.003
+2026-12-28,exchange commission,206,-0.12
+2026-12-28,exchange web,144,-0.003
+2026-12-28,express,1290,-1.102
+2026-12-28,facebook,2166,-0.763
+2026-12-28,federal reserve,410,-0.853
+2026-12-28,foreign affairs,524,-0.709
+2026-12-28,foreign ministry,886,-3.918
+2026-12-28,foreign office,378,-6.845
+2026-12-28,free articleexplore premium services,294,0.334
+2026-12-28,fund a bank,161,-1.607
+2026-12-28,fund bank,136,-1.624
+2026-12-28,fund law,251,-0.796
+2026-12-28,fund law the fund,188,-1.251
+2026-12-28,fund management,381,0.452
+2026-12-28,fund or,133,0.665
+2026-12-28,fund recovery,142,0.645
+2026-12-28,fund the fund,334,-0.004
+2026-12-28,golden state warriors,168,-0.784
+2026-12-28,goldman sachs,266,-0.038
+2026-12-28,google,3092,0.271
+2026-12-28,green party,304,-5.175
+2026-12-28,guinness,134,1.217
+2026-12-28,health insurance,196,-0.513
+2026-12-28,health ministry,344,-5.433
+2026-12-28,her office,214,-0.946
+2026-12-28,high court,421,-2.828
+2026-12-28,high school,750,0.643
+2026-12-28,honda,141,-1.089
+2026-12-28,house intelligence committee,155,-3.803
+2026-12-28,house oversight committee,131,-4.492
+2026-12-28,huawei,337,1.307
+2026-12-28,incoming senate majority leader chuck schumer,221,-5.333
+2026-12-28,india foreign ministry,131,-3.343
+2026-12-28,information technology,157,-0.397
+2026-12-28,inha university,133,-0.255
+2026-12-28,instagram,3694,0.771
+2026-12-28,intel,190,-0.388
+2026-12-28,intercontinental exchange,4,-2.112
+2026-12-28,international airport,190,-4.014
+2026-12-28,international law,1373,-5.152
+2026-12-28,international monetary fund,303,-2.55
+2026-12-28,international right,289,-5.567
+2026-12-28,it office,214,-2.11
+2026-12-28,it the fund,152,-1.433
+2026-12-28,junior,957,0.885
+2026-12-28,justice department,255,-4.159
+2026-12-28,kangwon national university,139,-0.313
+2026-12-28,kookmin university,136,-0.301
+2026-12-28,korea advanced institute of science,148,-0.409
+2026-12-28,kyungpook national university,159,-0.334
+2026-12-28,laboratory professional worker union,160,1.702
+2026-12-28,linkedin,264,1.263
+2026-12-28,london metropolitan university,187,-4.522
+2026-12-28,los angeles lakers,155,-1.253
+2026-12-28,lufthansa,162,-2.108
+2026-12-28,management committee,323,-0.643
+2026-12-28,management the fund,214,-0.157
+2026-12-28,mastercard,56,0.217
+2026-12-28,mcdonald,234,-0.71
+2026-12-28,megaspeed international,204,-7.26
+2026-12-28,member of parliament,188,-1.404
+2026-12-28,mercedes,139,-1.435
+2026-12-28,miami international airport,154,-4.96
+2026-12-28,micron technology,137,-2.063
+2026-12-28,microsoft,607,-0.082
+2026-12-28,ministry education,159,0.907
+2026-12-28,ministry health,185,0.093
+2026-12-28,ministry of education,229,0.643
+2026-12-28,ministry of external affairs,193,-2.302
+2026-12-28,ministry of foreign affairs,331,-1.266
+2026-12-28,ministry of health,481,-0.042
+2026-12-28,ministry of transportation,147,-1.331
+2026-12-28,ministry public,238,-4.578
+2026-12-28,ministry the overall,141,-3.651
+2026-12-28,morgan,818,0.725
+2026-12-28,morgan stanley,110,-0.113
+2026-12-28,narcotics control commission,187,-2.759
+2026-12-28,nasdaq,1080,-1.451
+2026-12-28,national assembly,816,-1.003
+2026-12-28,national citizen party,176,-3.26
+2026-12-28,national defence strategy,164,-7.842
+2026-12-28,national defense strategy,349,-6.604
+2026-12-28,national democratic congress,421,0.286
+2026-12-28,national guard,155,-2.354
+2026-12-28,national news,213,-4.37
+2026-12-28,national security,504,-3.579
+2026-12-28,national security council,188,-3.213
+2026-12-28,national security strategy,527,-6.946
+2026-12-28,national standards,161,0.405
+2026-12-28,national weather service,632,-3.838
+2026-12-28,naval shipyard,994,-6.186
+2026-12-28,netflix,1381,1.152
+2026-12-28,network alliance,134,1.753
+2026-12-28,new york post,233,-2.988
+2026-12-28,new york stock exchange,30,-0.236
+2026-12-28,new york times,1102,-3.365
+2026-12-28,news agency,370,-3.219
+2026-12-28,news center,145,-0.954
+2026-12-28,news network,233,-1.851
+2026-12-28,news service,154,0.135
+2026-12-28,newsfile corp,141,2.041
+2026-12-28,notice the fund,213,-1.18
+2026-12-28,nvidia,1548,-3.71
+2026-12-28,office or,187,0.451
+2026-12-28,olympics,262,2.078
+2026-12-28,or new the fund,135,-1.514
+2026-12-28,or the fund,235,-1.122
+2026-12-28,oracle,169,-0.998
+2026-12-28,other the fund,216,-0.239
+2026-12-28,party folk,189,-0.971
+2026-12-28,patria,163,-5.361
+2026-12-28,patriotic party,328,-1.693
+2026-12-28,polaroid,203,3.692
+2026-12-28,police municipal,143,-3.148
+2026-12-28,police national,401,-3.338
+2026-12-28,pratt whitney,180,2.925
+2026-12-28,prosecutor office,287,-6.22
+2026-12-28,public security office,139,-3.661
+2026-12-28,public service,410,1.816
+2026-12-28,regulations or the fund,165,-1.545
+2026-12-28,regulations the fund,224,-0.137
+2026-12-28,remarkable,145,-1.15
+2026-12-28,republican party,191,-3.411
+2026-12-28,research center,390,0.833
+2026-12-28,reuters,3282,-3.272
+2026-12-28,right international,144,-4.062
+2026-12-28,rocket program,513,-5.61
+2026-12-28,russia defence ministry,166,-5.627
+2026-12-28,russia russian academy science,134,-0.96
+2026-12-28,russian academy science,138,-0.946
+2026-12-28,russian federation,440,-0.885
+2026-12-28,russian foreign ministry,143,-6.707
+2026-12-28,s police,613,-5.754
+2026-12-28,samsung,650,0.565
+2026-12-28,samsung electronics,161,-1.842
+2026-12-28,san joaquin county sheriff office,319,-4.515
+2026-12-28,saudi aramco,7,-2.302
+2026-12-28,security council,375,-4.61
+2026-12-28,senate armed services committee,196,-4.078
+2026-12-28,senate banking committee,136,-1.779
+2026-12-28,senate foreign relations committee,222,-4.089
+2026-12-28,senate intelligence committee,179,-3.656
+2026-12-28,senate majority leader john thune,237,-2.81
+2026-12-28,senate minority leader chuck schumer,305,-5.495
+2026-12-28,serbian academy of sciences,255,-1.434
+2026-12-28,serbian progressive party,148,-0.708
+2026-12-28,service center,219,1.986
+2026-12-28,shell,214,-0.946
+2026-12-28,shenzhen stock exchange,166,-0.659
+2026-12-28,sony,312,0.316
+2026-12-28,southwest airlines,149,-4.786
+2026-12-28,spacex,256,-0.577
+2026-12-28,standing committee,283,-0.496
+2026-12-28,super league,199,2.38
+2026-12-28,supreme court,1258,-2.683
+2026-12-28,technology genesis,147,4.52
+2026-12-28,technology innovation,437,4.159
+2026-12-28,telemundo,569,-5.889
+2026-12-28,terms of service,168,-0.121
+2026-12-28,toyota,204,-0.51
+2026-12-28,trump administration,214,-2.173
+2026-12-28,twitter,266,-0.881
+2026-12-28,u n security council,135,-5.285
+2026-12-28,u s army,180,-3.982
+2026-12-28,u s census bureau,145,0.447
+2026-12-28,u s embassy,703,-5.307
+2026-12-28,u s navy,181,-2.37
+2026-12-28,u s special,450,-6.558
+2026-12-28,u s state department,265,-4.847
+2026-12-28,u s supreme court,200,-4.38
+2026-12-28,ukraine foreign ministry,171,-5.331
+2026-12-28,un human rights monitoring mission,167,-5.634
+2026-12-28,un security council,229,-5.588
+2026-12-28,union congress,158,-3.339
+2026-12-28,union europe,151,-1.061
+2026-12-28,union european,1407,-1.973
+2026-12-28,united kingdom foreign office,133,-6.43
+2026-12-28,united kingdom parliament,149,-7.18
+2026-12-28,united nations,3930,-4.926
+2026-12-28,united states,23172,-3.317
+2026-12-28,united states senate,182,-3.995
+2026-12-28,university of belgrade,196,-0.986
+2026-12-28,university of california,201,-2.895
+2026-12-28,university of south africa,193,-4.409
+2026-12-28,university student union,158,-0.492
+2026-12-28,us air,290,-6.051
+2026-12-28,us army,466,-4.541
+2026-12-28,us congress,329,-4.193
+2026-12-28,us embassy,214,-3.721
+2026-12-28,us navy,259,-4.451
+2026-12-28,us special,386,-7.384
+2026-12-28,visa,183,0.409
+2026-12-28,volkswagen,140,-0.016
+2026-12-28,walmart,242,0.609
+2026-12-28,warner bros,240,-1.265
+2026-12-28,washington post,199,-2.911
+2026-12-28,wells fargo,56,0.556
+2026-12-28,white house,3010,-4.237
+2026-12-28,white party,163,0.827
+2026-12-28,world bank,362,-2.062
+2026-12-28,world health organization,313,-3.291
+2026-12-28,xinhua,804,-1.012
+2026-12-28,xinhua news agency,623,0.191
+2026-12-28,yeungnam university,151,-0.44
+2026-12-28,yonsei university,173,-0.606
+2026-12-28,young,2908,-1.146
+2026-12-28,youtube,938,-0.128

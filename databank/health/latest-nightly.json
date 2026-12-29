@@ -1,51 +1,66 @@
 {
  "run": "nightly",
- "date": "2026-12-28",
- "started": "2026-12-28T16:39:07Z",
- "finished": "2026-12-28T16:47:36Z",
- "ok": 14,
- "failed": 1,
- "skipped": 2,
+ "date": "2026-12-29",
+ "started": "2026-12-29T15:00:04Z",
+ "finished": "2026-12-29T15:10:45Z",
+ "ok": 16,
+ "failed": 0,
+ "skipped": 3,
+ "bytes_read": 2496176132,
+ "bytes_wire": 2476184687,
+ "requests": 13012,
  "sources": [
   {
    "source": "fred",
    "ok": true,
-   "added": 1,
+   "added": 23,
    "updated": 0,
-   "seconds": 22.0,
+   "seconds": 22.6,
    "skipped": false,
    "error": null,
-   "notes": []
+   "notes": [],
+   "bytes_read": 33943,
+   "bytes_wire": 33943,
+   "requests": 34
   },
   {
    "source": "treasury_yields",
    "ok": true,
-   "added": 0,
+   "added": 2,
    "updated": 0,
    "seconds": 1.3,
    "skipped": false,
    "error": null,
-   "notes": []
+   "notes": [],
+   "bytes_read": 29051,
+   "bytes_wire": 7237,
+   "requests": 2
   },
   {
    "source": "treasury_debt",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "updated": 0,
-   "seconds": 1.3,
+   "seconds": 1.5,
    "skipped": false,
    "error": null,
-   "notes": []
+   "notes": [],
+   "bytes_read": 39256,
+   "bytes_wire": 4450,
+   "requests": 2
   },
   {
    "source": "fx_ecb",
    "ok": true,
    "added": 1,
    "updated": 0,
-   "seconds": 0.5,
+   "seconds": 0.9,
    "skipped": false,
    "error": null,
-   "notes": []
+   "notes": [],
+   "bytes_read": 4015,
+   "bytes_wire": 1253,
+   "requests": 1
   },
   {
    "source": "worldbank",
@@ -57,17 +72,23 @@
    "error": null,
    "notes": [
     "weekly (Sundays) \u2014 skipped"
-   ]
+   ],
+   "bytes_read": 0,
+   "bytes_wire": 0,
+   "requests": 0
   },
   {
    "source": "sec_filings",
    "ok": true,
-   "added": 361,
+   "added": 253,
    "updated": 18,
-   "seconds": 9.0,
+   "seconds": 9.2,
    "skipped": false,
    "error": null,
-   "notes": []
+   "notes": [],
+   "bytes_read": 18859812,
+   "bytes_wire": 2204407,
+   "requests": 28
   },
   {
    "source": "sec_financials",
@@ -79,7 +100,10 @@
    "error": null,
    "notes": [
     "weekly (Saturdays) \u2014 skipped"
-   ]
+   ],
+   "bytes_read": 0,
+   "bytes_wire": 0,
+   "requests": 0
   },
   {
    "source": "crypto_coinbase",
@@ -89,7 +113,10 @@
    "seconds": 3.4,
    "skipped": false,
    "error": null,
-   "notes": []
+   "notes": [],
+   "bytes_read": 6684,
+   "bytes_wire": 3318,
+   "requests": 12
   },
   {
    "source": "crypto_coingecko",
@@ -99,60 +126,78 @@
    "seconds": 0.2,
    "skipped": false,
    "error": null,
-   "notes": []
+   "notes": [],
+   "bytes_read": 92397,
+   "bytes_wire": 21072,
+   "requests": 2
   },
   {
    "source": "bitcoin_chain",
    "ok": true,
-   "added": 166,
-   "updated": 0,
-   "seconds": 9.6,
+   "added": 158,
+   "updated": 8,
+   "seconds": 14.3,
    "skipped": false,
    "error": null,
-   "notes": []
+   "notes": [],
+   "bytes_read": 329353,
+   "bytes_wire": 99435,
+   "requests": 14
   },
   {
    "source": "markets",
    "ok": true,
-   "added": 0,
+   "added": 13,
    "updated": 4,
-   "seconds": 15.8,
+   "seconds": 16.7,
    "skipped": false,
    "error": null,
-   "notes": []
+   "notes": [],
+   "bytes_read": 46031,
+   "bytes_wire": 17220,
+   "requests": 14
   },
   {
    "source": "social",
    "ok": true,
-   "added": 9,
+   "added": 13,
    "updated": 0,
-   "seconds": 4.1,
+   "seconds": 48.0,
    "skipped": false,
    "error": null,
    "notes": [
     "bluesky/stock market: https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?sort=latest&limit=100&q=stock%20market -> HTTP 403",
     "bluesky/tokenization: https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?sort=latest&limit=100&q=tokenization -> HTTP 403"
-   ]
+   ],
+   "bytes_read": 28252,
+   "bytes_wire": 28252,
+   "requests": 4
   },
   {
    "source": "space",
    "ok": true,
    "added": 4,
    "updated": 0,
-   "seconds": 12.2,
+   "seconds": 13.8,
    "skipped": false,
    "error": null,
-   "notes": []
+   "notes": [],
+   "bytes_read": 4416720,
+   "bytes_wire": 1524748,
+   "requests": 4
   },
   {
    "source": "air",
    "ok": true,
-   "added": 108,
+   "added": 111,
    "updated": 1,
-   "seconds": 1.6,
+   "seconds": 3.1,
    "skipped": false,
    "error": null,
-   "notes": []
+   "notes": [],
+   "bytes_read": 1511420,
+   "bytes_wire": 1460154,
+   "requests": 2
   },
   {
    "source": "ships",
@@ -162,39 +207,73 @@
    "seconds": 300.7,
    "skipped": false,
    "error": null,
-   "notes": []
+   "notes": [],
+   "bytes_read": 6103297,
+   "bytes_wire": 6103297,
+   "requests": 11164
   },
   {
    "source": "gdelt_events",
    "ok": true,
-   "added": 201,
+   "added": 215,
    "updated": 0,
-   "seconds": 0.7,
+   "seconds": 0.8,
    "skipped": false,
    "error": null,
    "notes": [
-    "1 files, 52,760 events this run \u00b7 5109/5133 files done \u00b7 0 left \u00b7 24 missing at source"
-   ]
+    "1 files, 89,675 events this run \u00b7 5110/5134 files done \u00b7 0 left \u00b7 24 missing at source"
+   ],
+   "bytes_read": 5177265,
+   "bytes_wire": 5177265,
+   "requests": 1
+  },
+  {
+   "source": "gdelt_v2",
+   "ok": true,
+   "added": 1628,
+   "updated": 0,
+   "seconds": 70.1,
+   "skipped": false,
+   "error": null,
+   "notes": [
+    "3 days complete, 0 partial, 1,215,966 records read this run \u00b7 3 days banked \u00b7 0 left in window"
+   ],
+   "bytes_read": 55417245,
+   "bytes_wire": 55417245,
+   "requests": 1152
+  },
+  {
+   "source": "gdelt_gkg",
+   "ok": true,
+   "added": 3262,
+   "updated": 0,
+   "seconds": 134.7,
+   "skipped": false,
+   "error": null,
+   "notes": [
+    "3 days complete, 0 partial, 596,327 records read this run \u00b7 3 days banked \u00b7 0 left in window",
+    "2026-12-28 gkg: skipped 32 malformed lines",
+    "2026-12-27 gkg: skipped 32 malformed lines",
+    "2026-12-26 gkg: skipped 32 malformed lines"
+   ],
+   "bytes_read": 2404081391,
+   "bytes_wire": 2404081391,
+   "requests": 576
   },
   {
    "source": "gdelt",
-   "ok": false,
+   "ok": true,
    "added": 0,
    "updated": 0,
-   "seconds": 126.8,
-   "skipped": false,
-   "error": "FetchError: all 24 requests failed \u2014 markets/timelinetone: https://api.gdeltproject.org/api/v2/doc/doc?query=%22stock%20market%22%20sourcelang%3Aeng&mode=timelinetone&format=json&timespan=3d -> HTTP 429",
+   "seconds": 0.0,
+   "skipped": true,
+   "error": null,
    "notes": [
-    "GDELT refused this runner (HTTP 429) \u2014 stopped early so other feeds keep their time",
-    "markets/timelinetone: https://api.gdeltproject.org/api/v2/doc/doc?query=%22stock%20market%22%20sourcelang%3Aeng&mode=timelinetone&format=json&timespan=3d -> HTTP 429",
-    "markets/timelinevol: https://api.gdeltproject.org/api/v2/doc/doc?query=%22stock%20market%22%20sourcelang%3Aeng&mode=timelinevol&format=json&timespan=3d -> HTTP 429",
-    "banking/timelinetone: skipped \u2014 GDELT is throttling this runner",
-    "banking/timelinevol: skipped \u2014 GDELT is throttling this runner",
-    "crypto/timelinetone: skipped \u2014 GDELT is throttling this runner",
-    "crypto/timelinevol: skipped \u2014 GDELT is throttling this runner",
-    "regulation/timelinetone: skipped \u2014 GDELT is throttling this runner",
-    "regulation/timelinevol: skipped \u2014 GDELT is throttling this runner"
-   ]
+    "replaced by gdelt_gkg topics (GDELT's search API refuses GitHub runners); set GDELT_DOC_API=1 to try it anyway"
+   ],
+   "bytes_read": 0,
+   "bytes_wire": 0,
+   "requests": 0
   }
  ]
 }

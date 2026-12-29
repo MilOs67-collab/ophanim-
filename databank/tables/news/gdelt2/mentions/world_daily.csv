@@ -1,0 +1,4 @@
+date,mentions,events_mentioned,sources,tone,confidence,web_share,translated_share,echo_share,matched_share,slots,slots_translated
+2026-12-26,205715,90268,5406,-3.122,56.22,1,0.3336,0.0018,0.9413,96,96
+2026-12-27,226293,94994,5326,-3.195,54.1,1,0.3259,0.0026,0.9452,96,96
+2026-12-28,438731,160910,7117,-3.813,53.89,1,0.3435,0.0027,0.9582,96,96

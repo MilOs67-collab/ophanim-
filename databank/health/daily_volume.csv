@@ -1,0 +1,2 @@
+date,run,mb_read,mb_wire,requests,rows_added,sources_ok,sources_failed
+2026-12-29,nightly,2496.18,2476.18,13012,5807,16,0
