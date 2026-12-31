@@ -1,26 +1,26 @@
 {
  "run": "nightly",
- "date": "2026-12-30",
- "started": "2026-12-30T14:19:10Z",
- "finished": "2026-12-30T14:20:34Z",
+ "date": "2026-12-31",
+ "started": "2026-12-31T14:31:49Z",
+ "finished": "2026-12-31T14:33:12Z",
  "ok": 15,
  "failed": 1,
  "skipped": 3,
- "bytes_read": 31214317,
- "bytes_wire": 11281760,
+ "bytes_read": 30941346,
+ "bytes_wire": 11175979,
  "requests": 120,
  "sources": [
   {
    "source": "fred",
    "ok": true,
-   "added": 16,
-   "updated": 15,
-   "seconds": 24.6,
+   "added": 27,
+   "updated": 18,
+   "seconds": 21.2,
    "skipped": false,
    "error": null,
    "notes": [],
-   "bytes_read": 34002,
-   "bytes_wire": 34002,
+   "bytes_read": 34216,
+   "bytes_wire": 34216,
    "requests": 34
   },
   {
@@ -28,12 +28,12 @@
    "ok": true,
    "added": 2,
    "updated": 0,
-   "seconds": 1.4,
+   "seconds": 1.5,
    "skipped": false,
    "error": null,
    "notes": [],
-   "bytes_read": 29168,
-   "bytes_wire": 7222,
+   "bytes_read": 29285,
+   "bytes_wire": 7325,
    "requests": 2
   },
   {
@@ -41,25 +41,25 @@
    "ok": true,
    "added": 1,
    "updated": 0,
-   "seconds": 1.3,
+   "seconds": 1.4,
    "skipped": false,
    "error": null,
    "notes": [],
    "bytes_read": 39256,
-   "bytes_wire": 4450,
+   "bytes_wire": 4446,
    "requests": 2
   },
   {
    "source": "fx_ecb",
    "ok": true,
-   "added": 0,
+   "added": 1,
    "updated": 0,
-   "seconds": 0.4,
+   "seconds": 0.6,
    "skipped": false,
    "error": null,
    "notes": [],
-   "bytes_read": 3624,
-   "bytes_wire": 1153,
+   "bytes_read": 3626,
+   "bytes_wire": 1159,
    "requests": 1
   },
   {
@@ -80,14 +80,14 @@
   {
    "source": "sec_filings",
    "ok": true,
-   "added": 181,
-   "updated": 18,
-   "seconds": 7.7,
+   "added": 237,
+   "updated": 39,
+   "seconds": 9.3,
    "skipped": false,
    "error": null,
    "notes": [],
-   "bytes_read": 18808482,
-   "bytes_wire": 2199664,
+   "bytes_read": 18656962,
+   "bytes_wire": 2183667,
    "requests": 28
   },
   {
@@ -110,12 +110,12 @@
    "ok": true,
    "added": 12,
    "updated": 0,
-   "seconds": 3.4,
+   "seconds": 3.9,
    "skipped": false,
    "error": null,
    "notes": [],
-   "bytes_read": 6675,
-   "bytes_wire": 3298,
+   "bytes_read": 6678,
+   "bytes_wire": 3308,
    "requests": 12
   },
   {
@@ -127,21 +127,21 @@
    "skipped": false,
    "error": null,
    "notes": [],
-   "bytes_read": 92472,
-   "bytes_wire": 21124,
+   "bytes_read": 92434,
+   "bytes_wire": 20979,
    "requests": 2
   },
   {
    "source": "bitcoin_chain",
    "ok": true,
-   "added": 132,
-   "updated": 31,
-   "seconds": 15.2,
+   "added": 160,
+   "updated": 6,
+   "seconds": 13.0,
    "skipped": false,
    "error": null,
    "notes": [],
-   "bytes_read": 335031,
-   "bytes_wire": 104183,
+   "bytes_read": 330819,
+   "bytes_wire": 103361,
    "requests": 14
   },
   {
@@ -149,28 +149,28 @@
    "ok": true,
    "added": 14,
    "updated": 4,
-   "seconds": 16.2,
+   "seconds": 17.2,
    "skipped": false,
    "error": null,
    "notes": [],
-   "bytes_read": 46834,
-   "bytes_wire": 17411,
+   "bytes_read": 47999,
+   "bytes_wire": 17643,
    "requests": 14
   },
   {
    "source": "social",
    "ok": true,
-   "added": 19,
+   "added": 15,
    "updated": 0,
-   "seconds": 1.5,
+   "seconds": 2.4,
    "skipped": false,
    "error": null,
    "notes": [
     "bluesky/stock market: https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?sort=latest&limit=100&q=stock%20market -> HTTP 403",
     "bluesky/tokenization: https://public.api.bsky.app/xrpc/app.bsky.feed.searchPosts?sort=latest&limit=100&q=tokenization -> HTTP 403"
    ],
-   "bytes_read": 26883,
-   "bytes_wire": 26883,
+   "bytes_read": 38602,
+   "bytes_wire": 38602,
    "requests": 4
   },
   {
@@ -178,25 +178,25 @@
    "ok": true,
    "added": 4,
    "updated": 0,
-   "seconds": 10.6,
+   "seconds": 10.1,
    "skipped": false,
    "error": null,
    "notes": [],
-   "bytes_read": 4414368,
-   "bytes_wire": 1521446,
+   "bytes_read": 4410672,
+   "bytes_wire": 1530518,
    "requests": 4
   },
   {
    "source": "air",
    "ok": true,
-   "added": 109,
+   "added": 102,
    "updated": 1,
-   "seconds": 1.4,
+   "seconds": 1.8,
    "skipped": false,
    "error": null,
    "notes": [],
-   "bytes_read": 1419532,
-   "bytes_wire": 1382934,
+   "bytes_read": 1302040,
+   "bytes_wire": 1281998,
    "requests": 2
   },
   {
@@ -215,16 +215,16 @@
   {
    "source": "gdelt_events",
    "ok": true,
-   "added": 215,
+   "added": 223,
    "updated": 0,
-   "seconds": 0.9,
+   "seconds": 1.0,
    "skipped": false,
    "error": null,
    "notes": [
-    "1 files, 103,613 events this run \u00b7 5111/5135 files done \u00b7 0 left \u00b7 24 missing at source"
+    "1 files, 100,537 events this run \u00b7 5112/5136 files done \u00b7 0 left \u00b7 24 missing at source"
    ],
-   "bytes_read": 5957990,
-   "bytes_wire": 5957990,
+   "bytes_read": 5948757,
+   "bytes_wire": 5948757,
    "requests": 1
   },
   {
@@ -236,7 +236,7 @@
    "skipped": false,
    "error": null,
    "notes": [
-    "0 days complete, 0 partial, 0 records read this run \u00b7 1441 days banked \u00b7 0 left in window"
+    "0 days complete, 0 partial, 0 records read this run \u00b7 2182 days banked \u00b7 0 left in window"
    ],
    "bytes_read": 0,
    "bytes_wire": 0,
@@ -251,7 +251,7 @@
    "skipped": false,
    "error": null,
    "notes": [
-    "0 days complete, 0 partial, 0 records read this run \u00b7 31 days banked \u00b7 0 left in window"
+    "0 days complete, 0 partial, 0 records read this run \u00b7 32 days banked \u00b7 0 left in window"
    ],
    "bytes_read": 0,
    "bytes_wire": 0,
