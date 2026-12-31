@@ -3,3 +3,4 @@ date,run,mb_read,mb_wire,requests,rows_added,sources_ok,sources_failed
 2026-12-29,nightly,2496.18,2476.18,13012,5807,16,0
 2026-12-30,backfill,3760.45,3760.45,62460,90368,2,0
 2026-12-30,nightly,31.21,11.28,120,806,15,1
+2026-12-31,backfill,12474.01,12474.01,156070,230485,2,0
