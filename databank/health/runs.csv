@@ -822,3 +822,5 @@ date,run,source,ok,added,updated,seconds,error,bytes_read,bytes_wire,requests
 2026-12-31,nightly,treasury_debt,1,1,0,1.4,,39256,4446,2
 2026-12-31,nightly,treasury_yields,1,2,0,1.5,,29285,7325,2
 2026-12-31,nightly,worldbank,1,0,0,0,,0,0,0
+2027-01-01,backfill,gdelt_gkg,1,1103,0,54.3,,1009128318,1009128318,192
+2027-01-01,backfill,gdelt_v2,1,126938,0,14443.2,,9459280347,9459280347,85526
