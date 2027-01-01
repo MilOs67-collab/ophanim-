@@ -1,10 +1,10 @@
 {
  "name": "OPHANIM DATA BANK",
- "generated": "2027-01-01T12:19:47Z",
+ "generated": "2027-01-01T14:59:48Z",
  "tables": [
   {
    "path": "tables/companies/sec_filings.csv",
-   "rows": 119394,
+   "rows": 119636,
    "columns": [
     "filing_date",
     "accession",
@@ -18,7 +18,7 @@
    "span_col": "filing_date",
    "first": "2013-07-02",
    "last": "2026-12-31",
-   "bytes": 10877704
+   "bytes": 10899944
   },
   {
    "path": "tables/companies/sec_financials/aig.csv",
@@ -610,7 +610,7 @@
   },
   {
    "path": "tables/crypto/btc_blocks.csv",
-   "rows": 6896,
+   "rows": 7051,
    "columns": [
     "height",
     "date",
@@ -624,12 +624,12 @@
    ],
    "span_col": "date",
    "first": "2026-11-10T23:44:49Z",
-   "last": "2026-12-31T14:21:16Z",
-   "bytes": 546040
+   "last": "2027-01-01T14:54:42Z",
+   "bytes": 558409
   },
   {
    "path": "tables/crypto/btc_daily.csv",
-   "rows": 47,
+   "rows": 48,
    "columns": [
     "date",
     "tip_height",
@@ -643,8 +643,8 @@
    ],
    "span_col": "date",
    "first": "2026-11-12",
-   "last": "2026-12-31",
-   "bytes": 2429
+   "last": "2027-01-01",
+   "bytes": 2479
   },
   {
    "path": "tables/crypto/btc_difficulty.csv",
@@ -674,7 +674,7 @@
   },
   {
    "path": "tables/crypto/coinbase/ADA-USD.csv",
-   "rows": 2114,
+   "rows": 2115,
    "columns": [
     "date",
     "open",
@@ -685,12 +685,12 @@
    ],
    "span_col": "date",
    "first": "2021-03-18",
-   "last": "2026-12-30",
-   "bytes": 113203
+   "last": "2026-12-31",
+   "bytes": 113263
   },
   {
    "path": "tables/crypto/coinbase/AVAX-USD.csv",
-   "rows": 1918,
+   "rows": 1919,
    "columns": [
     "date",
     "open",
@@ -701,12 +701,12 @@
    ],
    "span_col": "date",
    "first": "2021-09-30",
-   "last": "2026-12-30",
-   "bytes": 91991
+   "last": "2026-12-31",
+   "bytes": 92041
   },
   {
    "path": "tables/crypto/coinbase/BCH-USD.csv",
-   "rows": 3294,
+   "rows": 3295,
    "columns": [
     "date",
     "open",
@@ -717,12 +717,12 @@
    ],
    "span_col": "date",
    "first": "2017-12-20",
-   "last": "2026-12-30",
-   "bytes": 173900
+   "last": "2026-12-31",
+   "bytes": 173953
   },
   {
    "path": "tables/crypto/coinbase/BTC-USD.csv",
-   "rows": 4182,
+   "rows": 4183,
    "columns": [
     "date",
     "open",
@@ -733,12 +733,12 @@
    ],
    "span_col": "date",
    "first": "2015-07-20",
-   "last": "2026-12-30",
-   "bytes": 238883
+   "last": "2026-12-31",
+   "bytes": 238941
   },
   {
    "path": "tables/crypto/coinbase/DOGE-USD.csv",
-   "rows": 2037,
+   "rows": 2038,
    "columns": [
     "date",
     "open",
@@ -749,12 +749,12 @@
    ],
    "span_col": "date",
    "first": "2021-06-03",
-   "last": "2026-12-30",
-   "bytes": 108927
+   "last": "2026-12-31",
+   "bytes": 108981
   },
   {
    "path": "tables/crypto/coinbase/DOT-USD.csv",
-   "rows": 2024,
+   "rows": 2025,
    "columns": [
     "date",
     "open",
@@ -765,12 +765,12 @@
    ],
    "span_col": "date",
    "first": "2021-06-16",
-   "last": "2026-12-30",
-   "bytes": 99608
+   "last": "2026-12-31",
+   "bytes": 99663
   },
   {
    "path": "tables/crypto/coinbase/ETH-USD.csv",
-   "rows": 3877,
+   "rows": 3878,
    "columns": [
     "date",
     "open",
@@ -781,12 +781,12 @@
    ],
    "span_col": "date",
    "first": "2016-05-18",
-   "last": "2026-12-30",
-   "bytes": 212951
+   "last": "2026-12-31",
+   "bytes": 213006
   },
   {
    "path": "tables/crypto/coinbase/LINK-USD.csv",
-   "rows": 2744,
+   "rows": 2745,
    "columns": [
     "date",
     "open",
@@ -797,12 +797,12 @@
    ],
    "span_col": "date",
    "first": "2019-06-27",
-   "last": "2026-12-30",
-   "bytes": 134457
+   "last": "2026-12-31",
+   "bytes": 134502
   },
   {
    "path": "tables/crypto/coinbase/LTC-USD.csv",
-   "rows": 3787,
+   "rows": 3788,
    "columns": [
     "date",
     "open",
@@ -813,12 +813,12 @@
    ],
    "span_col": "date",
    "first": "2016-08-17",
-   "last": "2026-12-30",
-   "bytes": 192133
+   "last": "2026-12-31",
+   "bytes": 192188
   },
   {
    "path": "tables/crypto/coinbase/SOL-USD.csv",
-   "rows": 2023,
+   "rows": 2024,
    "columns": [
     "date",
     "open",
@@ -829,12 +829,12 @@
    ],
    "span_col": "date",
    "first": "2021-06-17",
-   "last": "2026-12-30",
-   "bytes": 102262
+   "last": "2026-12-31",
+   "bytes": 102311
   },
   {
    "path": "tables/crypto/coinbase/UNI-USD.csv",
-   "rows": 2296,
+   "rows": 2297,
    "columns": [
     "date",
     "open",
@@ -845,12 +845,12 @@
    ],
    "span_col": "date",
    "first": "2020-09-17",
-   "last": "2026-12-30",
-   "bytes": 115677
+   "last": "2026-12-31",
+   "bytes": 115731
   },
   {
    "path": "tables/crypto/coinbase/XRP-USD.csv",
-   "rows": 1267,
+   "rows": 1268,
    "columns": [
     "date",
     "open",
@@ -861,12 +861,12 @@
    ],
    "span_col": "date",
    "first": "2023-07-13",
-   "last": "2026-12-30",
-   "bytes": 69039
+   "last": "2026-12-31",
+   "bytes": 69095
   },
   {
    "path": "tables/crypto/coingecko_top100_daily.csv",
-   "rows": 4701,
+   "rows": 4801,
    "columns": [
     "date",
     "id",
@@ -881,12 +881,12 @@
    ],
    "span_col": "date",
    "first": "2026-11-12",
-   "last": "2026-12-31",
-   "bytes": 422191
+   "last": "2027-01-01",
+   "bytes": 431164
   },
   {
    "path": "tables/crypto/global_daily.csv",
-   "rows": 47,
+   "rows": 48,
    "columns": [
     "date",
     "total_mcap_usd",
@@ -897,12 +897,12 @@
    ],
    "span_col": "date",
    "first": "2026-11-12",
-   "last": "2026-12-31",
-   "bytes": 4311
+   "last": "2027-01-01",
+   "bytes": 4402
   },
   {
    "path": "tables/fx/ecb_per_usd.csv",
-   "rows": 7168,
+   "rows": 7169,
    "columns": [
     "date",
     "AUD",
@@ -952,12 +952,12 @@
    ],
    "span_col": "date",
    "first": "1999-01-04",
-   "last": "2026-12-30",
-   "bytes": 1978165
+   "last": "2026-12-31",
+   "bytes": 1978388
   },
   {
    "path": "tables/geo/air_by_country_daily.csv",
-   "rows": 5015,
+   "rows": 5121,
    "columns": [
     "date",
     "country",
@@ -965,12 +965,12 @@
    ],
    "span_col": "date",
    "first": "2026-11-12",
-   "last": "2026-12-31",
-   "bytes": 119386
+   "last": "2027-01-01",
+   "bytes": 121878
   },
   {
    "path": "tables/geo/air_daily.csv",
-   "rows": 47,
+   "rows": 48,
    "columns": [
     "date",
     "aircraft",
@@ -979,8 +979,8 @@
    ],
    "span_col": "date",
    "first": "2026-11-12",
-   "last": "2026-12-31",
-   "bytes": 1243
+   "last": "2027-01-01",
+   "bytes": 1267
   },
   {
    "path": "tables/geo/chokepoints_daily.csv",
@@ -1011,7 +1011,7 @@
   },
   {
    "path": "tables/geo/space_daily.csv",
-   "rows": 177,
+   "rows": 181,
    "columns": [
     "date",
     "group",
@@ -1019,20 +1019,20 @@
    ],
    "span_col": "date",
    "first": "2026-11-12",
-   "last": "2026-12-31",
-   "bytes": 4215
+   "last": "2027-01-01",
+   "bytes": 4310
   },
   {
    "path": "tables/macro/fred/BAA10Y.csv",
-   "rows": 10247,
+   "rows": 10248,
    "columns": [
     "date",
     "value"
    ],
    "span_col": "date",
    "first": "1986-01-02",
-   "last": "2026-12-29",
-   "bytes": 162823
+   "last": "2026-12-30",
+   "bytes": 162839
   },
   {
    "path": "tables/macro/fred/CPIAUCSL.csv",
@@ -1084,63 +1084,63 @@
   },
   {
    "path": "tables/macro/fred/DFF.csv",
-   "rows": 26480,
+   "rows": 26481,
    "columns": [
     "date",
     "value"
    ],
    "span_col": "date",
    "first": "1954-07-01",
-   "last": "2026-12-29",
-   "bytes": 415474
+   "last": "2026-12-30",
+   "bytes": 415490
   },
   {
    "path": "tables/macro/fred/DGS10.csv",
-   "rows": 16232,
+   "rows": 16233,
    "columns": [
     "date",
     "value"
    ],
    "span_col": "date",
    "first": "1962-01-02",
-   "last": "2026-12-29",
-   "bytes": 259127
+   "last": "2026-12-30",
+   "bytes": 259143
   },
   {
    "path": "tables/macro/fred/DGS2.csv",
-   "rows": 12640,
+   "rows": 12641,
    "columns": [
     "date",
     "value"
    ],
    "span_col": "date",
    "first": "1976-06-01",
-   "last": "2026-12-29",
-   "bytes": 201933
+   "last": "2026-12-30",
+   "bytes": 201949
   },
   {
    "path": "tables/macro/fred/DGS30.csv",
-   "rows": 12462,
+   "rows": 12463,
    "columns": [
     "date",
     "value"
    ],
    "span_col": "date",
    "first": "1977-02-15",
-   "last": "2026-12-29",
-   "bytes": 199393
+   "last": "2026-12-30",
+   "bytes": 199409
   },
   {
    "path": "tables/macro/fred/DGS3MO.csv",
-   "rows": 11330,
+   "rows": 11331,
    "columns": [
     "date",
     "value"
    ],
    "span_col": "date",
    "first": "1981-09-01",
-   "last": "2026-12-29",
-   "bytes": 180454
+   "last": "2026-12-30",
+   "bytes": 180470
   },
   {
    "path": "tables/macro/fred/DHHNGSP.csv",
@@ -1228,27 +1228,27 @@
   },
   {
    "path": "tables/macro/fred/MORTGAGE30US.csv",
-   "rows": 2909,
+   "rows": 2910,
    "columns": [
     "date",
     "value"
    ],
    "span_col": "date",
    "first": "1971-04-02",
-   "last": "2026-12-24",
-   "bytes": 46729
+   "last": "2026-12-31",
+   "bytes": 46745
   },
   {
    "path": "tables/macro/fred/NASDAQCOM.csv",
-   "rows": 14094,
+   "rows": 14095,
    "columns": [
     "date",
     "value"
    ],
    "span_col": "date",
    "first": "1971-02-05",
-   "last": "2026-12-30",
-   "bytes": 260626
+   "last": "2026-12-31",
+   "bytes": 260646
   },
   {
    "path": "tables/macro/fred/NFCI.csv",
@@ -1288,15 +1288,15 @@
   },
   {
    "path": "tables/macro/fred/RRPONTSYD.csv",
-   "rows": 3398,
+   "rows": 3399,
    "columns": [
     "date",
     "value"
    ],
    "span_col": "date",
    "first": "2003-02-07",
-   "last": "2026-12-30",
-   "bytes": 61271
+   "last": "2026-12-31",
+   "bytes": 61289
   },
   {
    "path": "tables/macro/fred/RSAFS.csv",
@@ -1336,39 +1336,39 @@
   },
   {
    "path": "tables/macro/fred/T10Y2Y.csv",
-   "rows": 12641,
+   "rows": 12642,
    "columns": [
     "date",
     "value"
    ],
    "span_col": "date",
    "first": "1976-06-01",
-   "last": "2026-12-30",
-   "bytes": 202901
+   "last": "2026-12-31",
+   "bytes": 202917
   },
   {
    "path": "tables/macro/fred/T10Y3M.csv",
-   "rows": 11250,
+   "rows": 11251,
    "columns": [
     "date",
     "value"
    ],
    "span_col": "date",
    "first": "1982-01-04",
-   "last": "2026-12-30",
-   "bytes": 179940
+   "last": "2026-12-31",
+   "bytes": 179956
   },
   {
    "path": "tables/macro/fred/T5YIE.csv",
-   "rows": 6002,
+   "rows": 6003,
    "columns": [
     "date",
     "value"
    ],
    "span_col": "date",
    "first": "2003-01-02",
-   "last": "2026-12-30",
-   "bytes": 95426
+   "last": "2026-12-31",
+   "bytes": 95442
   },
   {
    "path": "tables/macro/fred/UMCSENT.csv",
@@ -1408,27 +1408,27 @@
   },
   {
    "path": "tables/macro/fred/VIXCLS.csv",
-   "rows": 9348,
+   "rows": 9349,
    "columns": [
     "date",
     "value"
    ],
    "span_col": "date",
    "first": "1990-01-02",
-   "last": "2026-12-29",
-   "bytes": 157751
+   "last": "2026-12-30",
+   "bytes": 157768
   },
   {
    "path": "tables/macro/fred/WALCL.csv",
-   "rows": 1254,
+   "rows": 1255,
    "columns": [
     "date",
     "value"
    ],
    "span_col": "date",
    "first": "2002-12-18",
-   "last": "2026-12-23",
-   "bytes": 23536
+   "last": "2026-12-30",
+   "bytes": 23555
   },
   {
    "path": "tables/macro/worldbank/BN.CAB.XOKA.GD.ZS.csv",
@@ -1642,7 +1642,7 @@
   },
   {
    "path": "tables/markets/daily/COPPER_FUT.csv",
-   "rows": 6612,
+   "rows": 6613,
    "columns": [
     "date",
     "open",
@@ -1655,8 +1655,8 @@
    ],
    "span_col": "date",
    "first": "2000-08-29",
-   "last": "2026-12-30",
-   "bytes": 746812
+   "last": "2026-12-31",
+   "bytes": 746926
   },
   {
    "path": "tables/markets/daily/DAX.csv",
@@ -1678,7 +1678,7 @@
   },
   {
    "path": "tables/markets/daily/DJI.csv",
-   "rows": 8811,
+   "rows": 8812,
    "columns": [
     "date",
     "open",
@@ -1691,12 +1691,12 @@
    ],
    "span_col": "date",
    "first": "1992-01-02",
-   "last": "2026-12-30",
-   "bytes": 908109
+   "last": "2026-12-31",
+   "bytes": 908203
   },
   {
    "path": "tables/markets/daily/DXY.csv",
-   "rows": 14217,
+   "rows": 14218,
    "columns": [
     "date",
     "open",
@@ -1709,12 +1709,12 @@
    ],
    "span_col": "date",
    "first": "1971-01-04",
-   "last": "2026-12-30",
-   "bytes": 1525954
+   "last": "2026-12-31",
+   "bytes": 1526068
   },
   {
    "path": "tables/markets/daily/EUROSTOXX50.csv",
-   "rows": 4953,
+   "rows": 4954,
    "columns": [
     "date",
     "open",
@@ -1727,12 +1727,12 @@
    ],
    "span_col": "date",
    "first": "2007-03-30",
-   "last": "2026-12-30",
-   "bytes": 526035
+   "last": "2026-12-31",
+   "bytes": 526094
   },
   {
    "path": "tables/markets/daily/FTSE.csv",
-   "rows": 10861,
+   "rows": 10862,
    "columns": [
     "date",
     "open",
@@ -1745,12 +1745,12 @@
    ],
    "span_col": "date",
    "first": "1984-01-03",
-   "last": "2026-12-30",
-   "bytes": 1065302
+   "last": "2026-12-31",
+   "bytes": 1065403
   },
   {
    "path": "tables/markets/daily/GOLD.csv",
-   "rows": 6608,
+   "rows": 6609,
    "columns": [
     "date",
     "open",
@@ -1763,12 +1763,12 @@
    ],
    "span_col": "date",
    "first": "2000-08-29",
-   "last": "2026-12-30",
-   "bytes": 635377
+   "last": "2026-12-31",
+   "bytes": 635476
   },
   {
    "path": "tables/markets/daily/HANGSENG.csv",
-   "rows": 9872,
+   "rows": 9873,
    "columns": [
     "date",
     "open",
@@ -1781,12 +1781,12 @@
    ],
    "span_col": "date",
    "first": "1986-12-31",
-   "last": "2026-12-30",
-   "bytes": 959100
+   "last": "2026-12-31",
+   "bytes": 959205
   },
   {
    "path": "tables/markets/daily/NASDAQ.csv",
-   "rows": 14093,
+   "rows": 14094,
    "columns": [
     "date",
     "open",
@@ -1799,8 +1799,8 @@
    ],
    "span_col": "date",
    "first": "1971-02-05",
-   "last": "2026-12-30",
-   "bytes": 1546446
+   "last": "2026-12-31",
+   "bytes": 1546551
   },
   {
    "path": "tables/markets/daily/NIKKEI.csv",
@@ -1822,7 +1822,7 @@
   },
   {
    "path": "tables/markets/daily/RUSSELL2000.csv",
-   "rows": 9901,
+   "rows": 9902,
    "columns": [
     "date",
     "open",
@@ -1835,12 +1835,12 @@
    ],
    "span_col": "date",
    "first": "1987-09-10",
-   "last": "2026-12-30",
-   "bytes": 1143494
+   "last": "2026-12-31",
+   "bytes": 1143606
   },
   {
    "path": "tables/markets/daily/SILVER.csv",
-   "rows": 6609,
+   "rows": 6610,
    "columns": [
     "date",
     "open",
@@ -1853,12 +1853,12 @@
    ],
    "span_col": "date",
    "first": "2000-08-29",
-   "last": "2026-12-30",
-   "bytes": 731103
+   "last": "2026-12-31",
+   "bytes": 731215
   },
   {
    "path": "tables/markets/daily/SPX.csv",
-   "rows": 24867,
+   "rows": 24868,
    "columns": [
     "date",
     "open",
@@ -1871,12 +1871,12 @@
    ],
    "span_col": "date",
    "first": "1927-12-30",
-   "last": "2026-12-30",
-   "bytes": 2812121
+   "last": "2026-12-31",
+   "bytes": 2812231
   },
   {
    "path": "tables/markets/daily/WTI_FUT.csv",
-   "rows": 6616,
+   "rows": 6617,
    "columns": [
     "date",
     "open",
@@ -1889,8 +1889,8 @@
    ],
    "span_col": "date",
    "first": "2000-08-22",
-   "last": "2026-12-30",
-   "bytes": 733185
+   "last": "2026-12-31",
+   "bytes": 733299
   },
   {
    "path": "tables/news/gdelt2/events/by_country/2018-10.csv",
@@ -21221,7 +21221,7 @@
   },
   {
    "path": "tables/news/gdelt_events/by_country/2026-12.csv",
-   "rows": 6472,
+   "rows": 6691,
    "columns": [
     "date",
     "country",
@@ -21240,12 +21240,12 @@
    ],
    "span_col": "date",
    "first": "2026-12-01",
-   "last": "2026-12-30",
-   "bytes": 382701
+   "last": "2026-12-31",
+   "bytes": 395613
   },
   {
    "path": "tables/news/gdelt_events/world_daily.csv",
-   "rows": 17507,
+   "rows": 17508,
    "columns": [
     "date",
     "country",
@@ -21264,12 +21264,12 @@
    ],
    "span_col": "date",
    "first": "1979-01-01",
-   "last": "2026-12-30",
-   "bytes": 1460869
+   "last": "2026-12-31",
+   "bytes": 1460959
   },
   {
    "path": "tables/news/news_daily_counts.csv",
-   "rows": 188,
+   "rows": 192,
    "columns": [
     "date",
     "source",
@@ -21278,8 +21278,8 @@
    ],
    "span_col": "date",
    "first": "2026-11-12",
-   "last": "2026-12-31",
-   "bytes": 6903
+   "last": "2027-01-01",
+   "bytes": 7049
   },
   {
    "path": "tables/rates/treasury/avg_interest_rates.csv",
@@ -21297,7 +21297,7 @@
   },
   {
    "path": "tables/rates/treasury/debt_to_penny.csv",
-   "rows": 8464,
+   "rows": 8465,
    "columns": [
     "date",
     "debt_public",
@@ -21306,12 +21306,12 @@
    ],
    "span_col": "date",
    "first": "1993-04-01",
-   "last": "2026-12-29",
-   "bytes": 436191
+   "last": "2026-12-30",
+   "bytes": 436254
   },
   {
    "path": "tables/rates/treasury/yield_curve_nominal.csv",
-   "rows": 9255,
+   "rows": 9256,
    "columns": [
     "date",
     "3mo",
@@ -21331,12 +21331,12 @@
    ],
    "span_col": "date",
    "first": "1990-01-02",
-   "last": "2026-12-30",
-   "bytes": 621504
+   "last": "2026-12-31",
+   "bytes": 621582
   },
   {
    "path": "tables/rates/treasury/yield_curve_real.csv",
-   "rows": 6002,
+   "rows": 6003,
    "columns": [
     "date",
     "5yr",
@@ -21347,12 +21347,12 @@
    ],
    "span_col": "date",
    "first": "2003-01-02",
-   "last": "2026-12-30",
-   "bytes": 209049
+   "last": "2026-12-31",
+   "bytes": 209083
   }
  ],
  "table_count": 1006,
- "total_rows": 5373008,
- "total_bytes": 290840846,
- "news_days": 47
+ "total_rows": 5373884,
+ "total_bytes": 290902843,
+ "news_days": 48
 }

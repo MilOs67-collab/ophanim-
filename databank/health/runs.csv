@@ -824,3 +824,22 @@ date,run,source,ok,added,updated,seconds,error,bytes_read,bytes_wire,requests
 2026-12-31,nightly,worldbank,1,0,0,0,,0,0,0
 2027-01-01,backfill,gdelt_gkg,1,0,0,0,,0,0,0
 2027-01-01,backfill,gdelt_v2,1,107060,0,14478.8,,8760143234,8760143234,72166
+2027-01-01,nightly,air,1,107,1,2.8,,1205202,1189361,2
+2027-01-01,nightly,bitcoin_chain,1,156,9,13.7,,332675,103271,14
+2027-01-01,nightly,crypto_coinbase,1,12,0,3.3,,6690,3267,12
+2027-01-01,nightly,crypto_coingecko,1,101,0,0.1,,93312,21526,2
+2027-01-01,nightly,fred,1,14,0,19.9,,34144,34144,34
+2027-01-01,nightly,fx_ecb,1,1,0,0.5,,3616,1156,1
+2027-01-01,nightly,gdelt,1,0,0,0,,0,0,0
+2027-01-01,nightly,gdelt_events,1,220,0,1,,5040821,5040821,1
+2027-01-01,nightly,gdelt_gkg,1,0,0,0,,0,0,0
+2027-01-01,nightly,gdelt_v2,1,0,0,0,,0,0,0
+2027-01-01,nightly,markets,1,12,4,16.1,,47233,17421,14
+2027-01-01,nightly,sec_filings,1,242,18,7.5,,18699128,2187557,28
+2027-01-01,nightly,sec_financials,1,0,0,0,,0,0,0
+2027-01-01,nightly,ships,0,0,0,0,gaierror: [Errno -5] No address associated with hostname,0,0,0
+2027-01-01,nightly,social,1,11,0,1.3,,11328,11328,4
+2027-01-01,nightly,space,1,4,0,10.3,,4407648,1537260,4
+2027-01-01,nightly,treasury_debt,1,1,0,1.2,,39256,4443,2
+2027-01-01,nightly,treasury_yields,1,2,0,1.4,,29402,7359,2
+2027-01-01,nightly,worldbank,1,0,0,0,,0,0,0
