@@ -823,7 +823,7 @@ date,run,source,ok,added,updated,seconds,error,bytes_read,bytes_wire,requests
 2026-12-31,nightly,treasury_yields,1,2,0,1.5,,29285,7325,2
 2026-12-31,nightly,worldbank,1,0,0,0,,0,0,0
 2027-01-01,backfill,gdelt_gkg,1,0,0,0,,0,0,0
-2027-01-01,backfill,gdelt_v2,1,107060,0,14478.8,,8760143234,8760143234,72166
+2027-01-01,backfill,gdelt_v2,1,124298,0,14417.9,,11249775264,11249775264,80674
 2027-01-01,nightly,air,1,107,1,2.8,,1205202,1189361,2
 2027-01-01,nightly,bitcoin_chain,1,156,9,13.7,,332675,103271,14
 2027-01-01,nightly,crypto_coinbase,1,12,0,3.3,,6690,3267,12
