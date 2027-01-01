@@ -1,6 +1,6 @@
 {
  "name": "OPHANIM DATA BANK",
- "generated": "2027-01-01T04:58:48Z",
+ "generated": "2027-01-01T12:19:47Z",
  "tables": [
   {
    "path": "tables/companies/sec_filings.csv",
@@ -1893,8 +1893,8 @@
    "bytes": 733185
   },
   {
-   "path": "tables/news/gdelt2/events/by_country/2019-04.csv",
-   "rows": 1400,
+   "path": "tables/news/gdelt2/events/by_country/2018-10.csv",
+   "rows": 3060,
    "columns": [
     "date",
     "country",
@@ -1912,9 +1912,153 @@
     "conflict_share"
    ],
    "span_col": "date",
-   "first": "2019-04-25",
+   "first": "2018-10-19",
+   "last": "2018-10-31",
+   "bytes": 193090
+  },
+  {
+   "path": "tables/news/gdelt2/events/by_country/2018-11.csv",
+   "rows": 7050,
+   "columns": [
+    "date",
+    "country",
+    "events",
+    "mentions",
+    "articles",
+    "tone",
+    "goldstein",
+    "quad1",
+    "quad2",
+    "quad3",
+    "quad4",
+    "protests",
+    "violence",
+    "conflict_share"
+   ],
+   "span_col": "date",
+   "first": "2018-11-01",
+   "last": "2018-11-30",
+   "bytes": 444884
+  },
+  {
+   "path": "tables/news/gdelt2/events/by_country/2018-12.csv",
+   "rows": 7213,
+   "columns": [
+    "date",
+    "country",
+    "events",
+    "mentions",
+    "articles",
+    "tone",
+    "goldstein",
+    "quad1",
+    "quad2",
+    "quad3",
+    "quad4",
+    "protests",
+    "violence",
+    "conflict_share"
+   ],
+   "span_col": "date",
+   "first": "2018-12-01",
+   "last": "2018-12-31",
+   "bytes": 451151
+  },
+  {
+   "path": "tables/news/gdelt2/events/by_country/2019-01.csv",
+   "rows": 7165,
+   "columns": [
+    "date",
+    "country",
+    "events",
+    "mentions",
+    "articles",
+    "tone",
+    "goldstein",
+    "quad1",
+    "quad2",
+    "quad3",
+    "quad4",
+    "protests",
+    "violence",
+    "conflict_share"
+   ],
+   "span_col": "date",
+   "first": "2019-01-01",
+   "last": "2019-01-31",
+   "bytes": 449399
+  },
+  {
+   "path": "tables/news/gdelt2/events/by_country/2019-02.csv",
+   "rows": 6589,
+   "columns": [
+    "date",
+    "country",
+    "events",
+    "mentions",
+    "articles",
+    "tone",
+    "goldstein",
+    "quad1",
+    "quad2",
+    "quad3",
+    "quad4",
+    "protests",
+    "violence",
+    "conflict_share"
+   ],
+   "span_col": "date",
+   "first": "2019-02-01",
+   "last": "2019-02-28",
+   "bytes": 413836
+  },
+  {
+   "path": "tables/news/gdelt2/events/by_country/2019-03.csv",
+   "rows": 7264,
+   "columns": [
+    "date",
+    "country",
+    "events",
+    "mentions",
+    "articles",
+    "tone",
+    "goldstein",
+    "quad1",
+    "quad2",
+    "quad3",
+    "quad4",
+    "protests",
+    "violence",
+    "conflict_share"
+   ],
+   "span_col": "date",
+   "first": "2019-03-01",
+   "last": "2019-03-31",
+   "bytes": 457049
+  },
+  {
+   "path": "tables/news/gdelt2/events/by_country/2019-04.csv",
+   "rows": 7001,
+   "columns": [
+    "date",
+    "country",
+    "events",
+    "mentions",
+    "articles",
+    "tone",
+    "goldstein",
+    "quad1",
+    "quad2",
+    "quad3",
+    "quad4",
+    "protests",
+    "violence",
+    "conflict_share"
+   ],
+   "span_col": "date",
+   "first": "2019-04-01",
    "last": "2019-04-30",
-   "bytes": 87778
+   "bytes": 439144
   },
   {
    "path": "tables/news/gdelt2/events/by_country/2019-05.csv",
@@ -4126,7 +4270,7 @@
   },
   {
    "path": "tables/news/gdelt2/events/world_daily.csv",
-   "rows": 2753,
+   "rows": 2941,
    "columns": [
     "date",
     "country",
@@ -4146,9 +4290,9 @@
     "slots_translated"
    ],
    "span_col": "date",
-   "first": "2019-04-25",
+   "first": "2018-10-19",
    "last": "2026-12-31",
-   "bytes": 276137
+   "bytes": 295141
   },
   {
    "path": "tables/news/gdelt2/gkg/by_country/2026-11.csv",
@@ -4270,8 +4414,8 @@
    "bytes": 2109
   },
   {
-   "path": "tables/news/gdelt2/mentions/by_country/2019-04.csv",
-   "rows": 1400,
+   "path": "tables/news/gdelt2/mentions/by_country/2018-10.csv",
+   "rows": 3060,
    "columns": [
     "date",
     "country",
@@ -4281,9 +4425,105 @@
     "tone"
    ],
    "span_col": "date",
-   "first": "2019-04-25",
+   "first": "2018-10-19",
+   "last": "2018-10-31",
+   "bytes": 104124
+  },
+  {
+   "path": "tables/news/gdelt2/mentions/by_country/2018-11.csv",
+   "rows": 7050,
+   "columns": [
+    "date",
+    "country",
+    "mentions",
+    "events_mentioned",
+    "amplification",
+    "tone"
+   ],
+   "span_col": "date",
+   "first": "2018-11-01",
+   "last": "2018-11-30",
+   "bytes": 239826
+  },
+  {
+   "path": "tables/news/gdelt2/mentions/by_country/2018-12.csv",
+   "rows": 7213,
+   "columns": [
+    "date",
+    "country",
+    "mentions",
+    "events_mentioned",
+    "amplification",
+    "tone"
+   ],
+   "span_col": "date",
+   "first": "2018-12-01",
+   "last": "2018-12-31",
+   "bytes": 243319
+  },
+  {
+   "path": "tables/news/gdelt2/mentions/by_country/2019-01.csv",
+   "rows": 7165,
+   "columns": [
+    "date",
+    "country",
+    "mentions",
+    "events_mentioned",
+    "amplification",
+    "tone"
+   ],
+   "span_col": "date",
+   "first": "2019-01-01",
+   "last": "2019-01-31",
+   "bytes": 242257
+  },
+  {
+   "path": "tables/news/gdelt2/mentions/by_country/2019-02.csv",
+   "rows": 6589,
+   "columns": [
+    "date",
+    "country",
+    "mentions",
+    "events_mentioned",
+    "amplification",
+    "tone"
+   ],
+   "span_col": "date",
+   "first": "2019-02-01",
+   "last": "2019-02-28",
+   "bytes": 222938
+  },
+  {
+   "path": "tables/news/gdelt2/mentions/by_country/2019-03.csv",
+   "rows": 7264,
+   "columns": [
+    "date",
+    "country",
+    "mentions",
+    "events_mentioned",
+    "amplification",
+    "tone"
+   ],
+   "span_col": "date",
+   "first": "2019-03-01",
+   "last": "2019-03-31",
+   "bytes": 246031
+  },
+  {
+   "path": "tables/news/gdelt2/mentions/by_country/2019-04.csv",
+   "rows": 7001,
+   "columns": [
+    "date",
+    "country",
+    "mentions",
+    "events_mentioned",
+    "amplification",
+    "tone"
+   ],
+   "span_col": "date",
+   "first": "2019-04-01",
    "last": "2019-04-30",
-   "bytes": 47331
+   "bytes": 236802
   },
   {
    "path": "tables/news/gdelt2/mentions/by_country/2019-05.csv",
@@ -5758,8 +5998,8 @@
    "bytes": 233302
   },
   {
-   "path": "tables/news/gdelt2/mentions/top_sources/2019-04.csv",
-   "rows": 600,
+   "path": "tables/news/gdelt2/mentions/top_sources/2018-10.csv",
+   "rows": 1300,
    "columns": [
     "date",
     "source",
@@ -5767,9 +6007,93 @@
     "tone"
    ],
    "span_col": "date",
-   "first": "2019-04-25",
+   "first": "2018-10-19",
+   "last": "2018-10-31",
+   "bytes": 47843
+  },
+  {
+   "path": "tables/news/gdelt2/mentions/top_sources/2018-11.csv",
+   "rows": 3000,
+   "columns": [
+    "date",
+    "source",
+    "mentions",
+    "tone"
+   ],
+   "span_col": "date",
+   "first": "2018-11-01",
+   "last": "2018-11-30",
+   "bytes": 110169
+  },
+  {
+   "path": "tables/news/gdelt2/mentions/top_sources/2018-12.csv",
+   "rows": 3100,
+   "columns": [
+    "date",
+    "source",
+    "mentions",
+    "tone"
+   ],
+   "span_col": "date",
+   "first": "2018-12-01",
+   "last": "2018-12-31",
+   "bytes": 111574
+  },
+  {
+   "path": "tables/news/gdelt2/mentions/top_sources/2019-01.csv",
+   "rows": 3100,
+   "columns": [
+    "date",
+    "source",
+    "mentions",
+    "tone"
+   ],
+   "span_col": "date",
+   "first": "2019-01-01",
+   "last": "2019-01-31",
+   "bytes": 111490
+  },
+  {
+   "path": "tables/news/gdelt2/mentions/top_sources/2019-02.csv",
+   "rows": 2800,
+   "columns": [
+    "date",
+    "source",
+    "mentions",
+    "tone"
+   ],
+   "span_col": "date",
+   "first": "2019-02-01",
+   "last": "2019-02-28",
+   "bytes": 100776
+  },
+  {
+   "path": "tables/news/gdelt2/mentions/top_sources/2019-03.csv",
+   "rows": 3100,
+   "columns": [
+    "date",
+    "source",
+    "mentions",
+    "tone"
+   ],
+   "span_col": "date",
+   "first": "2019-03-01",
+   "last": "2019-03-31",
+   "bytes": 112318
+  },
+  {
+   "path": "tables/news/gdelt2/mentions/top_sources/2019-04.csv",
+   "rows": 3000,
+   "columns": [
+    "date",
+    "source",
+    "mentions",
+    "tone"
+   ],
+   "span_col": "date",
+   "first": "2019-04-01",
    "last": "2019-04-30",
-   "bytes": 21704
+   "bytes": 108458
   },
   {
    "path": "tables/news/gdelt2/mentions/top_sources/2019-05.csv",
@@ -7061,7 +7385,7 @@
   },
   {
    "path": "tables/news/gdelt2/mentions/world_daily.csv",
-   "rows": 2753,
+   "rows": 2941,
    "columns": [
     "date",
     "mentions",
@@ -7077,9 +7401,9 @@
     "slots_translated"
    ],
    "span_col": "date",
-   "first": "2019-04-25",
+   "first": "2018-10-19",
    "last": "2026-12-31",
-   "bytes": 197879
+   "bytes": 211493
   },
   {
    "path": "tables/news/gdelt_daily.csv",
@@ -21027,8 +21351,8 @@
    "bytes": 209049
   }
  ],
- "table_count": 988,
- "total_rows": 5265948,
- "total_bytes": 285878563,
+ "table_count": 1006,
+ "total_rows": 5373008,
+ "total_bytes": 290840846,
  "news_days": 47
 }
