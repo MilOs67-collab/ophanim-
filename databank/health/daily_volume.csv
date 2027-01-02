@@ -7,3 +7,4 @@ date,run,mb_read,mb_wire,requests,rows_added,sources_ok,sources_failed
 2026-12-31,nightly,30.94,11.18,120,899,15,1
 2027-01-01,backfill,11249.78,11249.78,80674,124298,2,0
 2027-01-01,nightly,29.95,10.16,120,883,15,1
+2027-01-02,backfill,12246.05,12246.05,76036,126615,2,0
